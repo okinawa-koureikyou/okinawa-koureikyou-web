@@ -2,13 +2,27 @@
 title: 配食サービス事業
 route: /about-us/Service-1
 description: 配食サービス事業｜沖縄県高齢者協同組合
-heroTitle: 私たちは地域の暮らしを支える多様なサービスを提供しています
-heroSubtitle: ''
+heroTitle: 配食サービス事業
+heroSubtitle: 私たちは地域の暮らしを支える多様なサービスを提供しています
 heroImage: images/migrated/137c5ca4d8c453f6.webp
 source: https://www.okinawa-koureikyou.com/about-us/Service-1
 ---
 
-<section class="migrated-section yellow">
+<section class="migrated-section white meal-quick" aria-labelledby="meal-quick-title">
+<div class="migrated-grid cols-1">
+<div class="migrated-column">
+<h2 id="meal-quick-title">知りたい内容をお選びください</h2>
+<nav class="quick-grid" aria-label="配食サービスの目次">
+<a class="purpose-button" href="#meal-prices"><span aria-hidden="true">¥</span><span><strong>お弁当の料金</strong><small>1食あたりの料金・食事形態</small></span></a>
+<a class="purpose-button" href="/about-us/Office/"><span aria-hidden="true">📍</span><span><strong>お届け地域・事業所</strong><small>お近くの事業所を探す</small></span></a>
+<a class="purpose-button" href="#h.ab09jqyo5tyu"><span aria-hidden="true">📅</span><span><strong>利用方法</strong><small>配達日・受け取り方・注意事項</small></span></a>
+<a class="purpose-button" href="/Contact/#meal-contact"><span aria-hidden="true">☎</span><span><strong>電話で相談</strong><small>配食事業所の電話番号</small></span></a>
+</nav>
+</div>
+</div>
+</section>
+
+<section class="migrated-section white meal-introduction">
 
 <div class="migrated-grid cols-2">
 
@@ -32,7 +46,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 
 </section>
 
-<section class="migrated-section yellow">
+<section class="migrated-section white meal-introduction">
 
 <div class="migrated-grid cols-1">
 
@@ -274,7 +288,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 
 <p class="text-center">きざみ食</p>
 
-<figure class="migrated-photo"><img src="/images/migrated/2748d7e9a3aeeed8.webp" alt="きざみ食" loading="lazy" /></figure>
+<figure class="migrated-photo"><img src="/images/migrated/2748d7e9a3aeeed8.webp" alt="ミキサー食" loading="lazy" /></figure>
 
 <p class="text-center">ミキサー食</p>
 
@@ -282,7 +296,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 
 <div class="migrated-column">
 
-<span id="h.bimsdlkl53hi"></span>
+<span id="meal-shape"></span>
 
 食事形態
 
@@ -318,7 +332,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 
 <div class="migrated-column">
 
-<h3>配彩弁当 料金詳細（1食あたり）</h3><div class="table-scroll" tabindex="0" aria-label="表（横にスクロールできます）"><table><tr><th scope="col">分類</th><th scope="col">食事形態</th><th scope="col">主食の種類</th><th scope="col">改定後料金</th></tr><tr><td rowspan="4">普通食<br />(基本 750円)</td><td rowspan="2">普通食</td><td>白米・おかゆ・アチビー<br />(追加料金なし)</td><td>750円</td></tr><tr><td>玄米</td><td>850円(+100円)</td></tr><tr><td rowspan="2">きざみ・超きざみ・<br />ミキサー・ソフト食<br />(+150円)</td><td>白米・おかゆ・アチビー</td><td>900円(+150円)</td></tr><tr><td>玄米</td><td>1,000円(+250円)</td></tr><tr><td rowspan="4">病理食<br />(基本850円)</td><td rowspan="2">普通食</td><td>白米・おかゆ・アチビー<br />(追加料金なし)</td><td>850円(基本+100円)</td></tr><tr><td>玄米</td><td>950円(+100円)</td></tr><tr><td rowspan="2">きざみ・超きざみ・<br />ミキサー・ソフト食</td><td>白米・おかゆ・アチビー</td><td>900円(+50円)</td></tr><tr><td>玄米</td><td>1,000円(+150円)</td></tr></table></div>
+<h3 id="meal-prices">配彩弁当 料金詳細（1食あたり）</h3><p class="meal-table-note">食事の種類・形態・主食の組み合わせで料金が変わります。ご利用前に事業所へお問い合わせください。</p><table class="meal-prices-table" role="table" aria-labelledby="meal-prices"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">分類</th><th scope="col" role="columnheader">食事形態</th><th scope="col" role="columnheader">主食の種類</th><th scope="col" role="columnheader">改定後料金</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>普通食（基本750円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>普通食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>白米・おかゆ・アチビー（追加料金なし）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>750円</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>普通食（基本750円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>普通食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>玄米</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>850円(+100円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>普通食（基本750円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>きざみ・超きざみ・ミキサー・ソフト食（+150円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>白米・おかゆ・アチビー</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>900円(+150円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>普通食（基本750円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>きざみ・超きざみ・ミキサー・ソフト食（+150円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>玄米</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>1,000円(+250円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>病理食（基本850円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>普通食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>白米・おかゆ・アチビー（追加料金なし）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>850円(基本+100円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>病理食（基本850円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>普通食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>玄米</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>950円(+100円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>病理食（基本850円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>きざみ・超きざみ・ミキサー・ソフト食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>白米・おかゆ・アチビー</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>900円(+50円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>病理食（基本850円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>きざみ・超きざみ・ミキサー・ソフト食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>玄米</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>1,000円(+150円)</span></td></tr></tbody></table>
 
 </div>
 
@@ -384,19 +398,8 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 
 <div class="migrated-column">
 
-<a class="contact-button" href="#h.mmxiqaarttx4">配食サービス事業</a>
-
-<a class="contact-button" href="#h.zdgdnjn8vucn">● 生活習慣病予防をめざす 配彩の健康応援弁当</a>
-
-<a class="contact-button" href="#h.aenubew4ctfa">● 配彩弁当のご案内</a>
-
-<a class="contact-button" href="#h.ab09jqyo5tyu">● ご利用について</a>
-
-<a class="contact-button" href="#h.yqthz4twz072">⚠️ お弁当を安全に食べるための注意</a>
-
-<a class="contact-button" href="#h.w4at68w3u1o8">🧼 容器について</a>
-
-<a class="contact-button" href="#h.5nqs68x3rh19">📞 キャンセルについて</a>
+<a class="contact-button" href="/Contact/#meal-contact">お近くの事業所へ電話で相談する</a>
+<a class="contact-button secondary" href="#meal-quick-title">ページの目次に戻る</a>
 
 </div>
 
