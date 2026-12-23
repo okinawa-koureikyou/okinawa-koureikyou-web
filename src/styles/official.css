@@ -148,3 +148,49 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px 
 
 .office-map .leaflet-tooltip.office-marker-label{background:#fff;color:#212121;opacity:1;border:1px solid #444;font-size:1rem;font-weight:700;padding:.25rem .4rem;white-space:nowrap;box-shadow:0 1px 4px #0003}
 @media(max-width:600px){.office-map .leaflet-tooltip.office-marker-label{font-size:.8rem;padding:.15rem .25rem}}
+
+/* Office goals belong with the corresponding office, not a detached list. */
+.office-page .office-goal{margin:1rem 0 0;padding:1rem 1.1rem;border:1px solid #d8e1e5;border-left:5px solid #a1b4bf;border-radius:10px;background:#f6f8f9;color:#24343b}
+.office-page .office-goal h3{font-size:1.1rem;color:#24343b;margin:0 0 .5rem;line-height:1.4;text-align:left}
+.office-page .office-goal p{font-size:1rem;line-height:1.65;margin:.45rem 0 0;text-align:left}
+.office-page .office-goal .office-goal-date{font-size:.8rem;color:#526069;margin:.2rem 0 .5rem}
+
+/* Office guide v2: clear page navigation and consistent card order with both maps. */
+.office-page .office-jump{padding:1.05rem clamp(1rem,4vw,3rem);background:#fff;border-bottom:1px solid #e1e5e8}
+.office-jump h2{font-size:1.3rem;margin:.2rem 0 .75rem}
+.office-jump-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem}
+.office-jump-grid .purpose-button{min-height:72px;padding:.65rem;gap:.65rem}
+.office-jump-grid small{font-size:.95rem}
+.office-page #delivery-areas,.office-page #office-locations,.office-page #office-details,.office-detail-card{scroll-margin-top:5.4rem}
+.office-page .office-details-heading{max-width:1100px;margin:0 auto .75rem}
+.office-detail-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem;align-items:start}
+.office-detail-card{min-width:0;background:#fff;border:1px solid #cfd9df;border-top:9px solid var(--office-color);border-radius:12px;padding:clamp(.85rem,2vw,1.15rem)}
+.office-page .office-detail-title h3{font-size:1.45rem;display:flex;align-items:center;gap:.55rem;color:#192a32;margin:.1rem 0 .25rem}
+.office-detail-number{border:1px solid #56636a;border-radius:50%;background:var(--office-color);width:2.15rem;height:2.15rem;display:inline-grid;place-items:center;font-size:1.2rem;flex:none}
+.office-page .office-detail-title p{font-size:1.05rem;font-weight:700;margin:.25rem 0 .85rem;color:#384954}
+.office-page .office-detail-card .migrated-photo{margin:.5rem 0 1rem;background:#f5f7f8;border-radius:8px;overflow:hidden}
+.office-page .office-detail-card .migrated-photo img{display:block;width:100%;height:190px;max-height:none;object-fit:contain}
+.office-facts{margin:0;display:grid;grid-template-columns:1fr;gap:.25rem}
+.office-facts dt{font-weight:700;font-size:1rem;color:#354651}
+.office-facts dd{margin:0 0 .65rem;font-size:1.06rem;line-height:1.6;overflow-wrap:anywhere;color:#21313a}
+.office-page .office-action-primary .office-phone{width:100%;max-width:none;min-height:56px;margin:.2rem auto .65rem}
+.office-page .office-action-secondary{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.office-page .office-action-secondary a{margin:0;max-width:none;width:100%;min-height:52px;font-size:1rem;padding:.55rem .5rem;white-space:normal;line-height:1.4}
+.office-page .office-goal{border-left-color:var(--office-color);padding:.85rem .9rem;background:#f7f9fa}
+.office-page .office-goal h4{font-size:1.08rem;font-weight:700;margin:0 0 .4rem}
+.office-page .office-goal p{font-size:1.03rem;line-height:1.7}
+.office-leaflet-pin{background:#fff}
+.office-leaflet-pin .office-pin-color{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;font-size:1.2rem}
+.office-pin-1{background:#71BCD6}.office-pin-2{background:#F2CB4C}.office-pin-3{background:#F39A62}.office-pin-4{background:#8BC47E}
+@media(max-width:850px){.office-jump-grid{grid-template-columns:1fr}.office-detail-grid{grid-template-columns:1fr}}
+@media(max-width:420px){.office-page .office-action-secondary{grid-template-columns:1fr}.office-page .office-detail-card .migrated-photo img{height:170px}}
+.office-page .office-action-primary .office-phone{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.35rem .6rem;line-height:1.4}
+.office-phone-label,.office-phone-number{white-space:nowrap}
+@media(max-width:420px){.office-page .office-action-primary .office-phone{flex-direction:column;gap:.12rem;padding:.55rem .45rem;min-height:70px}}
+
+/* Clearer location map: large controls, a high-contrast label and selected pin. */
+.office-map{height:clamp(420px,42vw,560px)}
+.office-map .leaflet-control-zoom a{width:44px;height:44px;line-height:44px}
+.office-map .leaflet-tooltip.office-marker-label{font-size:1.05rem;padding:.25rem .45rem;border:2px solid #26343d;background:#fff;color:#152630}
+.office-leaflet-pin.office-pin-selected{outline:3px solid #8b4a00;outline-offset:3px;box-shadow:0 3px 12px #0007}
+@media(max-width:600px){.office-map{height:420px}.office-map .leaflet-tooltip.office-marker-label{font-size:.9rem;padding:.2rem .3rem;border-width:1.5px}}
