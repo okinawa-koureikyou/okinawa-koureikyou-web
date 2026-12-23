@@ -1,0 +1,72 @@
+[
+  {
+    "route": "/about-us",
+    "title": "私たちについて",
+    "sections": 5,
+    "heroDownloaded": true,
+    "source_sections": 5
+  },
+  {
+    "route": "/about-us/Office",
+    "title": "事業所の案内",
+    "sections": 4,
+    "heroDownloaded": true,
+    "source_sections": 4
+  },
+  {
+    "route": "/about-us/Service-1",
+    "title": "配食サービス事業",
+    "sections": 17,
+    "heroDownloaded": true,
+    "source_sections": 23
+  },
+  {
+    "route": "/about-us/Service-2",
+    "title": "日常生活支援事業",
+    "sections": 5,
+    "heroDownloaded": true,
+    "source_sections": 8
+  },
+  {
+    "route": "/blog",
+    "title": "配彩だより",
+    "sections": 13,
+    "heroDownloaded": true,
+    "source_sections": 13
+  },
+  {
+    "route": "/bosyu",
+    "title": "採用情報",
+    "sections": 4,
+    "heroDownloaded": true,
+    "source_sections": 4
+  },
+  {
+    "route": "/bosyu/haisai-awase",
+    "title": "泡瀬エリア",
+    "sections": 3,
+    "heroDownloaded": true,
+    "source_sections": 3
+  },
+  {
+    "route": "/bosyu/haisai-nago",
+    "title": "名護エリア",
+    "sections": 4,
+    "heroDownloaded": true,
+    "source_sections": 4
+  },
+  {
+    "route": "/bosyu/haisai-naha",
+    "title": "那覇エリア",
+    "sections": 2,
+    "heroDownloaded": true,
+    "source_sections": 2
+  },
+  {
+    "route": "/bosyu/haisai-navi",
+    "title": "恩納エリア",
+    "sections": 1,
+    "heroDownloaded": true,
+    "source_sections": 1
+  }
+]

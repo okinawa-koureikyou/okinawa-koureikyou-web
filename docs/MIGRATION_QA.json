@@ -1,0 +1,65 @@
+{
+  "routes": [
+    "/",
+    "/ホーム",
+    "/Contact",
+    "/Contact/組合加入の流れ",
+    "/Recruit",
+    "/search",
+    "/about-us",
+    "/about-us/Office",
+    "/about-us/Service-1",
+    "/about-us/Service-2",
+    "/blog",
+    "/bosyu",
+    "/bosyu/haisai-awase",
+    "/bosyu/haisai-nago",
+    "/bosyu/haisai-naha",
+    "/bosyu/haisai-navi"
+  ],
+  "references": 729,
+  "local_reference_errors": [],
+  "public_text_coverage": [
+    [
+      "/about-us",
+      1.0
+    ],
+    [
+      "/about-us/Office",
+      1.0
+    ],
+    [
+      "/about-us/Service-1",
+      1.0
+    ],
+    [
+      "/about-us/Service-2",
+      1.0
+    ],
+    [
+      "/blog",
+      1.0
+    ],
+    [
+      "/bosyu",
+      1.0
+    ],
+    [
+      "/bosyu/haisai-awase",
+      1.0
+    ],
+    [
+      "/bosyu/haisai-nago",
+      1.0
+    ],
+    [
+      "/bosyu/haisai-naha",
+      1.0
+    ],
+    [
+      "/bosyu/haisai-navi",
+      1.0
+    ]
+  ],
+  "migrated_assets": 25
+}
