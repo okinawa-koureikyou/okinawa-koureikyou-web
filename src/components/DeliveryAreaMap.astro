@@ -1,0 +1,54 @@
+---
+const base = import.meta.env.BASE_URL;
+const offices=[
+ {n:1,name:"配彩なは",opened:"1997年2月開設",areas:"那覇市・浦添市・西原町・南風原町・与那原町・豊見城市",anchor:"h.t9sarxjarbqg",color:"#71BCD6"},
+ {n:2,name:"配彩あわせ",opened:"2014年1月開設",areas:"沖縄市・うるま市・宜野湾市・北谷町・中城村・北中城村",anchor:"h.uqmrs1efxx3x",color:"#F2CB4C"},
+ {n:3,name:"配彩ナビィー",opened:"2002年11月開設",areas:"恩納村・読谷村・嘉手納町・金武町・うるま市石川地区・宜野座村",anchor:"h.7ve3t0mi6h8o",color:"#F39A62"},
+ {n:4,name:"配彩やんばる",opened:"2000年6月開設",areas:"名護市・本部町・今帰仁村・東村・大宜味村・国頭村",anchor:"h.dw45kyahhcn2",color:"#8BC47E"},
+];
+---
+<section id="delivery-areas" class="migrated-section white delivery-overview" aria-labelledby="delivery-overview-title">
+ <div class="migrated-grid cols-1"><div class="migrated-column">
+ <h2 id="delivery-overview-title">配食サービスの配達エリア</h2>
+ <p>お住まいの地域と同じ色・番号の事業所をご確認ください。</p>
+ <div class="delivery-grid">
+  <figure class="area-map">
+   <picture><source media="(max-width:540px)" srcset={base+"images/official/delivery-areas-2026-mobile.svg"} /><img src={base+"images/official/delivery-areas-2026.svg"} alt="沖縄本島の市町村を事業所別に色分けした配達エリアの目安。地図の番号と下記の事業所一覧が対応しています。うるま市は担当区分があるため縞模様。" width="535" height="575" /></picture>
+   <a class="area-enlarge" href={base+"images/official/delivery-areas-2026.svg"} target="_blank" rel="noopener"><span aria-hidden="true">⊕</span> 地図を大きく見る（別画面）</a>
+   <figcaption>出典：<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html">国土交通省「国土数値情報 行政区域データ（2026年）」</a>（CC BY 4.0）を加工。市町村境界を簡略化し、事業所案内の掲載地域で色分け。</figcaption>
+  </figure>
+  <div class="area-legend" aria-label="配食エリアの事業所別一覧">
+  {offices.map(o=><article class="area-card" style={`--area-color:${o.color}`}>
+    <h3><span class="area-number" aria-hidden="true">{o.n}</span>{o.name}</h3>
+    <p class="area-opened">{o.opened}</p>
+    <p class="area-names">{o.areas}</p>
+    <a class="area-link" href={'#'+o.anchor}>事業所の詳しい案内を見る</a>
+  </article>)}
+  </div>
+ </div>
+ <div class="area-cautions">
+   <p><span class="stripe-sample" aria-hidden="true"></span><strong>うるま市は担当区分あり：</strong>配彩あわせの配食エリアにうるま市があり、石川地区は配彩ナビィーの案内にも記載されています。地区の詳細は各事業所へご確認ください。</p>
+   <p>地図は掲載地域を市町村単位で示した目安です。実際の配達可否や事業所の正確な場所はお問い合わせください。</p>
+ </div>
+ </div></div>
+</section>
+<style>
+ .delivery-overview{background:white}
+ .delivery-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start;gap:1.25rem;margin-top:1rem}
+ .area-map{margin:0}
+ .area-map img{display:block;width:100%;max-width:535px;height:auto;margin:auto;border:1px solid #c8dce2;border-radius:14px}
+ .area-enlarge{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:48px;border:2px solid #985200;border-radius:8px;background:#ff9800;color:#212121!important;font-weight:700;text-decoration:none!important;margin:.5rem 0;font-size:1rem}
+ .area-map figcaption{font-size:.85rem;line-height:1.55;color:#49545b;margin-top:.65rem;overflow-wrap:anywhere}
+ .area-legend{display:grid;gap:.65rem}
+ .area-card{border:1px solid #d4dce1;border-left:12px solid var(--area-color);border-radius:12px;padding:.65rem .85rem;background:#fff}
+ .area-card h3{display:flex;align-items:center;gap:.6rem;font-size:1.15rem;margin:0;color:#202b32}
+ .area-number{display:inline-flex;flex:none;width:2rem;height:2rem;align-items:center;justify-content:center;background:var(--area-color);border:1px solid #596871;border-radius:50%;color:#1b242a;font-weight:800}
+ .area-opened{font-weight:700;color:#34424b;margin:.3rem 0}
+ .area-names{margin:.25rem 0 .5rem;font-size:1.06rem;line-height:1.6;overflow-wrap:anywhere}
+ .area-link{font-weight:700;display:flex;min-height:48px;align-items:center;justify-content:center;color:#212121!important;border:1px solid #8596a2;border-radius:8px;background:#fff;text-decoration:none!important;font-size:1.03rem;padding:.4rem .5rem;text-align:center}
+ .area-cautions{padding:.75rem 1rem;margin:1rem 0 0;border:1px solid #cedce0;border-radius:10px;background:#f7f9fa;font-size:1rem}
+ .area-cautions p{margin:.4rem 0}
+ .stripe-sample{display:inline-block;width:1.3em;height:1.1em;vertical-align:middle;margin-right:.4em;border:1px solid #555;background:repeating-linear-gradient(45deg,#F2CB4C 0 5px,#F39A62 5px 10px)}
+ @media(max-width:800px){.delivery-grid{grid-template-columns:1fr}.area-map{max-width:540px;margin:auto}.area-legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
+ @media(max-width:540px){.area-legend{grid-template-columns:1fr}.area-card{padding:.7rem .8rem}.area-card h3{font-size:1.2rem}.area-cautions{padding:.7rem}.area-map{width:calc(100% + 12px);margin-inline:-6px}}
+</style>

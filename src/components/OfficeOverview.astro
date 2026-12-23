@@ -1,25 +1,36 @@
 ---
 const offices = [
- { number: 1, name: '配彩なは', area: '那覇市・南部方面', anchor: 'h.t9sarxjarbqg', tel: '098-884-8335', lat:26.231983, lng:127.70697 },
- { number: 2, name: '配彩あわせ', area: '沖縄市・中部方面', anchor: 'h.uqmrs1efxx3x', tel: '098-923-0496', lat:26.316044, lng:127.83255 },
- { number: 3, name: '配彩ナビィー', area: '恩納村・西海岸方面', anchor: 'h.7ve3t0mi6h8o', tel: '098-966-8006', lat:26.485386, lng:127.858391, approximateArea: true },
- { number: 4, name: '配彩やんばる', area: '名護市・北部方面', anchor: 'h.dw45kyahhcn2', tel: '0980-53-5022', lat:26.599773, lng:127.963478 },
+ { number: 1, name: '配彩なは', short: 'なは', area: '那覇市・南部方面', anchor: 'h.t9sarxjarbqg', tel: '098-884-8335', lat:26.231983, lng:127.70697, address:'那覇市首里末吉町3-15-1' },
+ { number: 2, name: '配彩あわせ', short: 'あわせ', area: '沖縄市・中部方面', anchor: 'h.uqmrs1efxx3x', tel: '098-923-0496', lat:26.316044, lng:127.83255, address:'沖縄市泡瀬3-23-1' },
+ { number: 3, name: '配彩ナビィー', short: 'ナビィー', area: '恩納村・西海岸方面', anchor: 'h.7ve3t0mi6h8o', tel: '098-966-8006', lat:26.485386, lng:127.858391, approximateArea: true, address:'恩納村字恩納6216番地' },
+ { number: 4, name: '配彩やんばる', short: 'やんばる', area: '名護市・北部方面', anchor: 'h.dw45kyahhcn2', tel: '0980-53-5022', lat:26.599773, lng:127.963478, address:'名護市字宇茂佐の森2-1-4' },
 ];
 ---
-<section class="migrated-section white office-overview" aria-labelledby="office-overview-title">
+<section id="office-locations" class="migrated-section white office-overview" aria-labelledby="office-overview-title">
  <div class="migrated-grid cols-1">
   <div class="migrated-column">
-   <h2 id="office-overview-title">お近くの事業所を探す</h2>
-   <p>沖縄本島の4つの配食事業所をご案内します。地図の番号または下の事業所名から、住所・電話・配食エリアを確認できます。</p>
+   <h2 id="office-overview-title">事業所の所在地を確認する</h2>
+   <p>まずは全体の位置を確認。事業所名を押すと、道路や地名が分かる周辺地図になります。</p>
    <div class="office-map-wrap">
+    <div class="office-map-picks" aria-label="地図で確認する事業所">
+      {offices.map(o=><a href={'#'+o.anchor} data-office-pick={o.number} class:list={["office-map-pick","office-map-pick-"+o.number]}><span class:list={["office-pick-number","office-pin-"+o.number]} aria-hidden="true">{o.number}</span><span>{o.name}</span></a>)}
+    </div>
+    <div class="office-map-tools" aria-label="地図の表示切り替え" hidden>
+      <button id="office-map-simple" type="button" aria-pressed="true">すっきり地図</button>
+      <button id="office-map-standard" type="button" aria-pressed="false">道路・地名</button>
+      <button id="office-map-reset" type="button">全体表示に戻す</button>
+    </div>
+    <p id="office-map-view-label" class="office-map-view-label" aria-live="polite">4つの事業所の位置（全体表示）</p>
     <div id="office-map" class="office-map" aria-label="沖縄本島の事業所所在地の目安" data-offices={JSON.stringify(offices)}></div>
-    <p class="map-credit">出典：<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院（地理院タイル・淡色地図）</a> ／ 地図上の番号は事業所案内のために追加したものです。</p>
-    <p class="map-note">番号は住所・地区の位置の目安です。配達範囲や建物の正確な位置を示すものではありません。配彩ナビィーは恩納地区の目安位置です。詳しい場所・配達可否は事業所へご確認ください。</p>
-    <p id="office-map-status" role="status" class="map-status">地図の読み込み中です。下の事業所一覧はいつでも利用できます。</p>
-    <button id="office-map-reset" type="button" class="contact-button secondary" hidden>地図を全体表示に戻す</button>
-   </div>
-   <div class="office-quick-grid">
-    {offices.map(o=><a class="purpose-button office-index-link" href={'#'+o.anchor}><span class="office-map-num" aria-hidden="true">{o.number}</span><span><strong>{o.name}</strong><small>{o.area}</small></span></a>)}
+    <div id="office-map-selection" class="office-map-selection" hidden aria-live="polite">
+      <h3 id="office-map-selected-name"></h3>
+      <p id="office-map-selected-address"></p>
+      <p id="office-map-selected-note"></p>
+      <div class="office-map-selected-actions"><a id="office-map-selected-route" class="contact-button" href="#office-details" target="_blank" rel="noopener">地図で行き方を見る（別画面）</a><a id="office-map-selected-details" class="contact-button secondary" href="#office-details">住所・電話を確認する</a></div>
+    </div>
+    <p id="office-map-status" role="status" class="map-status">地図の読み込み中です。事業所名から詳細を確認できます。</p>
+    <p class="map-credit">出典：<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院（地理院タイル）</a> ／ 番号は事業所案内のために追加したものです。</p>
+    <p class="map-note">番号は住所・地区の位置の目安です。建物の正確な位置ではありません。配彩ナビィーは恩納地区の目安です。正確な場所・行き方は各事業所の案内をご覧ください。</p>
    </div>
   </div>
  </div>
@@ -30,30 +41,104 @@ const offices = [
  const el = document.getElementById('office-map');
  const status = document.getElementById('office-map-status');
  const reset = document.getElementById('office-map-reset');
- if(el && status && reset){
+ const standard = document.getElementById('office-map-standard');
+ const simple = document.getElementById('office-map-simple');
+ const selection = document.getElementById('office-map-selection');
+ const nameEl = document.getElementById('office-map-selected-name');
+ const addressEl = document.getElementById('office-map-selected-address');
+ const noteEl = document.getElementById('office-map-selected-note');
+ const detailEl = document.getElementById('office-map-selected-details') as HTMLAnchorElement | null;
+ const routeEl = document.getElementById('office-map-selected-route') as HTMLAnchorElement | null;
+ const viewLabel = document.getElementById('office-map-view-label');
+ const picks = [...document.querySelectorAll<HTMLAnchorElement>('[data-office-pick]')];
+ if(el && status && reset && standard && simple && selection && nameEl && addressEl && noteEl && detailEl && routeEl && viewLabel){
   try {
    const offices = JSON.parse(el.dataset.offices || '[]');
-   const map = L.map(el,{scrollWheelZoom:false,dragging:false,touchZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,zoomControl:false,minZoom:8,maxZoom:12});
+   const map = L.map(el,{scrollWheelZoom:false,dragging:false,touchZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,zoomControl:false,minZoom:8,maxZoom:16});
    L.control.zoom({zoomInTitle:'拡大する',zoomOutTitle:'縮小する'}).addTo(map);
-   const layer = L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png',{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院</a>',keepBuffer:2}).addTo(map);
+   const tiles = {
+     standard:'https://cyberjapandata.gsi.go.jp/xyz/std/{z}/{x}/{y}.png',
+     simple:'https://cyberjapandata.gsi.go.jp/xyz/blank/{z}/{x}/{y}.png'
+   };
+   const layer = L.tileLayer(tiles.simple,{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院</a>',keepBuffer:2}).addTo(map);
    let loaded = false;
    layer.on('tileload',()=>{ if(!loaded){loaded=true;status.hidden=true;} });
-   layer.on('tileerror',()=>{if(!loaded){status.hidden=false;status.textContent='地図を読み込めませんでした。下の事業所一覧をご利用ください。';}});
+   layer.on('tileerror',()=>{if(!loaded){status.hidden=false;status.textContent='地図を読み込めませんでした。事業所名から詳細をご確認ください。';}});
    const bounds = L.latLngBounds(offices.map((o:any)=>[o.lat,o.lng]));
-   const fit=()=>{map.invalidateSize();map.fitBounds(bounds,{padding:[32,36],maxZoom:11});};
+   let focused:number|null=null;
+   const markers=new Map<number,L.Marker>();
+   const fit=()=>{map.invalidateSize();map.fitBounds(bounds,{padding:[38,45],maxZoom:11,animate:false});};
+   const clear=()=>{
+     focused=null;selection.hidden=true;viewLabel.textContent="4つの事業所の位置（全体表示）";setLayer("simple");
+     picks.forEach(p=>p.removeAttribute('aria-current'));
+     markers.forEach(m=>{m.getElement()?.classList.remove('office-pin-selected');m.setZIndexOffset(0);});
+     fit();
+   };
+   const focusOffice=(o:any)=>{
+     focused=o.number;viewLabel.textContent=o.name+" "+(o.approximateArea?"（恩納地区の目安）":"（住所周辺）");setLayer("standard");
+     picks.forEach(p=>{if(Number(p.dataset.officePick)===o.number)p.setAttribute('aria-current','true');else p.removeAttribute('aria-current');});
+     markers.forEach((m,n)=>{m.getElement()?.classList.toggle('office-pin-selected',n===o.number);m.setZIndexOffset(n===o.number?1000:0);});
+     // No false precision: Onna's known point is the district and not a verified building.
+     map.setView([o.lat,o.lng],o.approximateArea?13:14,{animate:false});
+     nameEl.textContent=o.name+' '+(o.approximateArea?'（恩納地区）':'（住所周辺）');
+     addressEl.textContent='掲載住所：'+o.address;
+     noteEl.textContent=o.approximateArea?'地図は恩納地区の目安です。建物の位置は事業所の案内でご確認ください。':'地図は住所周辺の目安です。正確な行き方は事業所の案内でご確認ください。';
+     detailEl.href='#'+o.anchor;
+     // External directions come from the corresponding office detail (not borrowed map coordinates).
+     const route=document.getElementById(o.anchor)?.querySelector<HTMLAnchorElement>('.office-action-secondary a[href^="https://www.google.com/maps/"]');
+     if(route){routeEl.href=route.href;routeEl.hidden=false;}else{routeEl.hidden=true;}
+     selection.hidden=false;
+   };
    offices.forEach((o:any)=>{
-    const marker=L.marker([o.lat,o.lng],{icon:L.divIcon({className:'office-leaflet-pin',html:'<span>'+o.number+'</span>',iconSize:[42,42],iconAnchor:[21,21]}),title:o.name+'（位置の目安）',alt:o.name+'（位置の目安）'}).addTo(map);
-    const labelMarker=()=>{const markerEl=marker.getElement();if(markerEl)markerEl.setAttribute('aria-label',o.number+' '+o.name+'（位置の目安）');};
+    const marker=L.marker([o.lat,o.lng],{icon:L.divIcon({className:'office-leaflet-pin',html:'<span class="office-pin-color office-pin-'+o.number+'">'+o.number+'</span>',iconSize:[46,46],iconAnchor:[23,23]}),title:o.name+'（位置の目安）',alt:o.name+'（位置の目安）'}).addTo(map);
+    const labelMarker=()=>{const markerEl=marker.getElement();if(markerEl)markerEl.setAttribute('aria-label',o.number+' '+o.name+'（周辺を拡大）');};
     marker.on('add',labelMarker);labelMarker();
-    marker.bindTooltip(o.name,{permanent:true,direction:o.number>=3?'left':'right',offset:[o.number>=3?-24:24,0],opacity:1,className:'office-marker-label'});
-    const node=document.createElement('div');
-    const strong=document.createElement('strong');strong.textContent=o.name;node.append(strong,document.createElement('br'));
-    const txt=document.createElement('span');txt.textContent=o.approximateArea?'恩納地区の目安':'住所付近の目安';node.append(txt,document.createElement('br'));
-    const link=document.createElement('a');link.href='#'+o.anchor;link.textContent='住所・電話・配食エリアを見る';link.addEventListener('click',()=>map.closePopup());node.append(link);
-    marker.bindPopup(node);
+    marker.bindTooltip(el.clientWidth<500?o.short:o.name,{permanent:true,direction:o.number>=3?'left':'right',offset:[o.number>=3?-25:25,0],opacity:1,className:'office-marker-label'});
+    marker.on('click',()=>focusOffice(o));
+    markers.set(o.number,marker);
    });
-   fit();reset.hidden=false;reset.addEventListener('click',fit);
-   let ro=new ResizeObserver(fit);ro.observe(el);
-  }catch(e){status.hidden=false;status.textContent='地図を表示できません。下の事業所一覧をご利用ください。';}
+   picks.forEach(p=>{p.addEventListener('click',e=>{
+     const office=offices.find((o:any)=>o.number===Number(p.dataset.officePick));
+     if(office){e.preventDefault();focusOffice(office);}
+   });});
+   function setLayer(kind:'standard'|'simple'){
+     if((kind==='standard'&&standard.getAttribute('aria-pressed')==='true')||(kind==='simple'&&simple.getAttribute('aria-pressed')==='true'))return;
+     loaded=false;
+     status.hidden=false;status.textContent='地図を読み込んでいます。';
+     map.setMaxZoom(kind==='simple'?14:16);layer.setUrl(tiles[kind]);standard.setAttribute('aria-pressed',String(kind==='standard'));simple.setAttribute('aria-pressed',String(kind==='simple'));
+   }
+   standard.addEventListener('click',()=>setLayer('standard'));simple.addEventListener('click',()=>setLayer('simple'));
+   reset.addEventListener('click',clear);
+   document.querySelector('.office-map-tools')?.removeAttribute('hidden');
+   map.setMaxZoom(14);fit();
+   const ro=new ResizeObserver(()=>{
+     map.invalidateSize();
+     offices.forEach((o:any)=>markers.get(o.number)?.setTooltipContent(el.clientWidth<500?o.short:o.name));
+     if(focused===null)fit();
+     else {const o=offices.find((x:any)=>x.number===focused);if(o)map.panTo([o.lat,o.lng],{animate:false});}
+   });ro.observe(el);
+  }catch(e){status.hidden=false;status.textContent='地図を表示できません。事業所名から詳細をご確認ください。';}
  }
 </script>
+<style>
+ .office-map-view-label{font-size:1rem!important;line-height:1.5!important;font-weight:700;background:#eaf1f5;color:#20333d;border-radius:7px;padding:.5rem .7rem;margin:0 0 .45rem!important}
+ .office-map-selected-actions{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+ .office-map-selected-actions .contact-button{font-size:1.02rem!important;margin:0!important;line-height:1.4;min-height:54px;white-space:normal}
+ @media(max-width:600px){.office-map-selected-actions{grid-template-columns:1fr}}
+
+ .office-map-picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.55rem;margin-bottom:.7rem}
+ .office-map-pick{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:56px;background:#fff;border:2px solid #8a989e;border-radius:9px;padding:.45rem .4rem;text-align:center;font-size:1.02rem;font-weight:700;line-height:1.4;color:#1b2630!important;text-decoration:none!important}
+ .office-map-pick:hover,.office-map-pick[aria-current=true]{border-color:#8b4a00;background:#fff2d6}
+ .office-pick-number{display:inline-flex;align-items:center;justify-content:center;border:1px solid #37474f;width:1.85rem;height:1.85rem;border-radius:50%;flex:none;color:#212121;font-weight:bold}
+ .office-map-tools{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:.45rem;margin-bottom:.65rem}
+ .office-map-tools button{background:white;min-height:48px;border:2px solid #7f9099;border-radius:8px;color:#26343d;font:inherit;font-size:1rem;font-weight:700;padding:.3rem .4rem;cursor:pointer;line-height:1.4}
+ .office-map-tools button[aria-pressed=true]{background:#ff9800;color:#212121;border-color:#985200}
+ .office-map-tools button:hover{background:#fff2d6}
+ .office-map-selection{border:1px solid #bdcdd3;border-radius:10px;margin-top:.7rem;padding:.8rem 1rem;background:#f6f9fa}
+ .office-map-selection h3{margin:.1rem 0;font-size:1.2rem}
+ .office-map-selection p{margin:.3rem 0 .65rem}
+ .office-map-selection #office-map-selected-note{font-size:1rem}
+ @media(max-width:800px){.office-map-picks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+ @media(max-width:480px){.office-map-tools{grid-template-columns:1fr 1fr}.office-map-tools #office-map-reset{grid-column:1/-1}.office-map-pick{font-size:.95rem;padding:.35rem .28rem;gap:.3rem}}
+ @media(max-width:360px){.office-map-pick{flex-direction:column;min-height:72px;gap:.16rem}.office-map-pick span:last-child{white-space:nowrap}}
+</style>
