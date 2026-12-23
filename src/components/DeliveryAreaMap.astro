@@ -1,4 +1,5 @@
 ---
+import SiteIcon from './SiteIcon.astro';
 const base = import.meta.env.BASE_URL;
 const offices=[
  {n:1,name:"配彩なは",opened:"1997年2月開設",areas:"那覇市・浦添市・西原町・南風原町・与那原町・豊見城市",anchor:"h.t9sarxjarbqg",color:"#71BCD6"},
@@ -14,7 +15,7 @@ const offices=[
  <div class="delivery-grid">
   <figure class="area-map">
    <picture><source media="(max-width:540px)" srcset={base+"images/official/delivery-areas-2026-mobile.svg"} /><img src={base+"images/official/delivery-areas-2026.svg"} alt="沖縄本島の市町村を事業所別に色分けした配達エリアの目安。地図の番号と下記の事業所一覧が対応しています。うるま市は担当区分があるため縞模様。" width="535" height="575" /></picture>
-   <a class="area-enlarge" href={base+"images/official/delivery-areas-2026.svg"} target="_blank" rel="noopener"><span aria-hidden="true">⊕</span> 地図を大きく見る（別画面）</a>
+   <a class="area-enlarge" href={base+"images/official/delivery-areas-2026.svg"} target="_blank" rel="noopener"><SiteIcon name="zoom" /> 地図を大きく見る（別画面）</a>
    <figcaption>出典：<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html">国土交通省「国土数値情報 行政区域データ（2026年）」</a>（CC BY 4.0）を加工。市町村境界を簡略化し、事業所案内の掲載地域で色分け。</figcaption>
   </figure>
   <div class="area-legend" aria-label="配食エリアの事業所別一覧">

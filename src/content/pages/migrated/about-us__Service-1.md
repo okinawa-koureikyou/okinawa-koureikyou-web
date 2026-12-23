@@ -13,10 +13,10 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 <div class="migrated-column">
 <h2 id="meal-quick-title">知りたい内容をお選びください</h2>
 <nav class="quick-grid" aria-label="配食サービスの目次">
-<a class="purpose-button" href="#meal-prices"><span aria-hidden="true">¥</span><span><strong>お弁当の料金</strong><small>1食あたりの料金・食事形態</small></span></a>
-<a class="purpose-button" href="/about-us/Office/"><span aria-hidden="true">📍</span><span><strong>お届け地域・事業所</strong><small>お近くの事業所を探す</small></span></a>
-<a class="purpose-button" href="#h.ab09jqyo5tyu"><span aria-hidden="true">📅</span><span><strong>利用方法</strong><small>配達日・受け取り方・注意事項</small></span></a>
-<a class="purpose-button" href="/Contact/#meal-contact"><span aria-hidden="true">☎</span><span><strong>電話で相談</strong><small>配食事業所の電話番号</small></span></a>
+<a class="purpose-button" href="#meal-prices"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-yen"></use></svg><span><strong>お弁当の料金</strong><small>1食あたりの料金・食事形態</small></span></a>
+<a class="purpose-button" href="/about-us/Office/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>お届け地域・事業所</strong><small>お近くの事業所を探す</small></span></a>
+<a class="purpose-button" href="#h.ab09jqyo5tyu"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-calendar"></use></svg><span><strong>利用方法</strong><small>配達日・受け取り方・注意事項</small></span></a>
+<a class="purpose-button" href="/Contact/#meal-contact"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span><strong>電話で相談</strong><small>配食事業所の電話番号</small></span></a>
 </nav>
 </div>
 </div>
@@ -108,7 +108,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 
 <span id="h.zdgdnjn8vucn"></span>
 
-## ● 生活習慣病予防をめざす 配彩の健康応援弁当
+## 生活習慣病予防をめざす 配彩の健康応援弁当
 
 </div>
 
@@ -170,7 +170,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 
 <span id="h.aenubew4ctfa"></span>
 
-## ● 配彩弁当のご案内
+## 配彩弁当のご案内
 
 </div>
 
@@ -348,41 +348,41 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 
 <span id="h.ab09jqyo5tyu"></span>
 
-## ● ご利用について
+## ご利用について
 
 <span id="h.koq5kmobrip6"></span>
 
-📅 配達日
+<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-calendar"></use></svg><span>配達日</span></h3>
 
 <ul><li><ul><li>月〜土（日曜日はお休み）</li><li>昼食だけ、夕食だけの利用もOK！</li></ul></li></ul>
 
 <span id="h.w4guoolseyol"></span>
 
-🚗 配達方法
+<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-truck"></use></svg><span>配達方法</span></h3>
 
 <ul><li><ul><li>原則、手渡しでお届けします。</li><li>お届け時に声かけでお客様の健康や安全も確認しています。</li></ul></li></ul>
 
 <span id="h.ocf21whj13rp"></span>
 
-🌪️ 台風時について
+<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-wind"></use></svg><span>台風時について</span></h3>
 
 <ul><li><ul><li>暴風警報が出ているときは臨時休業します。</li></ul></li></ul>
 
 <span id="h.yqthz4twz072"></span>
 
-### ⚠️ お弁当を安全に食べるための注意
+<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-alert"></use></svg><span>お弁当を安全に食べるための注意</span></h3>
 
 <ul><li><ul><li>できるだけ早めにお召し上がりください。</li><li>昼食を夕食に持ち越したり、夕食を翌朝に持ち越して、お召し上がらないようにしてください。</li></ul></li></ul>
 
 <span id="h.w4at68w3u1o8"></span>
 
-### 🧼 容器について
+<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-wash"></use></svg><span>容器について</span></h3>
 
 <ul><li><ul><li>容器は洗って乾かしておいてください。次回配達時に回収します。</li></ul></li></ul>
 
 <span id="h.5nqs68x3rh19"></span>
 
-### 📞 キャンセルについて
+<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>キャンセルについて</span></h3>
 
 <ul><li><ul><li>キャンセルの連絡は前日の午後７時ごろまでにお願いします。（各事業所で異なります）</li><li>当日キャンセルはお弁当代をお支払いいただきます。<br />※ただし、入院などの緊急時は除きます。</li></ul></li></ul>
 

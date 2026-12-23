@@ -68,7 +68,7 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
 
 <div class="migrated-column">
 
-<a class="contact-button" href="tel:0980-53-5022">問い合わせる 📞</a>
+<a class="contact-button" href="tel:0980-53-5022"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>問い合わせる</span></a>
 
 </div>
 

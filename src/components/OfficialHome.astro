@@ -1,4 +1,5 @@
 ---
+import SiteIcon from './SiteIcon.astro';
 import OfficialLayout from '../layouts/OfficialLayout.astro';
 import { frontmatter as home } from '../content/pages/home.md';
 import { Content as Fees, frontmatter as fees } from '../content/pages/home-fees.md';
@@ -21,10 +22,10 @@ const official = (path: string) => base + (path==='/Recruit' ? 'bosyu' : path.sl
     <section class="home-quick" aria-labelledby="home-quick-heading">
       <h2 id="home-quick-heading">ご希望の内容をお選びください</h2>
       <div class="quick-grid">
-        <a class="purpose-button" href={official('/about-us/Service-1')}><span aria-hidden="true">🍱</span><span><strong>配食を利用したい</strong><small>お弁当・料金・配達エリア</small></span></a>
-        <a class="purpose-button" href={official('/about-us/Service-2')}><span aria-hidden="true">🤝</span><span><strong>生活支援を相談したい</strong><small>買い物・外出・付き添い</small></span></a>
-        <a class="purpose-button" href={site.guide}><span aria-hidden="true">📄</span><span><strong>組合に加入したい</strong><small>加入手続き・申込書</small></span></a>
-        <a class="purpose-button" href={official('/Contact')}><span aria-hidden="true">☎</span><span><strong>お問い合わせ</strong><small>本部・各事業所</small></span></a>
+        <a class="purpose-button" href={official('/about-us/Service-1')}><SiteIcon name="meal" /><span><strong>配食を利用したい</strong><small>お弁当・料金・配達エリア</small></span></a>
+        <a class="purpose-button" href={official('/about-us/Service-2')}><SiteIcon name="support" /><span><strong>生活支援を相談したい</strong><small>買い物・外出・付き添い</small></span></a>
+        <a class="purpose-button" href={site.guide}><SiteIcon name="document" /><span><strong>組合に加入したい</strong><small>加入手続き・申込書</small></span></a>
+        <a class="purpose-button" href={official('/Contact')}><SiteIcon name="phone" /><span><strong>お問い合わせ</strong><small>本部・各事業所</small></span></a>
       </div>
     </section>
     <section class="home-fees" aria-labelledby="fees-heading">
