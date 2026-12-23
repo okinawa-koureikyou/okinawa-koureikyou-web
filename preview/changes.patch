@@ -1,0 +1,186 @@
+diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.astro
+index 56807a0..219fdb0 100644
+--- a/src/components/OfficialHome.astro
++++ b/src/components/OfficialHome.astro
+@@ -30,18 +30,21 @@ const official = (path: string) => base + (path==='/Recruit' ? 'bosyu' : path.sl
+     </section>
+     <section class="home-fees" aria-labelledby="fees-heading">
+       <h2 id="fees-heading" set:text={fees.title}></h2>
+-      <Fees />
++      <p class="home-price-context">1食あたりの主な料金（白米など）</p>
+       <table class="home-price-table">
+-        <caption>お食事の種類　改定後料金（1食あたり）</caption>
++        <caption class="price-sr-only">お食事の種類と改定後料金（1食あたり）</caption>
+         <tbody>
+         {fees.prices.map((p:{name:string;amount:number}) =>
+           <tr>
+-            <th scope="row" set:text={p.name}></th>
++            <th scope="row">{p.name === "きざみ食・ミキサー食" ? <><span class="price-name-part">きざみ食・</span><span class="price-name-part">ミキサー食</span></> : p.name}</th>
+             <td set:text={p.amount.toLocaleString('ja-JP')+'円'}></td>
+           </tr>
+         )}
+         </tbody>
+       </table>
++      <p class="home-price-note">玄米など、主食や食事形態によって料金が変わります。</p>
++      <a class="contact-button home-price-detail" href={official('/about-us/Service-1')+'#meal-prices'}><SiteIcon name="yen" />詳しい配食料金を見る</a>
++      <details class="home-price-notice"><summary>料金改定のご案内</summary><Fees /></details>
+       <p class="home-signature" set:text={site.name}></p>
+     </section>
+     <section class="home-services" aria-label="事業・サービス">
+diff --git a/src/content/pages/migrated/about-us__Service-1.md b/src/content/pages/migrated/about-us__Service-1.md
+index 12570d8..3f4b169 100644
+--- a/src/content/pages/migrated/about-us__Service-1.md
++++ b/src/content/pages/migrated/about-us__Service-1.md
+@@ -192,56 +192,27 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
+ 
+ </section>
+ 
+-<section class="migrated-section yellow">
+-
++<section class="migrated-section white meal-price-section" aria-labelledby="meal-prices">
+ <div class="migrated-grid cols-1">
+-
+ <div class="migrated-column">
+-
+-<p class="text-center">下記は2026年4月からの配食料金です。</p>
+-
+-</div>
+-
++<h2 id="meal-prices">配彩弁当の料金</h2>
++<p class="price-date">2026年4月改定・1食あたり</p>
++<p>食事の種類と主食に合わせて、料金をお確かめください。</p>
++<div class="meal-price-grid">
++<div class="meal-price-card">
++<h3 id="price-ordinary">普通食</h3>
++<table class="meal-price-matrix" aria-labelledby="price-ordinary"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>750円</td><td>850円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
+ </div>
+-
+-</section>
+-
+-<section class="migrated-section neutral">
+-
+-<div class="migrated-grid cols-3">
+-
+-<div class="migrated-column">
+-
+-<p class="text-center">① 種類を選ぶ</p>
+-
+-<p class="text-center">普通食 750円</p>
+-
+-<p class="text-center">病理食 +100円</p>
+-
++<div class="meal-price-card">
++<h3 id="price-medical">病理食</h3>
++<table class="meal-price-matrix" aria-labelledby="price-medical"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>850円</td><td>950円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
+ </div>
+-
+-<div class="migrated-column">
+-
+-<p class="text-center">② 形態を選ぶ</p>
+-
+-<p class="text-center">通常 +0円</p>
+-
+-<p class="text-center">特殊形態 +150円<br />（きざみ・ミキサー）</p>
+-
+ </div>
+-
+-<div class="migrated-column">
+-
+-<p class="text-center">③ 主食を選ぶ</p>
+-
+-<p class="text-center">白米 +0円</p>
+-
+-<p class="text-center">玄米 +100円</p>
+-
++<ul class="meal-price-legend"><li>白米など：白米・おかゆ・アチビー。</li><li>きざみ・ミキサーなど：きざみ食、超きざみ食、ミキサー食、ソフト食。</li><li>ソフト食は配彩なは・配彩あわせのみ対応しています。</li></ul>
++<div class="meal-price-caution"><strong>確認が必要な料金（確認版）</strong><p>病理食の特殊形態は、現行の料金表と加算説明に相違があります。表の金額は現行掲載額のままです。正式な料金は事業所へご確認ください。</p></div>
++<a class="contact-button meal-price-contact" href="/Contact/#meal-contact"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg>料金・ご利用の相談</a>
+ </div>
+-
+ </div>
+-
+ </section>
+ 
+ <section class="migrated-section white">
+@@ -298,7 +269,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
+ 
+ <span id="meal-shape"></span>
+ 
+-食事形態
++食事形態（普通食の加算額）
+ 
+ <ol><li>きざみ食・超きざみ食（+150円）
+ <ul><li>食材を細かく刻み(きざみ食は約1cm角、超きざみ食は約1〜2mmの細かいみじん切り状)、咀嚼が難しい方でも安心してお召し上がりいただけます。</li></ul></li><li>ミキサー食・ソフト食（+150円）
+@@ -326,20 +297,6 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
+ 
+ </section>
+ 
+-<section class="migrated-section neutral">
+-
+-<div class="migrated-grid cols-1">
+-
+-<div class="migrated-column">
+-
+-<h3 id="meal-prices">配彩弁当 料金詳細（1食あたり）</h3><p class="meal-table-note">食事の種類・形態・主食の組み合わせで料金が変わります。ご利用前に事業所へお問い合わせください。</p><table class="meal-prices-table" role="table" aria-labelledby="meal-prices"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">分類</th><th scope="col" role="columnheader">食事形態</th><th scope="col" role="columnheader">主食の種類</th><th scope="col" role="columnheader">改定後料金</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>普通食（基本750円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>普通食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>白米・おかゆ・アチビー（追加料金なし）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>750円</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>普通食（基本750円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>普通食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>玄米</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>850円(+100円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>普通食（基本750円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>きざみ・超きざみ・ミキサー・ソフト食（+150円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>白米・おかゆ・アチビー</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>900円(+150円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>普通食（基本750円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>きざみ・超きざみ・ミキサー・ソフト食（+150円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>玄米</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>1,000円(+250円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>病理食（基本850円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>普通食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>白米・おかゆ・アチビー（追加料金なし）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>850円(基本+100円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>病理食（基本850円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>普通食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>玄米</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>950円(+100円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>病理食（基本850円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>きざみ・超きざみ・ミキサー・ソフト食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>白米・おかゆ・アチビー</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>900円(+50円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>病理食（基本850円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>きざみ・超きざみ・ミキサー・ソフト食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>玄米</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>1,000円(+150円)</span></td></tr></tbody></table>
+-
+-</div>
+-
+-</div>
+-
+-</section>
+-
+ <section class="migrated-section white">
+ 
+ <div class="migrated-grid cols-1">
+diff --git a/src/layouts/OfficialLayout.astro b/src/layouts/OfficialLayout.astro
+index 9fd67d7..67e654b 100644
+--- a/src/layouts/OfficialLayout.astro
++++ b/src/layouts/OfficialLayout.astro
+@@ -70,7 +70,7 @@ const pageTitle = site.name + " - " + title + (pilot ? "（移行検証版）" :
+     </details>
+   </div>
+   <div class="official-page">
+-    {pilot && <div class="pilot-note">移行検証版：公式サイトの公開ページを移行しています。本番とは別の確認用です。</div>}
++    {pilot && <div class="pilot-note">確認版：変更内容をテストするためのページです。正式なご案内は本番サイトをご覧ください。</div>}
+     <header class:list={["hero",{"home-hero":homePage,"compact-service-hero":route==="/about-us/Office" || route==="/about-us/Service-1"}]} style={`--hero-image:url('${homePage ? base+"images/official/home-banner.webp" : banner}')`}>
+       {homePage ? <slot name="hero" /> : <div class="standard-hero-text"><h1 set:text={heroTitle}></h1>{heroSubtitle && <p set:text={heroSubtitle}></p>}</div>}
+     </header>
+diff --git a/src/styles/official.css b/src/styles/official.css
+index cd55b79..23f40e7 100644
+--- a/src/styles/official.css
++++ b/src/styles/official.css
+@@ -208,3 +208,34 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
+ @media(max-width:380px){.contact-button>.ud-icon{width:1.15em;height:1.15em}.purpose-button>.ud-icon{width:1.6rem;height:1.6rem;flex-basis:1.6rem}}
+ /* Give the existing long PDF button label enough room on small phones. */
+ @media(max-width:350px){.contact-content{margin-inline:-.35rem}.contact-content .contact-block{padding-inline:.7rem}.contact-content .contact-actions .contact-button{gap:.25rem;padding-inline:.28rem}}
++
++
++/* Compact, readable meal price tables (preview) */
++.price-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
++.home-fees .home-price-context{text-align:center;font-size:1.05rem;font-weight:600}
++.home-fees .home-price-table{max-width:44rem;margin:1rem auto;border:1px solid #b9b9b9;table-layout:fixed}
++.home-fees .home-price-table th,.home-fees .home-price-table td{padding:.8rem .65rem;border-bottom:1px solid #ccc;text-align:left}
++.home-fees .home-price-table th{width:66%;font-size:1.1rem;background:#fff;font-weight:650}
++.home-fees .home-price-table td{color:#212121;text-align:right;font-size:1.45rem;font-variant-numeric:tabular-nums;background:#fff4df}
++.home-fees .home-price-note{max-width:44rem;margin:.8rem auto;font-size:1rem}
++.home-fees .home-price-detail{max-width:32rem;margin:1rem auto}
++.home-fees .home-price-notice{max-width:44rem;margin:1rem auto;border:1px solid #ccc;border-radius:.4rem;padding:.6rem .8rem}
++.home-price-notice summary{font-weight:650;cursor:pointer;min-height:44px;padding:.6rem 0}
++.meal-price-section .price-date{font-size:1rem;font-weight:650;color:#333;margin:.3rem 0}
++.meal-price-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0}
++.meal-price-card{background:white;border:1px solid #aaa;border-radius:.45rem;min-width:0;overflow:hidden}
++.meal-price-card h3{font-size:1.25rem;margin:0;padding:.7rem 1rem;background:#ffd54f;color:#212121;border:0;text-align:left}
++.meal-price-matrix{border-collapse:collapse;table-layout:fixed;width:100%;font-size:1rem;line-height:1.45}
++.meal-price-matrix th,.meal-price-matrix td{border:1px solid #bbb;padding:.7rem .35rem;text-align:center;vertical-align:middle}
++.meal-price-matrix thead th{background:#f3f3f3;font-weight:700}
++.meal-price-matrix thead th:first-child{width:46%}
++.meal-price-matrix tbody th{text-align:left;font-weight:650;background:#fff}
++.meal-price-matrix td{font-weight:750;font-size:1.2rem;white-space:nowrap;color:#212121;font-variant-numeric:tabular-nums;background:#fff8e7}
++.meal-price-legend{font-size:1rem;line-height:1.65;padding-left:1.25rem}
++.meal-price-caution{border:1px solid #ad7a22;border-left:5px solid #e99300;background:#fff9e8;padding:.8rem 1rem;margin:1rem 0;font-size:1rem}
++.meal-price-caution p{margin:.4rem 0 0}
++@media(max-width:980px){.meal-price-grid{grid-template-columns:1fr}}
++@media(max-width:400px){.home-fees{margin-inline:.8rem;padding-inline:.6rem}.home-fees .home-price-table th{font-size:1rem}.home-fees .home-price-table td{font-size:1.25rem}.meal-price-matrix th,.meal-price-matrix td{padding:.65rem .22rem}.meal-price-matrix td{font-size:1.1rem}.meal-price-matrix thead th{font-size:.97rem}}
++@media(max-width:350px){.meal-price-section{padding-inline:.2rem!important}.meal-price-matrix td{font-size:1.03rem}.meal-price-matrix th{font-size:1rem}}
++
++.price-name-part{display:inline-block;white-space:nowrap}
