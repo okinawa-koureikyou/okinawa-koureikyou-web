@@ -18,6 +18,15 @@ const official = (path: string) => base + (path==='/Recruit' ? 'bosyu' : path.sl
     <div class="home-intro">
       <p set:text={home.intro}></p>
     </div>
+    <section class="home-quick" aria-labelledby="home-quick-heading">
+      <h2 id="home-quick-heading">ご希望の内容をお選びください</h2>
+      <div class="quick-grid">
+        <a class="purpose-button" href={official('/about-us/Service-1')}><span aria-hidden="true">🍱</span><span><strong>配食を利用したい</strong><small>お弁当・料金・配達エリア</small></span></a>
+        <a class="purpose-button" href={official('/about-us/Service-2')}><span aria-hidden="true">🤝</span><span><strong>生活支援を相談したい</strong><small>買い物・外出・付き添い</small></span></a>
+        <a class="purpose-button" href={site.guide}><span aria-hidden="true">📄</span><span><strong>組合に加入したい</strong><small>加入手続き・申込書</small></span></a>
+        <a class="purpose-button" href={official('/Contact')}><span aria-hidden="true">☎</span><span><strong>お問い合わせ</strong><small>本部・各事業所</small></span></a>
+      </div>
+    </section>
     <section class="home-fees" aria-labelledby="fees-heading">
       <h2 id="fees-heading" set:text={fees.title}></h2>
       <Fees />

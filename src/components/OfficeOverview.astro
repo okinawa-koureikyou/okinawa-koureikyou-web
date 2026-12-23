@@ -1,0 +1,59 @@
+---
+const offices = [
+ { number: 1, name: '配彩なは', area: '那覇市・南部方面', anchor: 'h.t9sarxjarbqg', tel: '098-884-8335', lat:26.231983, lng:127.70697 },
+ { number: 2, name: '配彩あわせ', area: '沖縄市・中部方面', anchor: 'h.uqmrs1efxx3x', tel: '098-923-0496', lat:26.316044, lng:127.83255 },
+ { number: 3, name: '配彩ナビィー', area: '恩納村・西海岸方面', anchor: 'h.7ve3t0mi6h8o', tel: '098-966-8006', lat:26.485386, lng:127.858391, approximateArea: true },
+ { number: 4, name: '配彩やんばる', area: '名護市・北部方面', anchor: 'h.dw45kyahhcn2', tel: '0980-53-5022', lat:26.599773, lng:127.963478 },
+];
+---
+<section class="migrated-section white office-overview" aria-labelledby="office-overview-title">
+ <div class="migrated-grid cols-1">
+  <div class="migrated-column">
+   <h2 id="office-overview-title">お近くの事業所を探す</h2>
+   <p>沖縄本島の4つの配食事業所をご案内します。地図の番号または下の事業所名から、住所・電話・配食エリアを確認できます。</p>
+   <div class="office-map-wrap">
+    <div id="office-map" class="office-map" aria-label="沖縄本島の事業所所在地の目安" data-offices={JSON.stringify(offices)}></div>
+    <p class="map-credit">出典：<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院（地理院タイル・淡色地図）</a> ／ 地図上の番号は事業所案内のために追加したものです。</p>
+    <p class="map-note">番号は住所・地区の位置の目安です。配達範囲や建物の正確な位置を示すものではありません。配彩ナビィーは恩納地区の目安位置です。詳しい場所・配達可否は事業所へご確認ください。</p>
+    <p id="office-map-status" role="status" class="map-status">地図の読み込み中です。下の事業所一覧はいつでも利用できます。</p>
+    <button id="office-map-reset" type="button" class="contact-button secondary" hidden>地図を全体表示に戻す</button>
+   </div>
+   <div class="office-quick-grid">
+    {offices.map(o=><a class="purpose-button office-index-link" href={'#'+o.anchor}><span class="office-map-num" aria-hidden="true">{o.number}</span><span><strong>{o.name}</strong><small>{o.area}</small></span></a>)}
+   </div>
+  </div>
+ </div>
+</section>
+<script>
+ import L from 'leaflet';
+ import 'leaflet/dist/leaflet.css';
+ const el = document.getElementById('office-map');
+ const status = document.getElementById('office-map-status');
+ const reset = document.getElementById('office-map-reset');
+ if(el && status && reset){
+  try {
+   const offices = JSON.parse(el.dataset.offices || '[]');
+   const map = L.map(el,{scrollWheelZoom:false,dragging:false,touchZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,zoomControl:false,minZoom:8,maxZoom:12});
+   L.control.zoom({zoomInTitle:'拡大する',zoomOutTitle:'縮小する'}).addTo(map);
+   const layer = L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png',{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院</a>',keepBuffer:2}).addTo(map);
+   let loaded = false;
+   layer.on('tileload',()=>{ if(!loaded){loaded=true;status.hidden=true;} });
+   layer.on('tileerror',()=>{if(!loaded){status.hidden=false;status.textContent='地図を読み込めませんでした。下の事業所一覧をご利用ください。';}});
+   const bounds = L.latLngBounds(offices.map((o:any)=>[o.lat,o.lng]));
+   const fit=()=>{map.invalidateSize();map.fitBounds(bounds,{padding:[32,36],maxZoom:11});};
+   offices.forEach((o:any)=>{
+    const marker=L.marker([o.lat,o.lng],{icon:L.divIcon({className:'office-leaflet-pin',html:'<span>'+o.number+'</span>',iconSize:[42,42],iconAnchor:[21,21]}),title:o.name+'（位置の目安）',alt:o.name+'（位置の目安）'}).addTo(map);
+    const labelMarker=()=>{const markerEl=marker.getElement();if(markerEl)markerEl.setAttribute('aria-label',o.number+' '+o.name+'（位置の目安）');};
+    marker.on('add',labelMarker);labelMarker();
+    marker.bindTooltip(o.name,{permanent:true,direction:o.number>=3?'left':'right',offset:[o.number>=3?-24:24,0],opacity:1,className:'office-marker-label'});
+    const node=document.createElement('div');
+    const strong=document.createElement('strong');strong.textContent=o.name;node.append(strong,document.createElement('br'));
+    const txt=document.createElement('span');txt.textContent=o.approximateArea?'恩納地区の目安':'住所付近の目安';node.append(txt,document.createElement('br'));
+    const link=document.createElement('a');link.href='#'+o.anchor;link.textContent='住所・電話・配食エリアを見る';link.addEventListener('click',()=>map.closePopup());node.append(link);
+    marker.bindPopup(node);
+   });
+   fit();reset.hidden=false;reset.addEventListener('click',fit);
+   let ro=new ResizeObserver(fit);ro.observe(el);
+  }catch(e){status.hidden=false;status.textContent='地図を表示できません。下の事業所一覧をご利用ください。';}
+ }
+</script>

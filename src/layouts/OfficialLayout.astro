@@ -15,6 +15,23 @@ const pageTitle = site.name + " - " + title + (pilot ? "（移行検証版）" :
 <html lang="ja">
 <head>
   <meta charset="utf-8" />
+  {!pilot && <>
+    <!-- 旧Google Sitesと同じGA4計測ID。公式ドメインのみ計測する。 -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-35ZCHHET85"></script>
+    <script is:inline>
+      if (window.location.hostname === 'www.okinawa-koureikyou.com') {
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){window.dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-35ZCHHET85', {
+          page_location: window.location.origin + window.location.pathname,
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false
+        });
+      }
+    </script>
+  </>}
+
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   {pilot && <meta name="robots" content="noindex,nofollow" />}
   <meta name="description" content={description} />
@@ -51,7 +68,7 @@ const pageTitle = site.name + " - " + title + (pilot ? "（移行検証版）" :
   </div>
   <div class="official-page">
     {pilot && <div class="pilot-note">移行検証版：公式サイトの公開ページを移行しています。本番とは別の確認用です。</div>}
-    <header class:list={["hero",{"home-hero":homePage}]} style={`--hero-image:url('${homePage ? base+"images/official/home-banner.webp" : banner}')`}>
+    <header class:list={["hero",{"home-hero":homePage,"compact-service-hero":route==="/about-us/Office" || route==="/about-us/Service-1"}]} style={`--hero-image:url('${homePage ? base+"images/official/home-banner.webp" : banner}')`}>
       {homePage ? <slot name="hero" /> : <div class="standard-hero-text"><h1 set:text={heroTitle}></h1>{heroSubtitle && <p set:text={heroSubtitle}></p>}</div>}
     </header>
     <main id="main" class:list={[{"home-main":homePage,"wide-main":heroSubtitle || route?.startsWith("/bosyu") || route?.startsWith("/about-us") || route==="/blog"}]} tabindex="-1">

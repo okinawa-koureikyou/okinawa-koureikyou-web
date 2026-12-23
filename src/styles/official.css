@@ -94,3 +94,57 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px 
 #site-query{width:100%;min-height:56px;font-size:1.125rem;padding:.6rem .85rem;border:2px solid #6b6b6b;border-radius:.4rem;background:white;color:#202020}
 #site-search-form button{cursor:pointer;font-family:inherit}
 #search-results{padding-left:1.3rem;font-size:1.1rem}#search-results li{margin:.5rem 0}#search-results a{color:#124d93}
+
+/* 2026-12-23: home, meal service and office accessibility trial only */
+.hero.home-hero{min-height:252px}.home-motto p{margin-bottom:.85rem}
+.home-content,.meal-page,.office-page{font-size:1.125rem;line-height:1.8}
+.hero.compact-service-hero{min-height:220px}
+.home-quick{padding:1.15rem clamp(1rem,5vw,4rem);background:#fff}
+.home-quick h2,.meal-quick h2,.office-overview h2{font-size:clamp(1.35rem,3vw,1.75rem);margin:0 0 1rem;line-height:1.4}
+.quick-grid,.office-quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.purpose-button{min-height:76px;display:flex;gap:.7rem;align-items:center;border:2px solid #985200;background:#ff9800;color:#212121;text-decoration:none!important;border-radius:.5rem;padding:.75rem .85rem;font-size:1.15rem;line-height:1.45;text-align:left}
+.purpose-button:hover{background:#ffb340}.purpose-button:focus-visible{outline-offset:3px}
+.purpose-button>span:first-child{font-size:1.5rem;flex:none;line-height:1.1}
+.purpose-button strong,.purpose-button small{display:block}.purpose-button small{font-size:1rem;font-weight:500}
+.migrated-content a.purpose-button{color:#212121}
+.meal-page .meal-quick{border-bottom:5px solid #ffd54f}.meal-page .meal-introduction{background:#fff}
+.meal-page .meal-introduction h2{border-left:7px solid #ffd54f;padding-left:.65rem}
+.meal-page p,.office-page p{margin:.65rem 0 1rem}
+.meal-page .meal-table-note{font-size:1rem}
+.meal-prices-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:1rem;line-height:1.55}
+.meal-prices-table th,.meal-prices-table td{border:1px solid #aaa;padding:.6rem;vertical-align:top;overflow-wrap:anywhere}
+.meal-prices-table th{background:#225e8c;color:white;text-align:left}
+.meal-prices-table td:last-child{font-weight:700;font-size:1.1rem;color:#212121}
+.meal-prices-table tr:nth-child(even) td{background:#eef6fc}
+.meal-table-label{display:none}
+.office-map-wrap{border:1px solid #c3c3c3;border-radius:.5rem;background:#fff;padding:.7rem}
+.office-map{height:clamp(330px,40vw,510px);width:100%;background:#e6eef1;border:1px solid #687c85;border-radius:.35rem;z-index:0}
+.office-map .leaflet-control-zoom a{width:40px;height:40px;line-height:40px;font-size:1.6rem;color:#212121}
+.office-map .leaflet-control-attribution{font-size:.8rem}
+.office-map .leaflet-popup-content{font-size:1rem;line-height:1.65}
+.office-leaflet-pin{display:flex;align-items:center;justify-content:center;border-radius:50%;background:#ff9800;border:2px solid #212121;color:#212121;font-weight:800;font-size:1.25rem;box-shadow:0 2px 7px #0005}
+.office-map-num{display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;border:2px solid #212121;background:#ff9800;font-size:1.2rem!important}
+.office-map-wrap .map-credit,.office-map-wrap .map-note,.office-map-wrap .map-status{font-size:1rem;margin:.5rem 0;line-height:1.6}
+.office-map-wrap [hidden]{display:none!important}
+.office-map-wrap .contact-button{max-width:100%;width:100%;font-size:1rem}
+.office-quick-grid{margin-top:1rem}
+.office-quick-grid .purpose-button{background:#fff;color:#212121}
+.office-quick-grid .purpose-button:hover{background:#fff5d7}
+.office-page .office-phone{font-size:1.15rem}
+.office-page .office-job{max-width:100%;font-size:1.05rem}
+.office-page .migrated-photo img{width:100%;max-height:300px;object-fit:contain}
+@media(max-width:700px){.hero.home-hero{min-height:205px}.hero.compact-service-hero{min-height:160px}.home-content,.meal-page,.office-page{font-size:1.125rem}}
+@media(max-width:600px){.quick-grid,.office-quick-grid{grid-template-columns:1fr}
+ .meal-prices-table,.meal-prices-table tbody{display:block}
+ .meal-prices-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .meal-prices-table tr{display:block;border:1px solid #bbb;border-radius:.45rem;margin:0 0 .85rem;padding:.35rem .65rem;background:#fff}
+ .meal-prices-table td{display:grid;grid-template-columns:minmax(5.25rem,36%) minmax(0,1fr);gap:.45rem;border:0;border-bottom:1px solid #ddd;padding:.45rem .1rem;line-height:1.5;background:transparent!important;font-size:1.05rem}
+ .meal-prices-table td:last-child{border-bottom:0;font-size:1.15rem}
+ .meal-table-label{display:block;font-weight:700;font-size:.95rem}
+ .office-map{height:370px}.office-map-wrap{padding:.45rem}
+}
+.office-legacy-map summary{cursor:pointer;font-size:1.125rem;font-weight:700;padding:.8rem 0;min-height:48px;list-style-position:inside}
+.office-page .office-legacy-map .migrated-photo img{max-height:none;width:min(100%,792px)}
+
+.office-map .leaflet-tooltip.office-marker-label{background:#fff;color:#212121;opacity:1;border:1px solid #444;font-size:1rem;font-weight:700;padding:.25rem .4rem;white-space:nowrap;box-shadow:0 1px 4px #0003}
+@media(max-width:600px){.office-map .leaflet-tooltip.office-marker-label{font-size:.8rem;padding:.15rem .25rem}}
