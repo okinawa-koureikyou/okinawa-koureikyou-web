@@ -1,0 +1,32 @@
+{
+  "name": "沖縄県高齢者協同組合",
+  "home": "https://www.okinawa-koureikyou.com/",
+  "apply": "https://apply.okinawa-koureikyou.com/",
+  "guide": "https://apply.okinawa-koureikyou.com/guide/",
+  "membership": { "members": 2230, "capital": 27827000, "asOf": "2026年11月30日現在" },
+  "headOffice": { "address": "〒903-0801 沖縄県那覇市首里末吉町4-1-21 1F", "tel": "098-917-6077", "fax": "098-917-6078", "email": "oki-koureikyou@iaa.itkeeper.ne.jp", "hours": "9:00～18:00（日曜・祝日休み）" },
+  "offices": [
+    { "name": "配彩なは", "tel": "098-884-8335" },
+    { "name": "配彩あわせ", "tel": "098-923-0496" },
+    { "name": "配彩ナビィー", "tel": "098-966-8006" },
+    { "name": "配彩やんばる", "tel": "0980-53-5022" }
+  ],
+  "nav": [
+    { "label": "ホーム", "url": "/" },
+    { "label": "採用情報", "url": "/bosyu", "children": [
+      { "label": "名護エリア", "url": "/bosyu/haisai-nago" },
+      { "label": "恩納エリア", "url": "/bosyu/haisai-navi" },
+      { "label": "泡瀬エリア", "url": "/bosyu/haisai-awase" },
+      { "label": "那覇エリア", "url": "/bosyu/haisai-naha" }
+    ] },
+    { "label": "私たちについて", "url": "/about-us", "children": [
+      { "label": "配食サービス事業", "url": "/about-us/Service-1" },
+      { "label": "日常生活支援事業", "url": "/about-us/Service-2" },
+      { "label": "事業所の案内", "url": "/about-us/Office" }
+    ] },
+    { "label": "配彩だより", "url": "/blog" },
+    { "label": "お問い合わせ", "url": "/Contact", "children": [
+      { "label": "組合加入の流れ", "url": "https://apply.okinawa-koureikyou.com/guide/" }
+    ] }
+  ]
+}

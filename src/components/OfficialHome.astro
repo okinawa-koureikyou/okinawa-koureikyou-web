@@ -1,0 +1,60 @@
+---
+import OfficialLayout from '../layouts/OfficialLayout.astro';
+import { frontmatter as home } from '../content/pages/home.md';
+import { Content as Fees, frontmatter as fees } from '../content/pages/home-fees.md';
+import { Content as Greeting, frontmatter as greeting } from '../content/pages/home-greeting.md';
+import site from '../data/official-site.json';
+const base = import.meta.env.BASE_URL;
+const official = (path: string) => base + (path==='/Recruit' ? 'bosyu' : path.slice(1)) + '/';
+---
+<OfficialLayout title={home.title} description={home.description} route="/" homePage={true}>
+  <div slot="hero" class="home-motto">
+    <p set:text={home.mottoLabel}></p>
+    <h1 class="home-mottos">
+      {home.mottos.map((m:string) => <span set:text={m}></span>)}
+    </h1>
+  </div>
+  <div class="home-content">
+    <div class="home-intro">
+      <p set:text={home.intro}></p>
+    </div>
+    <section class="home-fees" aria-labelledby="fees-heading">
+      <h2 id="fees-heading" set:text={fees.title}></h2>
+      <Fees />
+      <table class="home-price-table">
+        <caption>お食事の種類　改定後料金（1食あたり）</caption>
+        <tbody>
+        {fees.prices.map((p:{name:string;amount:number}) =>
+          <tr>
+            <th scope="row" set:text={p.name}></th>
+            <td set:text={p.amount.toLocaleString('ja-JP')+'円'}></td>
+          </tr>
+        )}
+        </tbody>
+      </table>
+      <p class="home-signature" set:text={site.name}></p>
+    </section>
+    <section class="home-services" aria-label="事業・サービス">
+      {home.services.map((s:{title:string;image:string;text:string;detail?:string;url:string}) =>
+        <article class="home-service">
+          <img src={base+'images/official/'+s.image} alt={s.title} loading="lazy" />
+          <h2 set:text={s.title}></h2>
+          <p set:text={s.text}></p>
+          {s.detail && <p set:text={s.detail}></p>}
+          <a class="contact-button" href={official(s.url)} aria-label={s.title+'について詳しく見る'}>詳しく見る</a>
+        </article>
+      )}
+    </section>
+    <section class="home-greeting" aria-labelledby="greeting-heading">
+      <h2 id="greeting-heading" set:text={greeting.title}></h2>
+      <Greeting />
+    </section>
+    <section class="home-closing">
+      <p set:text={home.closing}></p>
+    </section>
+    <div class="home-actions">
+      <a class="contact-button" href={official('/about-us/Office')}>事業所を見る</a>
+      <a class="contact-button" href={official('/Recruit')}>採用情報を見る</a>
+    </div>
+  </div>
+</OfficialLayout>

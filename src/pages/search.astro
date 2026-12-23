@@ -1,0 +1,45 @@
+---
+import OfficialLayout from '../layouts/OfficialLayout.astro';
+import site from '../data/official-site.json';
+const base=import.meta.env.BASE_URL;
+const markdown=import.meta.glob('../content/pages/migrated/*.md',{eager:true});
+const raw=import.meta.glob('../content/pages/migrated/*.md',{eager:true,query:'?raw',import:'default'});
+const special=import.meta.glob('../content/pages/*.md',{eager:true,query:'?raw',import:'default'});
+const clean=(s:string)=>s.replace(/^---[\s\S]*?---\s*/,'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
+const list=Object.entries(markdown).map(([path,file]:any)=>({
+ title:file.frontmatter.title,url:base+file.frontmatter.route.slice(1)+'/',text:clean(String(raw[path]))
+}));
+list.unshift({title:'ホーム',url:base,text:Object.entries(special).filter(([p])=>p.includes('/home')).map(([p,s])=>String(s)).join(' ')});
+list.push({title:'お問い合わせ',url:base+'Contact/',text:Object.entries(special).filter(([p])=>p.includes('/contact')).map(([p,s])=>String(s)).join(' ')+'加入申込書 PDF 配食 電話'});
+list.push({title:'組合加入の流れ',url:site.guide,text:'加入申込書 PDF 作成 保存 印刷 郵送 出資金 組合員'});
+---
+<OfficialLayout title="サイト内検索" description="高齢協のページを検索" route="/search">
+  <div class="contact-block">
+    <h2>サイト内検索</h2>
+    <p>ページの名前や本文から探すことができます。</p>
+    <form id="site-search-form" role="search">
+      <label for="site-query">検索したい言葉</label>
+      <input id="site-query" name="q" type="search" placeholder="例：配食、採用、加入" autocomplete="off" />
+      <button type="submit" class="contact-button">検索する</button>
+    </form>
+    <p id="search-status" role="status"></p>
+    <ul id="search-results" data-search-index={JSON.stringify(list)}></ul>
+  </div>
+</OfficialLayout>
+<script>
+  const form=document.querySelector<HTMLFormElement>('#site-search-form')!;
+  const input=document.querySelector<HTMLInputElement>('#site-query')!;
+  const results=document.querySelector<HTMLUListElement>('#search-results')!;
+  const status=document.querySelector<HTMLElement>('#search-status')!;
+  const list=JSON.parse(results.dataset.searchIndex || '[]') as {title:string;url:string;text:string}[];
+  function search(){
+    const words=input.value.trim().normalize('NFKC').toLowerCase().split(/\s+/).filter(Boolean);
+    results.replaceChildren();
+    if(!words.length){status.textContent='検索したい言葉を入力してください。';return}
+    const matching=list.filter(x=>words.every(w=>(x.title+' '+x.text).normalize('NFKC').toLowerCase().includes(w)));
+    status.textContent=matching.length+'件見つかりました。';
+    for(const item of matching){const li=document.createElement('li');const a=document.createElement('a');a.textContent=item.title;a.href=item.url;li.append(a);results.append(li)}
+  }
+  form.addEventListener('submit',e=>{e.preventDefault();search()});
+  const q=new URLSearchParams(location.search).get('q');if(q){input.value=q;search()}
+</script>

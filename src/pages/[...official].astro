@@ -1,0 +1,44 @@
+---
+import OfficialLayout from '../layouts/OfficialLayout.astro';
+import OfficialContact from '../components/OfficialContact.astro';
+import OfficialHome from '../components/OfficialHome.astro';
+import site from '../data/official-site.json';
+export async function getStaticPaths(){
+  const files = import.meta.glob('../content/pages/migrated/*.md', {eager:true});
+  const pages = Object.values(files).map((file:any) => ({
+    params:{official:file.frontmatter.route.slice(1)},
+    props:{kind:'markdown',frontmatter:file.frontmatter,Content:file.Content}
+  }));
+  return [...pages,
+    {params:{official:'Contact'},props:{kind:'contact'}},
+    {params:{official:'ホーム'},props:{kind:'home'}},
+    {params:{official:'Recruit'},props:{kind:'old-recruit'}},
+    {params:{official:'Contact/組合加入の流れ'},props:{kind:'old-guide'}}
+  ];
+}
+const {kind,frontmatter,Content}=Astro.props;
+const base=import.meta.env.BASE_URL;
+---
+{kind === 'markdown' ? (
+  <OfficialLayout title={frontmatter.title} description={frontmatter.description} route={frontmatter.route} heroTitle={frontmatter.heroTitle} heroSubtitle={frontmatter.heroSubtitle} heroImage={frontmatter.heroImage}>
+    <div class="migrated-content">
+      <Content />
+    </div>
+  </OfficialLayout>
+) : kind === 'contact' ? <OfficialContact /> : kind === 'home' ? <OfficialHome /> : kind === 'old-guide' ? (
+  <OfficialLayout title="組合加入の流れ" description="新しい加入案内へのご案内" route="/Contact/組合加入の流れ">
+    <section class="contact-block">
+      <h2>組合加入の流れ</h2>
+      <p>お問い合わせから加入完了まで、5つのステップを新しい案内ページでご案内しています。</p>
+      <a class="contact-button" href={site.guide}>組合加入の流れを確認する</a>
+    </section>
+  </OfficialLayout>
+) : (
+  <OfficialLayout title="採用情報" description="現在の採用情報へ" route="/Recruit">
+    <section class="contact-block">
+      <h2>採用情報</h2>
+      <p>各事業所の募集情報は、現在の採用情報ページをご覧ください。</p>
+      <a class="contact-button" href={base+'bosyu/'}>採用情報を見る</a>
+    </section>
+  </OfficialLayout>
+)}
