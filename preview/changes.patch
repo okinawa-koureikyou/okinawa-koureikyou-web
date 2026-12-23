@@ -27,6 +27,60 @@ index 56807a0..219fdb0 100644
        <p class="home-signature" set:text={site.name}></p>
      </section>
      <section class="home-services" aria-label="事業・サービス">
+diff --git a/src/content/pages/migrated/about-us.md b/src/content/pages/migrated/about-us.md
+index e25664b..2e0600a 100644
+--- a/src/content/pages/migrated/about-us.md
++++ b/src/content/pages/migrated/about-us.md
+@@ -8,6 +8,12 @@ heroImage: images/migrated/d7d33f1cf0ab676c.webp
+ source: https://www.okinawa-koureikyou.com/about-us
+ ---
+ 
++<section class="migrated-section white overview-nav" aria-labelledby="about-menu"><div class="migrated-grid cols-1"><div class="migrated-column">
++<h2 id="about-menu">組合について知りたいこと</h2>
++<p>活動やサービスを知る、組合加入について確認するなど、ご希望の項目をお選びください。</p>
++<nav class="quick-grid" aria-label="組合について知りたいこと"><a class="purpose-button" href="#h.eucqgo4d0kv5"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-building"></use></svg><span><strong>組合の紹介・沿革</strong><small>設立からの歩み</small></span></a><a class="purpose-button" href="#h.i7lheqxww5rc"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-support"></use></svg><span><strong>組合が目指すもの</strong><small>3つの指針</small></span></a><a class="purpose-button" href="#h.m5jeityspzsf"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-meal"></use></svg><span><strong>組合の活動</strong><small>配食・生活支援など</small></span></a><a class="purpose-button" href="/Contact/組合加入の流れ/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-document"></use></svg><span><strong>組合に加入したい</strong><small>加入手続きのご案内</small></span></a></nav>
++</div></div></section>
++
+ <section class="migrated-section white">
+ 
+ <div class="migrated-grid cols-1">
+@@ -16,13 +22,13 @@ source: https://www.okinawa-koureikyou.com/about-us
+ 
+ <span id="h.eucqgo4d0kv5"></span>
+ 
+-### 沖縄県高齢者協同組合とは
++## 沖縄県高齢者協同組合とは
+ 
+ <br />私たちは、サービスを提供する人も受ける人も『組合員』として共に活動する協同組合です。地域の願いを形にし、安心して暮らせる持続可能な地域社会を目指しています。
+ 
+ 合言葉	: 「寝たきりにならない、しない、元気な高齢者がもっと元気に、独りぼっちの高齢者をなくそう」
+ 
+-<ul><li>1995年9月3日	設立</li><li>1997年2月	配彩なは事業所開設（那覇市）</li><li>1998年		那覇市より「食の自立支援事業」を受託</li><li>1999年7月14日	法人格取得</li><li>2000年		市町村からの委託を受けながらヘルパー養成講座を開催。1000名以上のヘルパーを養成する</li></ul>
++<h3>組合の歩み</h3><dl class="history-facts"><dt>1995年9月3日</dt><dd>設立</dd><dt>1997年2月</dt><dd>配彩なは事業所開設（那覇市）</dd><dt>1998年</dt><dd>那覇市より「食の自立支援事業」を受託</dd><dt>1999年7月14日</dt><dd>法人格取得</dd><dt>2000年</dt><dd>市町村からの委託を受けながらヘルパー養成講座を開催。1000名以上のヘルパーを養成する</dd></dl>
+ 
+ </div>
+ 
+@@ -38,7 +44,7 @@ source: https://www.okinawa-koureikyou.com/about-us
+ 
+ <span id="h.i7lheqxww5rc"></span>
+ 
+-### 沖縄県高齢者協同組合が目指すもの<br /><br />
++## 沖縄県高齢者協同組合が目指すもの
+ 
+ <ol><li>自らの手で豊かな高齢期を応援します<br />高齢者が元気に生活するための最大の福祉は「就労」であり、地域の主体者であることと考えます。<br /><br /></li><li>支えられる存在から、支える存在へ<br />配食サービス「配彩」や生活支援事業を通じ、健康的で自立した生活をサポートします。<br /><br /></li><li>協同の力で持続可能な地域づくりに挑戦します<br />地域のニーズに応える多様な事業を展開し、安心して暮らせる地域づくりに挑戦します。</li></ol>
+ 
+@@ -56,9 +62,9 @@ source: https://www.okinawa-koureikyou.com/about-us
+ 
+ <span id="h.m5jeityspzsf"></span>
+ 
+-### 組合の活動事例
++## 組合の活動事例
+ 
+-<ul><li>配彩弁当: 高齢者や健康管理が必要な方へ栄養バランスの取れた食事を提供。</li><li>生活支援事業: 買い物代行や外出支援など、日常生活をサポート。</li><li>居場所づくり事業: 多世代交流の場「みんなのお家」を推進。</li><li>地産地消・農産事業: 地域の農産物を活用した食材提供と野菜づくり。</li></ul>
++<ul class="about-activities"><li><a href="/about-us/Service-1/">配彩弁当</a>： 高齢者や健康管理が必要な方へ栄養バランスの取れた食事を提供。</li><li><a href="/about-us/Service-2/">生活支援事業</a>：買い物代行や外出支援など、日常生活をサポート。</li><li><a href="/about-us/Service-2/#h.73j1f1odhco7">居場所づくり事業</a>：多世代交流の場「みんなのお家」を推進。</li><li><a href="/about-us/Service-2/#h.guzswrkdv06">地産地消・農産事業</a>：地域の農産物を活用した食材提供と野菜づくり。</li></ul>
+ 
+ </div>
+ 
 diff --git a/src/content/pages/migrated/about-us__Service-1.md b/src/content/pages/migrated/about-us__Service-1.md
 index 12570d8..3f4b169 100644
 --- a/src/content/pages/migrated/about-us__Service-1.md
@@ -132,6 +186,475 @@ index 12570d8..3f4b169 100644
  <section class="migrated-section white">
  
  <div class="migrated-grid cols-1">
+diff --git a/src/content/pages/migrated/about-us__Service-2.md b/src/content/pages/migrated/about-us__Service-2.md
+index 3832c43..80bf78a 100644
+--- a/src/content/pages/migrated/about-us__Service-2.md
++++ b/src/content/pages/migrated/about-us__Service-2.md
+@@ -2,13 +2,19 @@
+ title: 日常生活支援事業
+ route: /about-us/Service-2
+ description: 日常生活支援事業｜沖縄県高齢者協同組合
+-heroTitle: 私たちは地域の暮らしを支える多様なサービスを提供しています
+-heroSubtitle: ''
++heroTitle: 日常生活支援事業
++heroSubtitle: 暮らしの「ちょっと困った」を、地域で支えます。
+ heroImage: images/migrated/001958ef8649a27d.webp
+ source: https://www.okinawa-koureikyou.com/about-us/Service-2
+ ---
+ 
+-<section class="migrated-section yellow">
++<section class="migrated-section white overview-nav" aria-labelledby="support-menu"><div class="migrated-grid cols-1"><div class="migrated-column">
++<h2 id="support-menu">生活のお困りごと</h2>
++<p>外出・通院・買い物など、日常生活についてお気軽にご相談ください。</p>
++<nav class="quick-grid" aria-label="生活のお困りごと"><a class="purpose-button" href="#h.aqu1yknyday4"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-support"></use></svg><span><strong>付き添い・外出</strong><small>利用の流れ・費用</small></span></a><a class="purpose-button" href="#h.3peadptiw4w7"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-meal"></use></svg><span><strong>買い物代行</strong><small>料金・利用時間</small></span></a><a class="purpose-button" href="#h.pb880hrtup2z"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-building"></use></svg><span><strong>お掃除・片付けなど</strong><small>その他の生活支援</small></span></a><a class="purpose-button" href="/Contact/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span><strong>お問い合わせ</strong><small>本部に相談する</small></span></a></nav>
++</div></div></section>
++
++<section class="migrated-section white support-section">
+ 
+ <div class="migrated-grid cols-1">
+ 
+@@ -16,11 +22,11 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-2
+ 
+ <span id="h.pb880hrtup2z"></span>
+ 
+-## 日常生活支援事業
++## 生活支援でお手伝いできること
+ 
+ 日常生活の中で、困っていることなどあれば、お気軽にご相談ください。
+ 
+-<ul><li>買い物のお手伝い(買い物代行)</li><li>外出のお手伝い (外出支援)</li><li>病院などの付添い (付添い支援)</li><li>お部屋のお掃除・お片付け、お庭やお墓などの草取り・草刈りなど) <br /><br />その他についても、お気軽にご相談ください。</li></ul>
++<ul><li>買い物のお手伝い(買い物代行)</li><li>外出のお手伝い (外出支援)</li><li>病院などの付添い (付添い支援)</li><li>お部屋のお掃除・お片付け、お庭やお墓などの草取り・草刈りなど</li><li>その他についても、お気軽にご相談ください。</li></ul>
+ 
+ </div>
+ 
+@@ -28,11 +34,11 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-2
+ 
+ </section>
+ 
+-<section class="migrated-section neutral">
++<section class="migrated-section white support-section">
+ 
+-<div class="migrated-grid cols-2">
++<div class="migrated-grid cols-2 support-services">
+ 
+-<div class="migrated-column">
++<div class="migrated-column support-service-card">
+ 
+ <span id="h.aqu1yknyday4"></span>
+ 
+@@ -50,21 +56,21 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-2
+ 
+ <span id="h.5g0ldmrt9tix"></span>
+ 
+-付き添いサポート
++<h4 class="support-rate-label">付き添いサポート</h4>
+ 
+-<ul><li><ul><li>付き添い手数料：1時間 1,500円<br />（30分ごとに500円追加）</li><li>ガソリン代：1kmあたり23円</li></ul></li></ul>
++<ul class="support-price-list"><li>付き添い手数料：1時間 1,500円<br />（30分ごとに500円追加）</li><li>ガソリン代：1kmあたり23円</li></ul>
+ 
+ <span id="h.x46wjna1zboc"></span>
+ 
+-外出サポート（目的地までの移動）
++<h4 class="support-rate-label">外出サポート（目的地までの移動）</h4>
+ 
+-<ul><li><ul><li>手数料：30km以内で1回1,500円<br />（30kmを超えるごとに500円追加）</li><li>ガソリン代：1kmあたり23円</li></ul></li></ul>
++<ul class="support-price-list"><li>手数料：30km以内で1回1,500円<br />（30kmを超えるごとに500円追加）</li><li>ガソリン代：1kmあたり23円</li></ul>
+ 
+ ※ガソリン代は変わることがあります。
+ 
+ </div>
+ 
+-<div class="migrated-column">
++<div class="migrated-column support-service-card">
+ 
+ <span id="h.3peadptiw4w7"></span>
+ 
+@@ -76,26 +82,25 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-2
+ 
+ ### どんなものを頼めるの？
+ 
+-<ul><li><ul><li>重いもの：お米や飲料水など</li><li>日用品：トイレットペーパーやティッシュなど</li></ul></li></ul>
++<ul><li>重いもの：お米や飲料水など</li><li>日用品：トイレットペーパーやティッシュなど</li></ul>
+ 
+ <span id="h.kao9st7ncdx7"></span>
+ 
+ ### サービスの料金
+ 
+-<ul><li><ul><li>商品代金 ＋ 手数料（500円～）</li><li>配食サービスを利用していない方は手数料1,000円～</li></ul></li></ul>
++<ul><li>商品代金 ＋ 手数料（500円～）</li><li>配食サービスを利用していない方は手数料1,000円～</li></ul>
+ 
+ <span id="h.dg2tuikeiuut"></span>
+ 
+ ### サービスの利用時間
+ 
+-<ul><li><ul><li>利用できる時間：午前8時30分～午後6時（予約制）</li><li>お休み：日曜日</li></ul></li></ul>
++<ul><li>利用できる時間：午前8時30分～午後6時（予約制）</li><li>お休み：日曜日</li></ul>
+ 
+ <span id="h.3eojhwl94h9f"></span>
+ 
+ ### サービスを利用するには？
+ 
+-<ol><li><ul><li>組合員に加入する必要があります。
+-<ul><li>出資金：1口 1,000円<br />（お辞めになるときは年度終了後４月に返金されます）</li></ul></li><li>一度加入すれば、サービスは何度でも利用できます！</li></ul></li></ol>
++<ol><li>組合員に加入する必要があります。<ul><li>出資金：1口 1,000円<br />（お辞めになるときは年度終了後４月に返金されます）</li></ul></li><li>一度加入すれば、サービスは何度でも利用できます！</li></ol>
+ 
+ <a class="contact-button" href="/Contact/">加入について</a>
+ 
+@@ -105,7 +110,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-2
+ 
+ </section>
+ 
+-<section class="migrated-section yellow">
++<section class="migrated-section white support-section">
+ 
+ <div class="migrated-grid cols-2">
+ 
+@@ -131,7 +136,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-2
+ 
+ </section>
+ 
+-<section class="migrated-section yellow">
++<section class="migrated-section white support-section">
+ 
+ <div class="migrated-grid cols-2">
+ 
+diff --git a/src/content/pages/migrated/blog.md b/src/content/pages/migrated/blog.md
+index 5754c0d..5f8627f 100644
+--- a/src/content/pages/migrated/blog.md
++++ b/src/content/pages/migrated/blog.md
+@@ -8,6 +8,12 @@ heroImage: images/migrated/0a9d69dcf650840c.webp
+ source: https://www.okinawa-koureikyou.com/blog
+ ---
+ 
++<section class="migrated-section white overview-nav" aria-labelledby="blog-menu"><div class="migrated-grid cols-1"><div class="migrated-column">
++<h2 id="blog-menu">配彩だよりを読む</h2>
++<p>配食の現場から寄せられた声や取り組みをご紹介します。</p>
++<nav class="quick-grid" aria-label="配彩だよりを読む"><a class="purpose-button" href="#h.64l4l4a4dr5m"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-person"></use></svg><span><strong>ご利用者様の声</strong><small>日々のお食事への感想</small></span></a><a class="purpose-button" href="#h.nhql6ar5g787"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-support"></use></svg><span><strong>安否確認の事例</strong><small>配達時の見守り</small></span></a><a class="purpose-button" href="#h.f99qyu19l2xh"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-calendar"></use></svg><span><strong>その他の取り組み</strong><small>地域活動など</small></span></a></nav>
++</div></div></section>
++
+ <section class="migrated-section white">
+ 
+ <div class="migrated-grid cols-1">
+@@ -30,7 +36,7 @@ source: https://www.okinawa-koureikyou.com/blog
+ 
+ <span id="h.64l4l4a4dr5m"></span>
+ 
+-### ご利用者様の声
++## ご利用者様の声
+ 
+ </div>
+ 
+@@ -38,7 +44,7 @@ source: https://www.okinawa-koureikyou.com/blog
+ 
+ </section>
+ 
+-<section class="migrated-section neutral">
++<section class="migrated-section white newsletter-card">
+ 
+ <div class="migrated-grid cols-1">
+ 
+@@ -56,7 +62,7 @@ source: https://www.okinawa-koureikyou.com/blog
+ 
+ </section>
+ 
+-<section class="migrated-section neutral">
++<section class="migrated-section white newsletter-card">
+ 
+ <div class="migrated-grid cols-1">
+ 
+@@ -76,7 +82,7 @@ source: https://www.okinawa-koureikyou.com/blog
+ 
+ </section>
+ 
+-<section class="migrated-section neutral">
++<section class="migrated-section white newsletter-card">
+ 
+ <div class="migrated-grid cols-1">
+ 
+@@ -94,7 +100,7 @@ source: https://www.okinawa-koureikyou.com/blog
+ 
+ </section>
+ 
+-<section class="migrated-section neutral">
++<section class="migrated-section white newsletter-card">
+ 
+ <div class="migrated-grid cols-1">
+ 
+@@ -110,7 +116,7 @@ source: https://www.okinawa-koureikyou.com/blog
+ 
+ </section>
+ 
+-<section class="migrated-section neutral">
++<section class="migrated-section white newsletter-card">
+ 
+ <div class="migrated-grid cols-1">
+ 
+@@ -134,7 +140,7 @@ source: https://www.okinawa-koureikyou.com/blog
+ 
+ <span id="h.nhql6ar5g787"></span>
+ 
+-### 安否確認の事例
++## 安否確認の事例
+ 
+ </div>
+ 
+@@ -142,7 +148,7 @@ source: https://www.okinawa-koureikyou.com/blog
+ 
+ </section>
+ 
+-<section class="migrated-section neutral">
++<section class="migrated-section white newsletter-card">
+ 
+ <div class="migrated-grid cols-1">
+ 
+@@ -158,7 +164,7 @@ source: https://www.okinawa-koureikyou.com/blog
+ 
+ </section>
+ 
+-<section class="migrated-section neutral">
++<section class="migrated-section white newsletter-card">
+ 
+ <div class="migrated-grid cols-1">
+ 
+@@ -174,7 +180,7 @@ source: https://www.okinawa-koureikyou.com/blog
+ 
+ </section>
+ 
+-<section class="migrated-section neutral">
++<section class="migrated-section white newsletter-card">
+ 
+ <div class="migrated-grid cols-1">
+ 
+@@ -198,7 +204,7 @@ source: https://www.okinawa-koureikyou.com/blog
+ 
+ <span id="h.f99qyu19l2xh"></span>
+ 
+-### その他
++## その他の取り組み
+ 
+ </div>
+ 
+@@ -206,7 +212,7 @@ source: https://www.okinawa-koureikyou.com/blog
+ 
+ </section>
+ 
+-<section class="migrated-section neutral">
++<section class="migrated-section white newsletter-card">
+ 
+ <div class="migrated-grid cols-1">
+ 
+diff --git a/src/content/pages/migrated/bosyu.md b/src/content/pages/migrated/bosyu.md
+index 9adbf0a..c81c56a 100644
+--- a/src/content/pages/migrated/bosyu.md
++++ b/src/content/pages/migrated/bosyu.md
+@@ -8,6 +8,12 @@ heroImage: images/migrated/60d631772b210858.webp
+ source: https://www.okinawa-koureikyou.com/bosyu
+ ---
+ 
++<section class="migrated-section white overview-nav" aria-labelledby="recruit-area"><div class="migrated-grid cols-1"><div class="migrated-column">
++<h2 id="recruit-area">働きたい地域をお選びください</h2>
++<p>各事業所の掲載中の勤務条件・応募方法をご確認ください。募集状況は各事業所にお問い合わせください。</p>
++<nav class="quick-grid" aria-label="働きたい地域をお選びください"><a class="purpose-button" href="/bosyu/haisai-naha/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>那覇エリア</strong><small><span class="recruit-office-name">配彩なは</span>　調理・配達</small></span></a><a class="purpose-button" href="/bosyu/haisai-awase/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>沖縄市・泡瀬エリア</strong><small><span class="recruit-office-name">配彩あわせ</span>　調理・配達</small></span></a><a class="purpose-button" href="/bosyu/haisai-navi/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>恩納村エリア</strong><small><span class="recruit-office-name">配彩ナビィー</span>　調理</small></span></a><a class="purpose-button" href="/bosyu/haisai-nago/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>名護・北部エリア</strong><small><span class="recruit-office-name">配彩やんばる</span>　調理・配達</small></span></a></nav>
++</div></div></section>
++
+ <section class="migrated-section neutral">
+ 
+ <div class="migrated-grid cols-1">
+@@ -67,43 +73,3 @@ source: https://www.okinawa-koureikyou.com/bosyu
+ </div>
+ 
+ </section>
+-
+-<section class="migrated-section neutral">
+-
+-<div class="migrated-grid cols-2">
+-
+-<div class="migrated-column">
+-
+-<a class="contact-button" href="/bosyu/haisai-naha/">那覇エリアを支える</a>
+-
+-</div>
+-
+-<div class="migrated-column">
+-
+-<a class="contact-button" href="/bosyu/haisai-awase/">沖縄市エリアを支える</a>
+-
+-</div>
+-
+-</div>
+-
+-</section>
+-
+-<section class="migrated-section neutral">
+-
+-<div class="migrated-grid cols-2">
+-
+-<div class="migrated-column">
+-
+-<a class="contact-button" href="/bosyu/haisai-navi/">恩納村エリアを支える</a>
+-
+-</div>
+-
+-<div class="migrated-column">
+-
+-<a class="contact-button" href="/bosyu/haisai-nago/">北部エリアを支える</a>
+-
+-</div>
+-
+-</div>
+-
+-</section>
+diff --git a/src/content/pages/migrated/bosyu__haisai-awase.md b/src/content/pages/migrated/bosyu__haisai-awase.md
+index e85040a..3927ddf 100644
+--- a/src/content/pages/migrated/bosyu__haisai-awase.md
++++ b/src/content/pages/migrated/bosyu__haisai-awase.md
+@@ -8,6 +8,8 @@ heroImage: images/migrated/d7d33f1cf0ab676c.webp
+ source: https://www.okinawa-koureikyou.com/bosyu/haisai-awase
+ ---
+ 
++<section class="migrated-section white job-contact-top"><div class="migrated-grid cols-1"><div class="migrated-column"><h2>応募・お問い合わせ</h2><p>掲載されている勤務条件・募集状況は、配彩あわせへご確認ください。</p><a class="contact-button job-phone" href="tel:098-923-0496"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>電話で問い合わせる<span class="phone-number">098-923-0496</span></span></a><a class="contact-button secondary" href="/bosyu/">他の地域の採用情報を見る</a></div></div></section>
++
+ <section class="migrated-section neutral">
+ 
+ <div class="migrated-grid cols-1">
+@@ -18,7 +20,7 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-awase
+ 
+ ## 調理スタッフ
+ 
+-<ul><li>雇用形態		: パート</li><li>資格			: 未経験者歓迎</li><li>勤務時間		: ①6:30～14:30 ②9:30～14:00 ③10:30～15:30 (シフト制、勤務時間相談可)</li><li>休日			: 日曜+平日2～3日 (週3～4勤務)</li><li>給与			: 時給1,090円+交通費</li><li>待遇			: 雇用・労災、駐車場有、交通費支給</li><li>応募方法		: 電話連絡の上、履歴書持参（写真付）</li><li>連絡先		: 098-923-0496 (担当: 宮城)</li></ul>
++<dl class="job-facts"><dt>雇用形態</dt><dd>パート</dd><dt>資格</dt><dd>未経験者歓迎</dd><dt>勤務時間</dt><dd>①6:30～14:30 ②9:30～14:00 ③10:30～15:30 (シフト制、勤務時間相談可)</dd><dt>休日</dt><dd>日曜+平日2～3日 (週3～4勤務)</dd><dt>給与</dt><dd>時給1,090円+交通費</dd><dt>待遇</dt><dd>雇用・労災、駐車場有、交通費支給</dd><dt>応募方法</dt><dd>電話連絡の上、履歴書持参（写真付）</dd><dt>連絡先</dt><dd>098-923-0496 (担当: 宮城)</dd></dl>
+ 
+ </div>
+ 
+@@ -36,7 +38,7 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-awase
+ 
+ ## 配達スタッフ
+ 
+-<ul><li>雇用形態		: パート</li><li>資格			: 未経験者歓迎</li><li>勤務時間		: 14:30～18:00(3.5H)</li><li>休日			: 日曜+平日2～3日 (週3～4勤務)</li><li>給与			: 時給1,090円+交通費</li><li>待遇			: 雇用・労災、駐車場有、交通費支給</li><li>応募方法		: 電話連絡の上、履歴書持参（写真付）</li><li>連絡先		: 098-923-0496 (担当: 宮城)</li></ul>
++<dl class="job-facts"><dt>雇用形態</dt><dd>パート</dd><dt>資格</dt><dd>未経験者歓迎</dd><dt>勤務時間</dt><dd>14:30～18:00(3.5H)</dd><dt>休日</dt><dd>日曜+平日2～3日 (週3～4勤務)</dd><dt>給与</dt><dd>時給1,090円+交通費</dd><dt>待遇</dt><dd>雇用・労災、駐車場有、交通費支給</dd><dt>応募方法</dt><dd>電話連絡の上、履歴書持参（写真付）</dd><dt>連絡先</dt><dd>098-923-0496 (担当: 宮城)</dd></dl>
+ 
+ </div>
+ 
+@@ -50,7 +52,7 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-awase
+ 
+ <div class="migrated-column">
+ 
+-<a class="contact-button" href="tel:098-923-0496"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>問い合わせる</span></a>
++<a class="contact-button" href="tel:098-923-0496"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>電話で問い合わせる<span class="phone-number">098-923-0496</span></span></a>
+ 
+ </div>
+ 
+diff --git a/src/content/pages/migrated/bosyu__haisai-nago.md b/src/content/pages/migrated/bosyu__haisai-nago.md
+index 62ae0cf..bb1865d 100644
+--- a/src/content/pages/migrated/bosyu__haisai-nago.md
++++ b/src/content/pages/migrated/bosyu__haisai-nago.md
+@@ -8,6 +8,8 @@ heroImage: images/migrated/d7d33f1cf0ab676c.webp
+ source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
+ ---
+ 
++<section class="migrated-section white job-contact-top"><div class="migrated-grid cols-1"><div class="migrated-column"><h2>応募・お問い合わせ</h2><p>掲載されている勤務条件・募集状況は、配彩やんばるへご確認ください。</p><a class="contact-button job-phone" href="tel:0980-53-5022"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>電話で問い合わせる<span class="phone-number">0980-53-5022</span></span></a><a class="contact-button secondary" href="/bosyu/">他の地域の採用情報を見る</a></div></div></section>
++
+ <section class="migrated-section neutral">
+ 
+ <div class="migrated-grid cols-1">
+@@ -18,7 +20,7 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
+ 
+ ## 調理スタッフ (名護市)
+ 
+-<ul><li>雇用形態		: パート/フルタイム</li><li>資格			: 未経験者歓迎</li><li>勤務時間		: 6:00～15:30内の5～6hシフト (※6:00出勤は週1程度)</li><li>休日			: 週休2日(日曜+平日1日)</li><li>給与			: 時給1,090円+交通費（調理師手当3,000円あり）</li><li>待遇			: 雇用・労災、駐車場有、交通費支給</li><li>応募方法		: 電話連絡の上、履歴書持参（写真付）</li><li>連絡先		: 0980-53-5022 (担当: 高良)</li></ul>
++<dl class="job-facts"><dt>雇用形態</dt><dd>パート/フルタイム</dd><dt>資格</dt><dd>未経験者歓迎</dd><dt>勤務時間</dt><dd>6:00～15:30内の5～6hシフト (※6:00出勤は週1程度)</dd><dt>休日</dt><dd>週休2日(日曜+平日1日)</dd><dt>給与</dt><dd>時給1,090円+交通費（調理師手当3,000円あり）</dd><dt>待遇</dt><dd>雇用・労災、駐車場有、交通費支給</dd><dt>応募方法</dt><dd>電話連絡の上、履歴書持参（写真付）</dd><dt>連絡先</dt><dd>0980-53-5022 (担当: 高良)</dd></dl>
+ 
+ </div>
+ 
+@@ -36,7 +38,7 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
+ 
+ ## 調理スタッフ (東村)
+ 
+-<ul><li>雇用形態		: パート/フルタイム</li><li>資格			: 未経験者歓迎</li><li>勤務時間		: 6:00～15:30内の5～6hシフト (※6:00出勤は週1程度)</li><li>休日			: 週休2日(日曜+平日1日)</li><li>給与			: 時給1,090円+交通費（調理師手当3,000円あり）</li><li>待遇			: 雇用・労災、駐車場有、交通費支給</li><li>応募方法		: 電話連絡の上、履歴書持参（写真付）</li><li>連絡先		:0980-53-5022 (担当: 高良)</li></ul>
++<dl class="job-facts"><dt>雇用形態</dt><dd>パート/フルタイム</dd><dt>資格</dt><dd>未経験者歓迎</dd><dt>勤務時間</dt><dd>6:00～15:30内の5～6hシフト (※6:00出勤は週1程度)</dd><dt>休日</dt><dd>週休2日(日曜+平日1日)</dd><dt>給与</dt><dd>時給1,090円+交通費（調理師手当3,000円あり）</dd><dt>待遇</dt><dd>雇用・労災、駐車場有、交通費支給</dd><dt>応募方法</dt><dd>電話連絡の上、履歴書持参（写真付）</dd><dt>連絡先</dt><dd>0980-53-5022 (担当: 高良)</dd></dl>
+ 
+ </div>
+ 
+@@ -54,7 +56,7 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
+ 
+ ## 配達スタッフ
+ 
+-<ul><li>雇用形態		: パート</li><li>資格			: 未経験者歓迎</li><li>勤務時間		: 15:15～18:15 (3h)</li><li>休日			: 日曜</li><li>給与			: 時給1,090円+交通費</li><li>待遇			: 雇用・労災、駐車場有、交通費支給</li><li>応募方法		: 電話連絡の上、履歴書持参（写真付）</li><li>連絡先		: 0980-53-5022 (担当: 高良)</li></ul>
++<dl class="job-facts"><dt>雇用形態</dt><dd>パート</dd><dt>資格</dt><dd>未経験者歓迎</dd><dt>勤務時間</dt><dd>15:15～18:15 (3h)</dd><dt>休日</dt><dd>日曜</dd><dt>給与</dt><dd>時給1,090円+交通費</dd><dt>待遇</dt><dd>雇用・労災、駐車場有、交通費支給</dd><dt>応募方法</dt><dd>電話連絡の上、履歴書持参（写真付）</dd><dt>連絡先</dt><dd>0980-53-5022 (担当: 高良)</dd></dl>
+ 
+ </div>
+ 
+@@ -68,7 +70,7 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
+ 
+ <div class="migrated-column">
+ 
+-<a class="contact-button" href="tel:0980-53-5022"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>問い合わせる</span></a>
++<a class="contact-button" href="tel:0980-53-5022"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>電話で問い合わせる<span class="phone-number">0980-53-5022</span></span></a>
+ 
+ </div>
+ 
+diff --git a/src/content/pages/migrated/bosyu__haisai-naha.md b/src/content/pages/migrated/bosyu__haisai-naha.md
+index bb5aed5..9ee64e5 100644
+--- a/src/content/pages/migrated/bosyu__haisai-naha.md
++++ b/src/content/pages/migrated/bosyu__haisai-naha.md
+@@ -8,6 +8,8 @@ heroImage: images/migrated/9c52dbf88ada74d6.webp
+ source: https://www.okinawa-koureikyou.com/bosyu/haisai-naha
+ ---
+ 
++<section class="migrated-section white job-contact-top"><div class="migrated-grid cols-1"><div class="migrated-column"><h2>応募・お問い合わせ</h2><p>掲載されている勤務条件・募集状況は、配彩なはへご確認ください。</p><a class="contact-button job-phone" href="tel:098-884-8335"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>電話で問い合わせる<span class="phone-number">098-884-8335</span></span></a><a class="contact-button secondary" href="/bosyu/">他の地域の採用情報を見る</a></div></div></section>
++
+ <section class="migrated-section white">
+ 
+ <div class="migrated-grid cols-2">
+@@ -24,9 +26,9 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-naha
+ 
+ ## 調理スタッフ
+ 
+-<ul><li><ul><li><ul><li>雇用形態		: パート/フルタイム</li><li>資格			: 未経験者歓迎</li><li>勤務時間		: 6:30～16:30内で5～6hシフト制</li><li>休日			: 週休2日(日曜+平日1日)</li><li>給与			: 時給1,090円+交通費（調理師手当3,000円あり）</li><li>待遇			: 雇用・労災、駐車場有、交通費支給</li><li>応募方法		: 電話連絡の上、履歴書持参（写真付）</li><li>連絡先		: 098-884-8335 (担当: 比嘉)</li></ul></li></ul></li></ul>
++<dl class="job-facts"><dt>雇用形態</dt><dd>パート/フルタイム</dd><dt>資格</dt><dd>未経験者歓迎</dd><dt>勤務時間</dt><dd>6:30～16:30内で5～6hシフト制</dd><dt>休日</dt><dd>週休2日(日曜+平日1日)</dd><dt>給与</dt><dd>時給1,090円+交通費（調理師手当3,000円あり）</dd><dt>待遇</dt><dd>雇用・労災、駐車場有、交通費支給</dd><dt>応募方法</dt><dd>電話連絡の上、履歴書持参（写真付）</dd><dt>連絡先</dt><dd>098-884-8335 (担当: 比嘉)</dd></dl>
+ 
+-<a class="contact-button" href="tel:098-884-8335"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>問い合わせる</span></a>
++<a class="contact-button" href="tel:098-884-8335"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>電話で問い合わせる<span class="phone-number">098-884-8335</span></span></a>
+ 
+ </div>
+ 
+@@ -52,9 +54,9 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-naha
+ 
+ <p class="text-center">地域に笑顔と栄養をお届け</p>
+ 
+-<ul><li><ul><li><ul><li>雇用形態		: パート</li><li>資格			: 未経験者歓迎</li><li>勤務時間		: 15:00～18:30 (3.5h)</li><li>休日			: 日曜</li><li>給与			: 1,090円+交通費</li><li>待遇			: 雇用・労災、駐車場有、交通費支給</li><li>応募方法		: 電話連絡の上、履歴書持参（写真付）</li><li>連絡先		: 098-884-8335 (担当: 比嘉)</li></ul></li></ul></li></ul>
++<dl class="job-facts"><dt>雇用形態</dt><dd>パート</dd><dt>資格</dt><dd>未経験者歓迎</dd><dt>勤務時間</dt><dd>15:00～18:30 (3.5h)</dd><dt>休日</dt><dd>日曜</dd><dt>給与</dt><dd>1,090円+交通費</dd><dt>待遇</dt><dd>雇用・労災、駐車場有、交通費支給</dd><dt>応募方法</dt><dd>電話連絡の上、履歴書持参（写真付）</dd><dt>連絡先</dt><dd>098-884-8335 (担当: 比嘉)</dd></dl>
+ 
+-<a class="contact-button" href="tel:098-884-8335"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>問い合わせる</span></a>
++<a class="contact-button" href="tel:098-884-8335"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>電話で問い合わせる<span class="phone-number">098-884-8335</span></span></a>
+ 
+ </div>
+ 
+diff --git a/src/content/pages/migrated/bosyu__haisai-navi.md b/src/content/pages/migrated/bosyu__haisai-navi.md
+index 03038b3..fac10b4 100644
+--- a/src/content/pages/migrated/bosyu__haisai-navi.md
++++ b/src/content/pages/migrated/bosyu__haisai-navi.md
+@@ -8,6 +8,8 @@ heroImage: images/migrated/d7d33f1cf0ab676c.webp
+ source: https://www.okinawa-koureikyou.com/bosyu/haisai-navi
+ ---
+ 
++<section class="migrated-section white job-contact-top"><div class="migrated-grid cols-1"><div class="migrated-column"><h2>応募・お問い合わせ</h2><p>掲載されている勤務条件・募集状況は、配彩ナビィーへご確認ください。</p><a class="contact-button job-phone" href="tel:098-966-8006"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>電話で問い合わせる<span class="phone-number">098-966-8006</span></span></a><a class="contact-button secondary" href="/bosyu/">他の地域の採用情報を見る</a></div></div></section>
++
+ <section class="migrated-section white">
+ 
+ <div class="migrated-grid cols-2">
+@@ -24,9 +26,9 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-navi
+ 
+ ## 調理スタッフ
+ 
+-<ul><li><ul><li><ul><li>雇用形態		: パート</li><li>資格			: 未経験者歓迎</li><li>勤務時間		: 6:00～15:30内の5～6hシフト (※6:00出勤は週1程度)</li><li>休日			: 週休3～4日 (日曜+平日)</li><li>給与			: 時給1,090円+交通費（調理師手当3,000円あり）</li><li>待遇			: 雇用・労災、駐車場有、交通費支給</li><li>応募方法		: 電話連絡の上、履歴書持参（写真付）</li><li>連絡先		: 098-966-8006 (担当: 金城)</li></ul></li></ul></li></ul>
++<dl class="job-facts"><dt>雇用形態</dt><dd>パート</dd><dt>資格</dt><dd>未経験者歓迎</dd><dt>勤務時間</dt><dd>6:00～15:30内の5～6hシフト (※6:00出勤は週1程度)</dd><dt>休日</dt><dd>週休3～4日 (日曜+平日)</dd><dt>給与</dt><dd>時給1,090円+交通費（調理師手当3,000円あり）</dd><dt>待遇</dt><dd>雇用・労災、駐車場有、交通費支給</dd><dt>応募方法</dt><dd>電話連絡の上、履歴書持参（写真付）</dd><dt>連絡先</dt><dd>098-966-8006 (担当: 金城)</dd></dl>
+ 
+-<a class="contact-button" href="tel:098-966-8006"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>問い合わせる</span></a>
++<a class="contact-button" href="tel:098-966-8006"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>電話で問い合わせる<span class="phone-number">098-966-8006</span></span></a>
+ 
+ </div>
+ 
 diff --git a/src/layouts/OfficialLayout.astro b/src/layouts/OfficialLayout.astro
 index 9fd67d7..67e654b 100644
 --- a/src/layouts/OfficialLayout.astro
@@ -145,11 +668,69 @@ index 9fd67d7..67e654b 100644
      <header class:list={["hero",{"home-hero":homePage,"compact-service-hero":route==="/about-us/Office" || route==="/about-us/Service-1"}]} style={`--hero-image:url('${homePage ? base+"images/official/home-banner.webp" : banner}')`}>
        {homePage ? <slot name="hero" /> : <div class="standard-hero-text"><h1 set:text={heroTitle}></h1>{heroSubtitle && <p set:text={heroSubtitle}></p>}</div>}
      </header>
+diff --git a/src/pages/search.astro b/src/pages/search.astro
+index c580966..4f54008 100644
+--- a/src/pages/search.astro
++++ b/src/pages/search.astro
+@@ -1,4 +1,5 @@
+ ---
++import SiteIcon from '../components/SiteIcon.astro';
+ import OfficialLayout from '../layouts/OfficialLayout.astro';
+ import site from '../data/official-site.json';
+ const base=import.meta.env.BASE_URL;
+@@ -16,14 +17,21 @@ list.push({title:'組合加入の流れ',url:site.guide,text:'加入申込書 PD
+ <OfficialLayout title="サイト内検索" description="高齢協のページを検索" route="/search">
+   <div class="contact-block">
+     <h2>サイト内検索</h2>
+-    <p>ページの名前や本文から探すことができます。</p>
++    <p>お探しのことを入力するか、よく使われる項目をお選びください。</p>
+     <form id="site-search-form" role="search">
+       <label for="site-query">検索したい言葉</label>
+       <input id="site-query" name="q" type="search" placeholder="例：配食、採用、加入" autocomplete="off" />
+-      <button type="submit" class="contact-button">検索する</button>
++      <div class="search-actions"><button type="submit" class="contact-button"><SiteIcon name="search" />検索する</button><button type="button" class="contact-button secondary" id="search-clear">入力を消す</button></div>
+     </form>
+     <p id="search-status" role="status"></p>
+-    <ul id="search-results" data-search-index={JSON.stringify(list)}></ul>
++    <ul class="search-result-list" id="search-results" data-search-index={JSON.stringify(list)}></ul>
++    <nav class="search-shortcuts" aria-label="よく使われる項目">
++      <a class="purpose-button" href={base+'about-us/Service-1/#meal-prices'}><SiteIcon name="yen" /><span><strong>お弁当の料金</strong></span></a>
++      <a class="purpose-button" href={base+'about-us/Office/'}><SiteIcon name="pin" /><span><strong>事業所・配達地域</strong></span></a>
++      <a class="purpose-button" href={base+'bosyu/'}><SiteIcon name="person" /><span><strong>求人・採用情報</strong></span></a>
++      <a class="purpose-button" href={base+'Contact/組合加入の流れ/'}><SiteIcon name="document" /><span><strong>組合加入の流れ</strong></span></a>
++    </nav>
++
+   </div>
+ </OfficialLayout>
+ <script>
+@@ -32,14 +40,20 @@ list.push({title:'組合加入の流れ',url:site.guide,text:'加入申込書 PD
+   const results=document.querySelector<HTMLUListElement>('#search-results')!;
+   const status=document.querySelector<HTMLElement>('#search-status')!;
+   const list=JSON.parse(results.dataset.searchIndex || '[]') as {title:string;url:string;text:string}[];
++  const normalize=(s:string)=>s.normalize('NFKC').toLowerCase();
++  const synonyms=[['求人','採用','募集'],['弁当','お弁当','配食','配彩'],['申込','申し込み','申込み','加入'],['電話','連絡先','問い合わせ','お問い合わせ'],['買い物','買物','生活支援'],['配達地域','お届け地域','配達エリア','事業所']];
++  const aliases=(word:string)=>synonyms.find(group=>group.includes(word)) || [word];
+   function search(){
+     const words=input.value.trim().normalize('NFKC').toLowerCase().split(/\s+/).filter(Boolean);
+     results.replaceChildren();
+     if(!words.length){status.textContent='検索したい言葉を入力してください。';return}
+-    const matching=list.filter(x=>words.every(w=>(x.title+' '+x.text).normalize('NFKC').toLowerCase().includes(w)));
+-    status.textContent=matching.length+'件見つかりました。';
++    const matching=list.filter(x=>words.every(w=>aliases(w).some(a=>normalize(x.title+' '+x.text).includes(a))));
++    const score=(x:typeof list[number])=>words.reduce((sum,w)=>sum+4*Number(aliases(w).some(a=>normalize(x.title).includes(a)))+2*Number(aliases(w).includes('採用')&&x.url.includes('/bosyu/')),0);
++    matching.sort((a,b)=>score(b)-score(a));
++    status.textContent=matching.length?matching.length+'件見つかりました。':'該当するページがありません。別の言葉で検索するか、上の項目からお探しください。';
+     for(const item of matching){const li=document.createElement('li');const a=document.createElement('a');a.textContent=item.title;a.href=item.url;li.append(a);results.append(li)}
+   }
+   form.addEventListener('submit',e=>{e.preventDefault();search()});
++  document.querySelector('#search-clear')?.addEventListener('click',()=>{input.value='';results.replaceChildren();status.textContent='';input.focus()});
+   const q=new URLSearchParams(location.search).get('q');if(q){input.value=q;search()}
+ </script>
 diff --git a/src/styles/official.css b/src/styles/official.css
-index cd55b79..23f40e7 100644
+index cd55b79..7de42e7 100644
 --- a/src/styles/official.css
 +++ b/src/styles/official.css
-@@ -208,3 +208,34 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
+@@ -208,3 +208,73 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
  @media(max-width:380px){.contact-button>.ud-icon{width:1.15em;height:1.15em}.purpose-button>.ud-icon{width:1.6rem;height:1.6rem;flex-basis:1.6rem}}
  /* Give the existing long PDF button label enough room on small phones. */
  @media(max-width:350px){.contact-content{margin-inline:-.35rem}.contact-content .contact-block{padding-inline:.7rem}.contact-content .contact-actions .contact-button{gap:.25rem;padding-inline:.28rem}}
@@ -184,3 +765,42 @@ index cd55b79..23f40e7 100644
 +@media(max-width:350px){.meal-price-section{padding-inline:.2rem!important}.meal-price-matrix td{font-size:1.03rem}.meal-price-matrix th{font-size:1rem}}
 +
 +.price-name-part{display:inline-block;white-space:nowrap}
++
++/* Remaining page readability improvements, preview only */
++.overview-nav{border-bottom:5px solid #ffd54f}
++.overview-nav h2{margin:0 0 .4rem}
++.overview-nav p{margin:.5rem 0 1rem;line-height:1.65}
++.overview-nav .purpose-button{min-height:76px}
++.support-section{margin-bottom:.75rem}
++.support-services{gap:1rem;align-items:start}
++.support-service-card{border:1px solid #c8c8c8;background:white;border-radius:.5rem;padding:clamp(.75rem,2vw,1.25rem);min-width:0}
++.support-service-card h2{border-bottom:4px solid #ffd54f;padding-bottom:.45rem}
++.support-rate-label{font-size:1.1rem;background:#fff3d2;padding:.55rem .65rem;margin:1rem 0 .4rem}
++.support-price-list{padding-left:1.15rem;line-height:1.7}
++.job-contact-top{border-bottom:5px solid #ffd54f}
++.job-phone .phone-number,.phone-number{display:block;white-space:nowrap;font-weight:750;font-variant-numeric:tabular-nums}
++.job-facts,.history-facts{display:grid;grid-template-columns:minmax(6.4rem,27%) minmax(0,1fr);border-top:1px solid #ccc;border-left:1px solid #ccc;margin:1rem 0;font-size:1rem;line-height:1.65}
++.job-facts dt,.history-facts dt{font-weight:700;background:#fff3d2;padding:.6rem .5rem;border-bottom:1px solid #ccc;border-right:1px solid #ccc}
++.job-facts dd,.history-facts dd{margin:0;padding:.6rem .65rem;border-bottom:1px solid #ccc;border-right:1px solid #ccc;background:#fff;overflow-wrap:anywhere}
++.about-activities li{padding:.5rem 0}
++.about-activities a{font-weight:700}
++.newsletter-card{border:1px solid #d7d7d7;border-radius:.4rem;margin:.6rem 0;background:#fff}
++.search-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;margin:1rem 0 1.5rem}
++.search-shortcuts .purpose-button{min-height:60px}
++.search-actions{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:.6rem 0}
++.search-actions button{font-family:inherit;cursor:pointer}
++.search-result-list{list-style:none!important;padding:0!important;display:grid;gap:.55rem}
++.search-result-list a{display:block;min-height:48px;padding:.8rem;border:1px solid #b4b4b4;border-left:5px solid #ff9800;border-radius:.35rem;font-weight:700;text-decoration:underline;color:#124d93;background:white}
++@media(max-width:600px){
++ .search-shortcuts,.search-actions{grid-template-columns:1fr}
++ .job-facts,.history-facts{grid-template-columns:minmax(5.6rem,35%) minmax(0,1fr)}
++ .job-facts dd,.history-facts dd{padding:.5rem}
++ .support-services{grid-template-columns:1fr!important}
++ .support-service-card{padding:.85rem}
++}
++@media(max-width:350px){
++ .job-facts,.history-facts{grid-template-columns:1fr;border-right:1px solid #ccc}
++ .job-facts dt,.history-facts dt,.job-facts dd,.history-facts dd{border-right:0}
++ .home-motto .home-mottos{font-size:clamp(.98rem,5vw,1.2rem);line-height:1.9}
++ .home-mottos span{white-space:nowrap}
++}
