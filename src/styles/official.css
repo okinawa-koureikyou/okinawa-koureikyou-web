@@ -194,3 +194,17 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px 
 .office-map .leaflet-tooltip.office-marker-label{font-size:1.05rem;padding:.25rem .45rem;border:2px solid #26343d;background:#fff;color:#152630}
 .office-leaflet-pin.office-pin-selected{outline:3px solid #8b4a00;outline-offset:3px;box-shadow:0 3px 12px #0007}
 @media(max-width:600px){.office-map{height:420px}.office-map .leaflet-tooltip.office-marker-label{font-size:.9rem;padding:.2rem .3rem;border-width:1.5px}}
+
+/* Shared universal-design line icons: legible, device-independent, paired with text. */
+.ud-icon-sprite{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+.ud-icon{display:inline-block;width:1.35em;height:1.35em;flex:none;vertical-align:-.28em;color:inherit;stroke:currentColor}
+.purpose-button>.ud-icon{width:1.8rem;height:1.8rem;flex:0 0 1.8rem}
+.contact-button>.ud-icon{width:1.35em;height:1.35em;flex:none}
+.office-phone-label>.ud-icon{height:1.25em;width:1.25em}
+.mobilemenu>summary{gap:.35rem}.mobilemenu>summary>.ud-icon{width:1.25rem;height:1.25rem}
+.footer-grid h2 .ud-icon{width:1.4em;height:1.4em;margin-right:.2em}
+.ud-icon-heading{display:flex;align-items:flex-start;gap:.5rem}
+.ud-icon-heading>.ud-icon{flex:none;width:1.35em;height:1.35em;margin-top:.1em}
+@media(max-width:380px){.contact-button>.ud-icon{width:1.15em;height:1.15em}.purpose-button>.ud-icon{width:1.6rem;height:1.6rem;flex-basis:1.6rem}}
+/* Give the existing long PDF button label enough room on small phones. */
+@media(max-width:350px){.contact-content{margin-inline:-.35rem}.contact-content .contact-block{padding-inline:.7rem}.contact-content .contact-actions .contact-button{gap:.25rem;padding-inline:.28rem}}

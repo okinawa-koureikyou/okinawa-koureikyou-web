@@ -42,7 +42,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-2
 
 ### 利用の流れ
 
-<ol><li>お迎え<br />自宅からスタート！<br />↓</li><li>目的地へ移動<br />病院や好きな場所まで。<br />↓</li><li>お送り<br />行き終わったら、自宅までお送りします。</li></ol>
+<ol><li>お迎え<br />自宅からスタート！</li><li>目的地へ移動<br />病院や好きな場所まで。</li><li>お送り<br />行き終わったら、自宅までお送りします。</li></ol>
 
 <span id="h.6se474gqs3jo"></span>
 

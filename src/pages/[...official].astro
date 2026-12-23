@@ -1,4 +1,5 @@
 ---
+import SiteIcon from '../components/SiteIcon.astro';
 import OfficialLayout from '../layouts/OfficialLayout.astro';
 import OfficialContact from '../components/OfficialContact.astro';
 import OfficialHome from '../components/OfficialHome.astro';
@@ -28,9 +29,9 @@ const base=import.meta.env.BASE_URL;
       <nav class="office-jump" aria-label="事業所案内のページ内メニュー">
         <h2>どの情報をお探しですか？</h2>
         <div class="office-jump-grid">
-          <a class="purpose-button" href="#delivery-areas"><span aria-hidden="true">▧</span><span><strong>配達エリア</strong><small>お住まいの地域から探す</small></span></a>
-          <a class="purpose-button" href="#office-locations"><span aria-hidden="true">📍</span><span><strong>事業所の所在地</strong><small>地図で場所を確認する</small></span></a>
-          <a class="purpose-button" href="#office-details"><span aria-hidden="true">☎</span><span><strong>各事業所の案内</strong><small>住所・電話・事業所の目標</small></span></a>
+          <a class="purpose-button" href="#delivery-areas"><SiteIcon name="map" /><span><strong>配達エリア</strong><small>お住まいの地域から探す</small></span></a>
+          <a class="purpose-button" href="#office-locations"><SiteIcon name="pin" /><span><strong>事業所の所在地</strong><small>地図で場所を確認する</small></span></a>
+          <a class="purpose-button" href="#office-details"><SiteIcon name="building" /><span><strong>各事業所の案内</strong><small>住所・電話・事業所の目標</small></span></a>
         </div>
       </nav>
       <DeliveryAreaMap /><OfficeOverview /></>}

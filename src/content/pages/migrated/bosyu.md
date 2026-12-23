@@ -36,7 +36,7 @@ source: https://www.okinawa-koureikyou.com/bosyu
 
 ### ご飯をつくることが好きな方
 
-<p class="text-center">調理スタッフ🍳</p>
+<p class="text-center"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pan"></use></svg> 調理スタッフ</p>
 
 </div>
 
@@ -48,7 +48,7 @@ source: https://www.okinawa-koureikyou.com/bosyu
 
 ### 安心を届けることが好きな方
 
-<p class="text-center">配達スタッフ🚗</p>
+<p class="text-center"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-truck"></use></svg> 配達スタッフ</p>
 
 </div>
 
@@ -60,7 +60,7 @@ source: https://www.okinawa-koureikyou.com/bosyu
 
 ### 食器をケアできる丁寧な方
 
-<p class="text-center">洗い物スタッフ🍽</p>
+<p class="text-center"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-dish"></use></svg> 洗い物スタッフ</p>
 
 </div>
 

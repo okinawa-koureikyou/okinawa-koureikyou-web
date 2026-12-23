@@ -1,4 +1,5 @@
 ---
+import SiteIcon from './SiteIcon.astro';
 import OfficialLayout from '../layouts/OfficialLayout.astro';
 import { Content as Membership, frontmatter } from '../content/pages/contact.md';
 import { Content as ExistingMembership } from '../content/pages/contact-member.md';
@@ -9,8 +10,8 @@ import site from '../data/official-site.json';
     <section class="contact-block" aria-labelledby="new-member">
       <h2 id="new-member">① 組合に加入したい方</h2>
       <div class="contact-actions">
-        <a class="contact-button" href={site.apply}><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8M8 16h8"/></svg><span>加入申込書を作成する（PDF）</span></a>
-        <a class="contact-button secondary" href={site.guide}><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 4h8l1 2 1-2h8v16h-8l-1 2-1-2H3zM12 6v16"/></svg><span>組合加入の流れ</span></a>
+        <a class="contact-button" href={site.apply}><SiteIcon name="document" /><span>加入申込書を作成する（PDF）</span></a>
+        <a class="contact-button secondary" href={site.guide}><SiteIcon name="book" /><span>組合加入の流れ</span></a>
       </div>
       <Membership />
     </section>
@@ -20,7 +21,7 @@ import site from '../data/official-site.json';
     <section class="contact-block" aria-labelledby="contact-office">
       <h2 id="contact-office">③ お問い合わせ・ご相談</h2>
       <p>ご質問・ご相談は組合本部へお気軽にお問い合わせください。</p><p>受付時間：{site.headOffice.hours}</p>
-      <div class="contact-actions"><a class="contact-button" href={'tel:'+site.headOffice.tel}>☎ 本部に電話：{site.headOffice.tel}</a><a class="contact-button secondary" href={'mailto:'+site.headOffice.email}>✉ メールで問い合わせる</a></div>
+      <div class="contact-actions"><a class="contact-button" href={'tel:'+site.headOffice.tel}><SiteIcon name="phone" /><span>本部に電話：{site.headOffice.tel}</span></a><a class="contact-button secondary" href={'mailto:'+site.headOffice.email}><SiteIcon name="mail" /><span>メールで問い合わせる</span></a></div>
     </section>
     <section class="contact-block" aria-labelledby="meal-contact">
       <h2 id="meal-contact">④ 配食サービスのお問い合わせ</h2>

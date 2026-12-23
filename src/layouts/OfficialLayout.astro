@@ -1,4 +1,6 @@
 ---
+import SiteIcon from '../components/SiteIcon.astro';
+import SiteIconSprite from '../components/SiteIconSprite.astro';
 import site from '../data/official-site.json';
 import '../styles/official.css';
 interface Props { title: string; description: string; route?: string; homePage?: boolean; heroTitle?: string; heroSubtitle?: string; heroImage?: string }
@@ -38,6 +40,7 @@ const pageTitle = site.name + " - " + title + (pilot ? "（移行検証版）" :
   <title set:text={pageTitle}></title>
 </head>
 <body>
+  <SiteIconSprite />
   <a class="skip" href="#main">本文に移動</a>
   <aside class="official-sidebar">
     <a href={base} class="brand">
@@ -45,7 +48,7 @@ const pageTitle = site.name + " - " + title + (pilot ? "（移行検証版）" :
       <span set:text={site.name}></span>
     </a>
     <nav aria-label="サイトメニュー">
-      <a href={base+"search/"}>⌕ サイト内検索</a>
+      <a href={base+"search/"}><SiteIcon name="search" /> サイト内検索</a>
       {site.nav.map(item => item.children ? (
         <details open={route===item.url || route?.startsWith(item.url+'/')}>
           <summary>{item.label}</summary><a href={to(item.url)} aria-current={route===item.url?'page':undefined}>{item.label}トップ</a>
@@ -59,9 +62,9 @@ const pageTitle = site.name + " - " + title + (pilot ? "（移行検証版）" :
       <img src={logo} alt={site.name} width="680" height="118" />
     </a>
     <details class="mobilemenu">
-      <summary>☰ メニュー</summary>
+      <summary><SiteIcon name="menu" /> メニュー</summary>
       <nav aria-label="サイトメニュー">
-      <a href={base+"search/"}>⌕ サイト内検索</a>
+      <a href={base+"search/"}><SiteIcon name="search" /> サイト内検索</a>
       {site.nav.map(item => item.children ? <details><summary>{item.label}</summary><a href={to(item.url)} aria-current={route===item.url?'page':undefined}>{item.label}トップ</a>{item.children.map(child=><a class="child" href={to(child.url)} aria-current={route===child.url?'page':undefined}>{child.label}</a>)}</details> : <a href={to(item.url)} aria-current={route===item.url?'page':undefined}>{item.label}</a>)}
     </nav>
     </details>
@@ -83,8 +86,8 @@ const pageTitle = site.name + " - " + title + (pilot ? "（移行検証版）" :
       </div>
       <div class="footer-banner">
         <div class="footer-inner footer-grid">
-          <section><h2>🚙 配食のお問い合わせ（各事業所）</h2><ul>{site.offices.map(o=><li>{o.name}：<a href={tel(o.tel)}>{o.tel}</a></li>)}</ul></section>
-          <section><h2>🤝 組合のお問い合わせ</h2><p><strong>（生協）{site.name}（本部）</strong><br/>{site.headOffice.address}</p><p>電話：<a href={tel(site.headOffice.tel)}>{site.headOffice.tel}</a> / Fax：{site.headOffice.fax}<br/>営業時間：{site.headOffice.hours}</p><p><a href={to('/about-us')}>私たちについて</a>　<a href={to('/bosyu')}>採用情報</a></p></section>
+          <section><h2><SiteIcon name="truck" /> 配食のお問い合わせ（各事業所）</h2><ul>{site.offices.map(o=><li>{o.name}：<a href={tel(o.tel)}>{o.tel}</a></li>)}</ul></section>
+          <section><h2><SiteIcon name="support" /> 組合のお問い合わせ</h2><p><strong>（生協）{site.name}（本部）</strong><br/>{site.headOffice.address}</p><p>電話：<a href={tel(site.headOffice.tel)}>{site.headOffice.tel}</a> / Fax：{site.headOffice.fax}<br/>営業時間：{site.headOffice.hours}</p><p><a href={to('/about-us')}>私たちについて</a>　<a href={to('/bosyu')}>採用情報</a></p></section>
         </div>
         <p class="copyright">© 生活協同組合・沖縄県高齢者協同組合. All Rights Reserved.</p>
       </div>
