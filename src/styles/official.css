@@ -393,3 +393,118 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px 
 .meal-community-card .contact-button{max-width:100%;white-space:normal;min-height:56px}
 .meal-guideline{margin:1rem 0 0;font-size:1rem;line-height:1.6}
 @media(max-width:700px){.meal-promise-grid,.meal-community-grid{grid-template-columns:1fr}.meal-promise-grid>li{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:.3rem .75rem;align-items:start;padding:.85rem}.meal-promise-icon{grid-row:1/3;margin:0}.meal-promise-grid h4,.meal-promise-grid p{grid-column:2;margin:0}.meal-municipality-list{grid-template-columns:repeat(2,minmax(0,1fr))}.meal-community-card .contact-button{width:100%}}
+
+/* 全ページ共通デザイン再調整：旧サイトのバナー・余白・書体を整理。 */
+:root{--coop-content-width:1100px;--coop-surface:#fff;--coop-rule:#e1ddd5;}
+body{background:#fff}
+.official-sidebar{width:230px;padding:1.5rem 1rem;border-right:1px solid var(--coop-rule)}
+.official-page{margin-left:230px}
+.brand{margin:0 .65rem 1.55rem;gap:.7rem;font-size:1.05rem;font-weight:700;line-height:1.45}
+.brand img{width:100%;max-width:190px}
+.official-sidebar nav a,.official-sidebar nav summary{border-radius:.25rem}
+.hero:not(.home-hero){min-height:168px;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,34%);align-items:stretch;place-items:stretch;background:var(--coop-accent-pale);border-bottom:4px solid var(--coop-accent-main);text-align:left}
+.hero:not(.home-hero)::after{content:"";display:block;background:var(--hero-image) center/cover no-repeat}
+.standard-hero-text{min-width:0;max-width:none;align-self:center;text-align:left;padding:1.35rem clamp(1.15rem,4vw,3rem)}
+.hero:not(.home-hero) .standard-hero-text h1{display:block;color:#212121;background:none;padding:0;margin:0;font-size:clamp(1.45rem,3vw,2.1rem);font-weight:750;line-height:1.35;text-shadow:none;overflow-wrap:anywhere}
+.standard-hero-text p{color:#3e3931;background:none;text-shadow:none;padding:0;margin:.55rem 0 0;font-size:1.05rem;font-weight:500;line-height:1.6}
+.hero.home-hero{min-height:224px;border-bottom:4px solid var(--coop-accent-main);background-image:linear-gradient(#152b3db8,#152b3db8),var(--hero-image);text-align:left;justify-items:start;padding:1.25rem clamp(1.15rem,4vw,3rem)}
+.home-motto{text-align:left}
+.home-motto p{font-size:1rem;margin:0 0 .5rem}
+.home-motto .home-mottos{font-size:clamp(1.25rem,2.5vw,1.75rem);line-height:1.55;white-space:normal}
+.home-mottos span{white-space:normal!important}
+#main:not(.wide-main):not(.home-main){padding:clamp(1rem,3vw,2rem);font-size:1.125rem;line-height:1.75}
+.migrated-content,.home-content,.contact-content,.meal-page,.office-page{font-size:1.125rem;line-height:1.75}
+.migrated-section{padding:clamp(1.05rem,2.75vw,2rem) clamp(1rem,4vw,3rem)}
+.migrated-section.neutral{background:#fff}
+.migrated-section.neutral .migrated-column{padding:0;background:transparent}
+.migrated-grid{max-width:var(--coop-content-width)}
+.migrated-content>section+section{border-top:1px solid var(--coop-rule)}
+.migrated-content h2,.home-content h2,.contact-content h2{line-height:1.4}
+.migrated-content h2{font-size:clamp(1.35rem,2.7vw,1.8rem)}
+.migrated-content h3{font-size:clamp(1.18rem,2.4vw,1.45rem)}
+.migrated-content .job-card h3,.migrated-content .newsletter-story h3{font-size:1.23rem}
+.migrated-content p,.contact-content p,.contact-content ul,.support-choice p,.support-flow li>span:not(.support-step-number),.support-faq-list details p{font-size:1.125rem;line-height:1.75}
+.migrated-content .job-facts,.migrated-content .history-facts{font-size:1.125rem}
+.migrated-content .job-facts dt,.migrated-content .job-facts dd{padding:.6rem .75rem}
+.home-intro,.home-closing{background:var(--coop-accent-light);padding:1.2rem clamp(1rem,4vw,3rem);text-align:left}
+.home-intro p,.home-closing p{max-width:var(--coop-content-width);margin:auto}
+.home-fees,.home-greeting,.home-service{border:1px solid var(--coop-rule);border-radius:.65rem}
+.home-fees h2,.home-greeting h2{color:#212121;text-align:left;font-size:clamp(1.35rem,2.7vw,1.8rem)}
+.home-services{align-items:stretch}
+.home-service h2{text-align:left;font-size:1.3rem}
+.contact-block{border-color:var(--coop-rule)}
+.migrated-content .overview-nav{background:var(--coop-accent-pale)}
+.migrated-content .overview-nav .quick-grid{margin-top:.8rem}
+.migrated-content .meal-type-note,.migrated-content .support-footnote,.migrated-content .meal-price-caution{font-size:1rem;line-height:1.65}
+.about-principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;padding:0!important;list-style:none}
+.about-principles>li{padding:1rem;border:1px solid var(--coop-accent-edge);border-radius:.55rem;margin:0;background:var(--coop-accent-pale)}
+.about-principles h3{font-size:1.15rem;margin:0 0 .6rem}
+.about-principles p{margin:0}
+.about-activities{padding:0!important;list-style:none;display:grid;gap:.65rem}
+.about-activities>li{border:1px solid var(--coop-rule);border-radius:.4rem;padding:.75rem}
+.newsletter-intro{padding-bottom:.4rem}
+.newsletter-group h2{border-left:5px solid var(--coop-accent-main);padding-left:.75rem;margin:0 0 1rem}
+.newsletter-stories{display:grid;gap:.9rem}
+.newsletter-story{border:1px solid var(--coop-rule);border-radius:.6rem;background:#fff;padding:1rem clamp(.9rem,2vw,1.4rem)}
+.newsletter-story h3{margin:0 0 .65rem;color:#212121}
+.newsletter-story p{margin:.5rem 0 .7rem}
+.newsletter-story .newsletter-source{font-size:1rem;color:#554d40;text-align:right;margin:.6rem 0 0}
+.recruit-role-grid .migrated-column{border:1px solid var(--coop-rule);border-radius:.65rem;padding:1rem;display:flex;flex-direction:column}
+.recruit-role-grid{align-items:stretch}
+.recruit-role-grid .migrated-photo{margin:0 0 .6rem;background:var(--coop-accent-pale);border-radius:.5rem}
+.recruit-role-grid .migrated-photo img{width:100%;height:180px;object-fit:contain}
+.recruit-role-grid h3{font-size:1.18rem;margin:0 0 .4rem}
+.recruit-role-label{font-weight:700;margin-top:auto!important}
+.job-contact-top{border-bottom:0;background:var(--coop-accent-pale)!important}
+.job-contact-top .migrated-column{max-width:760px;margin:auto;width:100%}
+.job-card-stack{display:grid;gap:1rem}
+.job-card{border:1px solid var(--coop-rule);border-radius:.65rem;padding:clamp(.85rem,2vw,1.25rem);background:#fff;min-width:0;scroll-margin-top:1rem}
+.job-card h3{margin:0 0 1rem;padding-bottom:.65rem;border-bottom:2px solid var(--coop-accent-line)}
+.job-card-body{display:grid;gap:1rem;align-items:start;min-width:0}
+.job-card-photo .job-card-body{grid-template-columns:minmax(0,30%) minmax(0,1fr)}
+.job-card .migrated-photo{margin:0;background:var(--coop-accent-pale);border-radius:.4rem}
+.job-card .migrated-photo img{width:100%;height:auto;max-height:240px;object-fit:contain}
+.job-card .job-facts{margin:0;width:100%}
+.job-bottom-actions{margin:1.4rem auto 0;max-width:36rem}
+.official-footer{border-top:4px solid var(--coop-accent-main);background:var(--coop-accent-pale);font-size:1rem}
+.official-footer .footer-inner{max-width:var(--coop-content-width);padding:1.15rem clamp(1rem,3vw,2rem)}
+.official-footer .footer-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.2rem}
+.official-footer h2{font-size:1.14rem;line-height:1.4;margin:0 0 .6rem}
+.footer-office-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem;list-style:none;padding:0!important;margin:0}
+.footer-office-list a,.footer-hq-phone{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:58px;background:#fff;border:1px solid var(--coop-accent-border);border-radius:.38rem;padding:.4rem .6rem;text-decoration:none;line-height:1.45;color:#212121}
+.footer-office-list a>span{font-size:.93rem;font-weight:600}
+.footer-office-list a>strong,.footer-hq-phone strong{font-variant-numeric:tabular-nums;font-size:1rem;white-space:nowrap}
+.footer-hq-phone{flex-direction:row;gap:.5rem;align-items:center;justify-content:flex-start;min-height:48px}
+.footer-hq-phone strong{font-size:1.2rem}
+.footer-office-list a:hover,.footer-hq-phone:hover{background:var(--coop-accent-light)}
+.official-footer .footer-hours,.official-footer .footer-address{margin:.45rem 0;font-size:.95rem;line-height:1.55;overflow-wrap:anywhere}
+.footer-links{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.95rem}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px;color:#124d93;text-underline-offset:.15em}
+.official-footer .footer-members{padding-top:0;padding-bottom:.6rem}
+.footer-members details{border-top:1px solid var(--coop-rule);padding:.15rem 0}
+.footer-members summary{font-weight:700;cursor:pointer;min-height:44px;padding:.55rem 0;line-height:1.5}
+.footer-members details p{margin:.5rem 0}
+.official-footer .copyright{font-size:.84rem;padding:.55rem .75rem;margin:0;background:var(--coop-accent-heading)}
+@media(max-width:900px){
+ .official-sidebar{display:none}.official-page{margin:0}
+ .official-footer .footer-grid{grid-template-columns:1fr;gap:.85rem}
+ .mobilebar{border-bottom:1px solid var(--coop-rule);min-height:58px}
+}
+@media(max-width:700px){
+ .hero:not(.home-hero){min-height:128px;grid-template-columns:minmax(0,1fr) minmax(0,29%)}
+ .standard-hero-text{padding:1rem .95rem}
+ .hero:not(.home-hero) .standard-hero-text h1{font-size:clamp(1.32rem,6vw,1.75rem)}
+ .standard-hero-text p{font-size:1rem;margin:.4rem 0 0}
+ .hero.home-hero{min-height:184px;padding:1.05rem 1rem}
+ .home-motto .home-mottos{font-size:clamp(1.12rem,5vw,1.5rem)}
+ .home-motto p{font-size:.93rem}
+ .about-principles{grid-template-columns:1fr}
+ .job-card-photo .job-card-body{grid-template-columns:1fr}
+ .job-card .migrated-photo img{max-height:190px}
+ .job-card .job-facts{font-size:1.05rem}
+ .recruit-role-grid .migrated-photo img{height:160px}
+ .official-footer .footer-inner{padding: .9rem 1rem}
+ .official-footer .footer-members{padding-top:0}
+ .footer-office-list a{padding:.4rem .45rem}
+}
+@media(max-width:350px){.footer-office-list a>strong{font-size:.9rem}.footer-office-list a>span{font-size:.9rem}.hero:not(.home-hero){grid-template-columns:minmax(0,1fr) minmax(72px,28%)}.standard-hero-text{padding:.8rem}.migrated-content .job-facts dt,.migrated-content .job-facts dd{padding:.5rem}}

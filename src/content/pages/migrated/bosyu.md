@@ -14,25 +14,9 @@ source: https://www.okinawa-koureikyou.com/bosyu
 <nav class="quick-grid" aria-label="働きたい地域をお選びください"><a class="purpose-button" href="/bosyu/haisai-naha/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>那覇エリア</strong><small><span class="recruit-office-name">配彩なは</span>　調理・配達</small></span></a><a class="purpose-button" href="/bosyu/haisai-awase/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>沖縄市・泡瀬エリア</strong><small><span class="recruit-office-name">配彩あわせ</span>　調理・配達</small></span></a><a class="purpose-button" href="/bosyu/haisai-navi/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>恩納村エリア</strong><small><span class="recruit-office-name">配彩ナビィー</span>　調理</small></span></a><a class="purpose-button" href="/bosyu/haisai-nago/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>名護・北部エリア</strong><small><span class="recruit-office-name">配彩やんばる</span>　調理・配達</small></span></a></nav>
 </div></div></section>
 
-<section class="migrated-section neutral">
-
-<div class="migrated-grid cols-1">
-
-<div class="migrated-column">
-
-<span id="h.72joeyumpgt5"></span>
-
-### 一緒に地域を支えるこんな方を募集しています
-
-</div>
-
-</div>
-
-</section>
-
-<section class="migrated-section white">
-
-<div class="migrated-grid cols-3">
+<section class="migrated-section white recruit-roles" aria-labelledby="h.72joeyumpgt5">
+<div class="migrated-grid cols-1"><div class="migrated-column"><h2 id="h.72joeyumpgt5">一緒に地域を支えるこんな方を募集しています</h2></div></div>
+<div class="migrated-grid cols-3 recruit-role-grid">
 
 <div class="migrated-column">
 
@@ -42,7 +26,7 @@ source: https://www.okinawa-koureikyou.com/bosyu
 
 ### ご飯をつくることが好きな方
 
-<p class="text-center"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pan"></use></svg> 調理スタッフ</p>
+<p class="recruit-role-label"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pan"></use></svg> 調理スタッフ</p>
 
 </div>
 
@@ -54,7 +38,7 @@ source: https://www.okinawa-koureikyou.com/bosyu
 
 ### 安心を届けることが好きな方
 
-<p class="text-center"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-truck"></use></svg> 配達スタッフ</p>
+<p class="recruit-role-label"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-truck"></use></svg> 配達スタッフ</p>
 
 </div>
 
@@ -66,7 +50,7 @@ source: https://www.okinawa-koureikyou.com/bosyu
 
 ### 食器をケアできる丁寧な方
 
-<p class="text-center"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-dish"></use></svg> 洗い物スタッフ</p>
+<p class="recruit-role-label"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-dish"></use></svg> 洗い物スタッフ</p>
 
 </div>
 
