@@ -1,8 +1,8 @@
 diff --git a/src/components/OfficialContact.astro b/src/components/OfficialContact.astro
-index b276339..f2c44af 100644
+index b276339..2f5f7cd 100644
 --- a/src/components/OfficialContact.astro
 +++ b/src/components/OfficialContact.astro
-@@ -7,26 +7,49 @@ import site from '../data/official-site.json';
+@@ -7,26 +7,51 @@ import site from '../data/official-site.json';
  ---
  <OfficialLayout title={frontmatter.title} description={frontmatter.description} route={frontmatter.route}>
    <div class="contact-content">
@@ -24,9 +24,12 @@ index b276339..f2c44af 100644
 +      <p class="contact-note">申込書はPDFを保存・印刷して、組合の案内に従って提出します。紙の申込書をご希望の方は本部にご相談ください。</p>
        <Membership />
      </section>
-     <section class="contact-block">
+-    <section class="contact-block">
 -      <details class="member-details" id="existing-member"><summary>② すでに組合員の方（変更・脱退）</summary><ExistingMembership /></details>
-+      <details class="member-details" id="existing-member"><summary>② すでに組合員の方（変更・脱退）</summary><ExistingMembership /><p>手続きについては<a href="#contact-office">組合本部にご相談ください。</a></p></details>
++    <section class="contact-block" aria-labelledby="existing-member">
++      <h2 id="existing-member">② すでに組合員の方</h2>
++      <p>氏名・住所の変更、出資口数の変更、脱退の手続きについてご案内します。</p>
++      <details class="member-details contact-member-detail" id="existing-member-details"><summary>手続きの詳しい内容を見る</summary><ExistingMembership /><p>手続きについては<a href="#contact-office">組合本部にご相談ください。</a></p></details>
      </section>
      <section class="contact-block" aria-labelledby="contact-office">
        <h2 id="contact-office">③ お問い合わせ・ご相談</h2>
@@ -48,7 +51,7 @@ index b276339..f2c44af 100644
 +<script>
 +  function openMemberSection() {
 +    if (location.hash === '#existing-member') {
-+      const details = document.querySelector<HTMLDetailsElement>('#existing-member');
++      const details = document.querySelector<HTMLDetailsElement>('#existing-member-details');
 +      if (details) details.open = true;
 +    }
 +  }
@@ -139,23 +142,245 @@ index e25664b..2e0600a 100644
  </div>
  
 diff --git a/src/content/pages/migrated/about-us__Service-1.md b/src/content/pages/migrated/about-us__Service-1.md
-index 12570d8..3f4b169 100644
+index 12570d8..9417203 100644
 --- a/src/content/pages/migrated/about-us__Service-1.md
 +++ b/src/content/pages/migrated/about-us__Service-1.md
-@@ -192,56 +192,27 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
+@@ -8,6 +8,18 @@ heroImage: images/migrated/137c5ca4d8c453f6.webp
+ source: https://www.okinawa-koureikyou.com/about-us/Service-1
+ ---
  
++<section class="migrated-section white meal-introduction meal-welcome" aria-labelledby="meal-welcome-heading">
++<div class="migrated-grid cols-2 meal-welcome-grid">
++<div class="migrated-column meal-welcome-photo"><figure class="migrated-photo"><img src="/images/migrated/48e41eca705560f0.webp" alt="ご飯とおかずを盛り合わせた配彩の普通食弁当" width="622" height="401" fetchpriority="high" /><figcaption>配彩弁当（普通食の一例）</figcaption></figure></div>
++<div class="migrated-column meal-welcome-text">
++<span id="h.mmxiqaarttx4"></span><span id="配食サービス事業"></span><span id="h.zdgdnjn8vucn"></span><span id="生活習慣病予防をめざす-配彩の健康応援弁当"></span>
++<h2 id="meal-welcome-heading">毎日の食事を、ご自宅へ</h2>
++<p>管理栄養士が考えたメニューを日替わりでお届けします。高齢の方や食事に配慮が必要な方の暮らしを支えます。</p>
++<ul class="meal-feature-list"><li><strong>栄養バランスに配慮</strong>　手づくりを基本としたお弁当</li><li><strong>昼食・夕食</strong>　どちらかだけの利用も可能</li><li><strong>安否確認</strong>　お届け時にお声がけ</li></ul>
++<a class="contact-button" href="#meal-types">お弁当の種類を見る</a>
++</div></div>
++</section>
++
+ <section class="migrated-section white meal-quick" aria-labelledby="meal-quick-title">
+ <div class="migrated-grid cols-1">
+ <div class="migrated-column">
+@@ -22,295 +34,76 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
+ </div>
  </section>
  
--<section class="migrated-section yellow">
+-<section class="migrated-section white meal-introduction">
 -
+-<div class="migrated-grid cols-2">
+-
+-<div class="migrated-column">
+-
+-<span id="h.mmxiqaarttx4"></span>
+-
+-## 配食サービス事業
+-
+-高齢者をはじめ、健康管理に注意されている方々を支援するため、管理栄養士が作成したメニュ ーで健康支援弁当をお届けします。<br />また、市町村「食の自立支援事業」委託サービスをはじめ、デイサービスなどの介護・福祉施設、保育園などの子育て施設等への配食も対応しています。お気軽にご相談ください。
+-
+-</div>
+-
+-<div class="migrated-column">
+-
+-<figure class="migrated-photo"><img src="/images/migrated/b3c032d4c145126b.webp" alt="掲載写真" loading="lazy" /></figure>
+-
+-</div>
+-
+-</div>
+-
+-</section>
+-
+-<section class="migrated-section white meal-introduction">
+-
+-<div class="migrated-grid cols-1">
+-
+-<div class="migrated-column">
+-
+-<span id="h.mcq0098gvynr"></span>
+-
+-## 様々な利用者様に合わせたお食事を提供しております
+-
+-<br />私たちは、
+-
+-那覇市、浦添市、宜野湾市、沖縄市、うるま市、名護市、南風原町、西原町、本部町、中城村、読谷村、恩納村、宜野座村、今帰仁村、東村、豊見城市、大宜味村
+-
+-からの「高齢者等『食』の自立支援事業」の受託事業所として配食サービスを行っています。
+-
+-（<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000158814.html">地域高齢者等の健康支援を推進する配食事業の栄養管理に関するガイドライン：厚生労働省</a>）
+-
+-</div>
+-
+-</div>
+-
+-</section>
+-
+-<section class="migrated-section white">
+-
+-<div class="migrated-grid cols-1">
+-
+-<div class="migrated-column">
+-
+-<span id="h.qij5gvhbq4p6"></span>
+-
+-### 配食三原則
+-
+-</div>
+-
+-</div>
+-
+-</section>
+-
+-<section class="migrated-section white">
+-
+-<div class="migrated-grid cols-1">
+-
+-<div class="migrated-column">
+-
+-<ol><li>配達時、ご利用者の安否確認を必ず行います。</li><li>ご利用者の健康を考えたカロリーで制限食にも対応します。</li><li>安心安全な食材を使用します。</li></ol>
+-
+-</div>
+-
+-</div>
+-
+-</section>
+-
+-<section class="migrated-section white">
+-
+-<div class="migrated-grid cols-1">
+-
+-<div class="migrated-column">
+-
+-<span id="h.zdgdnjn8vucn"></span>
+-
+-## 生活習慣病予防をめざす 配彩の健康応援弁当
+-
+-</div>
+-
+-</div>
+-
+-</section>
+-
+-<section class="migrated-section white">
+-
+-<div class="migrated-grid cols-1">
+-
+-<div class="migrated-column">
+-
+-<figure class="migrated-photo"><img src="/images/migrated/48e41eca705560f0.webp" alt="掲載写真" loading="lazy" /></figure>
+-
+-</div>
+-
+-</div>
+-
+-</section>
+-
+-<section class="migrated-section neutral">
+-
+-<div class="migrated-grid cols-1">
+-
+-<div class="migrated-column">
+-
+-<p class="text-center">栄養バランスがとれた食事</p>
+-
+-管理栄養士が考えたメニューで、栄養バランスのとれた昼食や夕食を日替わりでお届けします。（１食あたり500〜600kcal）<br /><br />
+-
+-<p class="text-center">健康をサポートするごはん</p>
+-
+-減塩や低脂肪の「生活習慣予防食」「長寿サポート食」です<br /><br />
+-
+-<p class="text-center">やさしい味つけ＆手づくり</p>
+-
+-食材そのものの味を活かして、体にやさしい味つけにしています。お弁当は「手づくり」が基本です。<br /><br />
+-
+-<p class="text-center">特別な食事にも対応</p>
+-
+-糖尿病用の食事、透析を受けている方用の食事、腎臓に負担をかけない食事など、特別な食事や制限が必要な食事の方にも対応します。<br /><br />
+-
+-<p class="text-center">栄養士さんに相談OK</p>
+-
+-他にも食事制限がある方は、栄養士が相談にのってくれるので安心です！
+-
+-</div>
+-
+-</div>
+-
+-</section>
+-
+-<section class="migrated-section white">
+-
+-<div class="migrated-grid cols-1">
+-
+-<div class="migrated-column">
+-
+-<span id="h.aenubew4ctfa"></span>
+-
+-## 配彩弁当のご案内
+-
+-</div>
+-
+-</div>
+-
+-</section>
+-
+-<section class="migrated-section white">
+-
++<section class="migrated-section white meal-types" aria-labelledby="meal-types">
++<div class="migrated-grid cols-1"><div class="migrated-column">
++<span id="h.aenubew4ctfa"></span><span id="配彩弁当のご案内"></span>
++<h2 id="meal-types">どんなお弁当が合いますか？</h2>
++<p>食事の種類と、噛む力に合わせた食事の形態をお選びいただけます。組み合わせや食事制限については、事業所へご相談ください。</p>
++<h3 class="meal-type-group">① 食事の種類</h3>
++<div class="meal-type-grid">
++<article class="meal-type-card">
++<figure class="meal-type-photo"><img src="/images/migrated/48e41eca705560f0.webp" alt="普通食のお弁当の例" width="622" height="401" loading="lazy" /></figure>
++<h4>普通食</h4><p>栄養バランスに配慮した日替わりの食事です。</p><p>主食は白米・おかゆ・アチビー、または玄米から選べます。</p>
++<a class="contact-button secondary" href="#price-ordinary">普通食の料金を見る</a>
++</article>
++<article class="meal-type-card" id="h.bimsdlkl53hi">
++<div class="meal-type-photo meal-type-icon" role="img" aria-label="食事制限の相談を表すイラスト。病理食の実物写真は未掲載。"><svg viewBox="0 0 96 64" width="120" height="80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="35" cy="31" r="24" fill="#fff"/><circle cx="35" cy="31" r="15"/><path d="M76 9v15m-7-7h14M75 34c-11-9-20 4-12 12l12 10 12-10c8-8-1-21-12-12z" fill="#fff1d5"/></svg><span>食事制限の相談</span><small>実物写真は未掲載</small></div>
++<h4>病理食（食事制限のある方）</h4><p>腎食・透析食・糖尿食・その他の制限食などに対応します。アレルギーを含む個別の条件は事前にご相談ください。</p><p>食事の形態も相談できます。</p>
++<a class="contact-button secondary" href="#price-medical">病理食の料金を見る</a>
++</article>
++</div>
++<h3 class="meal-type-group" id="meal-shape">② 食事の形態</h3>
++<p>普通食・病理食のどちらでも、食事の形態についてご相談いただけます。</p>
++<div class="meal-type-grid">
++<article class="meal-type-card">
++<figure class="meal-type-photo"><img src="/images/migrated/fdb46130a1e8972c.webp" alt="細かく刻んだおかずを盛ったきざみ食の例" width="626" height="399" loading="lazy" /></figure>
++<h4>きざみ食・超きざみ食</h4><p>食材を細かく刻んだお食事です。</p><p>きざみ食：約1cm角<br />超きざみ食：約1〜2mm</p>
++<a class="contact-button secondary" href="#meal-prices">食事形態別の料金を見る</a>
++</article>
++<article class="meal-type-card">
++<figure class="meal-type-photo"><img src="/images/migrated/2748d7e9a3aeeed8.webp" alt="なめらかに加工したミキサー食の例" width="634" height="394" loading="lazy" /></figure>
++<h4>ミキサー食・ソフト食</h4><p>ミキサー食は粒が残らないなめらかな形、ソフト食はムース状の食事です。</p><p>ソフト食は配彩なは・配彩あわせのみ対応。</p>
++<a class="contact-button secondary" href="#meal-prices">食事形態別の料金を見る</a>
++</article>
++</div>
++<p class="meal-type-note">食べ物の飲み込みに不安がある方や食事制限のある方は、ご本人の状態に合う食事について事業所・栄養士にご相談ください。</p>
++</div></div></section>
++
 +<section class="migrated-section white meal-price-section" aria-labelledby="meal-prices">
  <div class="migrated-grid cols-1">
 -
  <div class="migrated-column">
 -
--<p class="text-center">下記は2026年4月からの配食料金です。</p>
+-配彩弁当は、高齢者の方々や特別な食事形態を必要とする方々に配慮した、柔軟で選択肢豊かな食事プランです。それぞれのニーズに合わせて、以下のようなメニューをご用意しています。
 -
 -</div>
+-
+-</div>
+-
+-</section>
+-
+-<section class="migrated-section yellow">
+-
+-<div class="migrated-grid cols-1">
+-
+-<div class="migrated-column">
+-
+-<p class="text-center">下記は2026年4月からの配食料金です。</p>
 -
 +<h2 id="meal-prices">配彩弁当の料金</h2>
 +<p class="price-date">2026年4月改定・1食あたり</p>
@@ -164,6 +389,11 @@ index 12570d8..3f4b169 100644
 +<div class="meal-price-card">
 +<h3 id="price-ordinary">普通食</h3>
 +<table class="meal-price-matrix" aria-labelledby="price-ordinary"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>750円</td><td>850円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
+ </div>
+-
++<div class="meal-price-card">
++<h3 id="price-medical">病理食</h3>
++<table class="meal-price-matrix" aria-labelledby="price-medical"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>850円</td><td>950円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
  </div>
 -
 -</section>
@@ -180,9 +410,6 @@ index 12570d8..3f4b169 100644
 -
 -<p class="text-center">病理食 +100円</p>
 -
-+<div class="meal-price-card">
-+<h3 id="price-medical">病理食</h3>
-+<table class="meal-price-matrix" aria-labelledby="price-medical"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>850円</td><td>950円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
  </div>
 -
 -<div class="migrated-column">
@@ -193,7 +420,7 @@ index 12570d8..3f4b169 100644
 -
 -<p class="text-center">特殊形態 +150円<br />（きざみ・ミキサー）</p>
 -
- </div>
+-</div>
 -
 -<div class="migrated-column">
 -
@@ -212,17 +439,89 @@ index 12570d8..3f4b169 100644
 -
  </section>
  
- <section class="migrated-section white">
-@@ -298,7 +269,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
- 
- <span id="meal-shape"></span>
- 
+-<section class="migrated-section white">
+-
+-<div class="migrated-grid cols-2">
+-
+-<div class="migrated-column">
+-
+-<figure class="migrated-photo"><img src="/images/migrated/48e41eca705560f0.webp" alt="普通食" loading="lazy" /></figure>
+-
+-<p class="text-center">普通食</p>
+-
+-</div>
+-
+-<div class="migrated-column">
+-
+-普通食
+-
+-基本料金: 750円
+-
+-主食の種類:
+-
+-<ul><li><ul><li>白米・おかゆ・アチビー（追加料金なし）</li><li>玄米（+100円）</li></ul></li></ul>
+-
+-<span id="h.bimsdlkl53hi"></span>
+-
+-病理食
+-
+-<ul><li>病理食は、腎食、透析食、糖尿食、制限食(アレルギー対応等)などの特別な食事に対応しています。</li><li>基本料金に+100円でご利用いただけます。</li><li>提供される食事形態は、普通食と同様です。</li></ul>
+-
+-</div>
+-
+-</div>
+-
+-</section>
+-
+-<section class="migrated-section white">
+-
+-<div class="migrated-grid cols-2">
+-
+-<div class="migrated-column">
+-
+-<figure class="migrated-photo"><img src="/images/migrated/fdb46130a1e8972c.webp" alt="きざみ食" loading="lazy" /></figure>
+-
+-<p class="text-center">きざみ食</p>
+-
+-<figure class="migrated-photo"><img src="/images/migrated/2748d7e9a3aeeed8.webp" alt="ミキサー食" loading="lazy" /></figure>
+-
+-<p class="text-center">ミキサー食</p>
+-
+-</div>
+-
+-<div class="migrated-column">
+-
+-<span id="meal-shape"></span>
+-
 -食事形態
-+食事形態（普通食の加算額）
+-
+-<ol><li>きざみ食・超きざみ食（+150円）
+-<ul><li>食材を細かく刻み(きざみ食は約1cm角、超きざみ食は約1〜2mmの細かいみじん切り状)、咀嚼が難しい方でも安心してお召し上がりいただけます。</li></ul></li><li>ミキサー食・ソフト食（+150円）
+-<ul><li>ミキサー食は、ミキサーなどを利用し粒が残らずなめらかで均質な状態になっています。</li><li>ソフト食は、ムース状にされていて、完全に柔らかい形態で、噛む力が弱い方や飲み込みが難しい方に適しています。</li></ul></li></ol>
+-
+-※ソフト食は、配彩なは・配彩あわせのみ
+-
+-</div>
+-
+-</div>
+-
+-</section>
++<section class="migrated-section white meal-introduction" aria-labelledby="meal-commitment">
++<div class="migrated-grid cols-2"><div class="migrated-column">
++<h2 id="meal-commitment">配彩の配食について</h2>
++<p>日替わりの昼食・夕食をお届けします。配彩の健康応援弁当は1食あたり500〜600kcal。減塩・低脂肪や食材そのものの味を活かした手づくりの食事を提供しています。食事制限については栄養士にご相談いただけます。</p>
++<span id="h.qij5gvhbq4p6"></span><h3 id="配食三原則">配食三原則</h3>
++<ol><li>配達時にご利用者の安否確認を必ず行います。</li><li>健康を考えたカロリーで、制限食にも対応します。</li><li>安心安全な食材を使用します。</li></ol>
++</div><div class="migrated-column"><figure class="migrated-photo"><img src="/images/migrated/b3c032d4c145126b.webp" alt="厨房でお弁当を準備する様子" width="347" height="196" loading="lazy" /><figcaption>お弁当の準備風景</figcaption></figure></div></div>
++<div class="migrated-grid cols-1"><div class="migrated-column"><span id="h.mcq0098gvynr"></span><span id="様々な利用者様に合わせたお食事を提供しております"></span>
++<h3>市町村の受託事業・各種施設への配食</h3>
++<p>那覇市、浦添市、宜野湾市、沖縄市、うるま市、名護市、南風原町、西原町、本部町、中城村、読谷村、恩納村、宜野座村、今帰仁村、東村、豊見城市、大宜味村からの「高齢者等『食』の自立支援事業」の受託事業所として配食サービスを行っています。デイサービスなどの介護・福祉施設、保育園などの子育て施設等への配食にも対応しています。</p>
++<p><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000158814.html">地域高齢者等の健康支援を推進する配食事業の栄養管理に関するガイドライン：厚生労働省</a></p>
++</div></div></section>
  
- <ol><li>きざみ食・超きざみ食（+150円）
- <ul><li>食材を細かく刻み(きざみ食は約1cm角、超きざみ食は約1〜2mmの細かいみじん切り状)、咀嚼が難しい方でも安心してお召し上がりいただけます。</li></ul></li><li>ミキサー食・ソフト食（+150円）
-@@ -326,20 +297,6 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
+ <section class="migrated-section neutral">
+ 
+@@ -326,20 +119,6 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
  
  </section>
  
@@ -652,7 +951,7 @@ index c580966..4f54008 100644
    const q=new URLSearchParams(location.search).get('q');if(q){input.value=q;search()}
  </script>
 diff --git a/src/styles/official.css b/src/styles/official.css
-index 4eee3d2..a836cef 100644
+index 4eee3d2..0c38fbd 100644
 --- a/src/styles/official.css
 +++ b/src/styles/official.css
 @@ -209,9 +209,77 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
@@ -735,7 +1034,7 @@ index 4eee3d2..a836cef 100644
  .support-guide{margin:.8rem 0;border-radius:.35rem}
  .support-guide h2{border-bottom:4px solid #ffd54f;padding-bottom:.45rem;margin:0 0 .7rem;scroll-margin-top:1rem}
  .support-guide h3{scroll-margin-top:1rem}
-@@ -247,3 +315,17 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
+@@ -247,3 +315,43 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
  .support-contact-section{border:2px solid #d7aa6b;background:#fff9e8!important}
  @media(max-width:680px){.support-choice-grid,.support-detail-grid,.support-flow{grid-template-columns:1fr}.support-choice{padding:.75rem;gap:.65rem}.support-pictogram{width:60px;height:60px;flex-basis:60px}.support-choice h3{font-size:1.15rem}.support-detail-card{padding:.65rem}.support-fee-rows dd{font-size:1.05rem}.support-flow>li{padding:.65rem .65rem .65rem 3rem}}
  @media(max-width:350px){.support-choice{padding:.6rem;gap:.6rem}.support-pictogram{width:52px;height:52px;flex-basis:52px}.support-choice h3{font-size:1.1rem}.support-choice p{font-size:1rem}.support-fee-rows dt,.support-fee-rows dd{padding:.55rem .4rem}.support-guide h2{font-size:1.2rem}}
@@ -753,3 +1052,29 @@ index 4eee3d2..a836cef 100644
 +.contact-content .office-links a span:first-child{display:flex;gap:.4rem;align-items:center}
 +.contact-content .office-links .ud-icon{width:1.2rem;height:1.2rem;flex:none}
 +@media(max-width:650px){.contact-purpose-grid{grid-template-columns:1fr}.contact-content p,.contact-content ul{font-size:1.125rem}.contact-content .contact-note{font-size:1rem}.contact-purpose .purpose-button{min-height:62px}}
++/* Meal service: introductory photograph and the two choices (preview only). */
++.meal-welcome-grid{align-items:center;gap:clamp(1rem,3vw,2rem)}
++.meal-welcome-photo .migrated-photo{margin:.2rem 0 .7rem}
++.meal-welcome-photo img{background:#fff9e8;border-radius:.65rem;padding:.45rem;max-height:320px;width:100%}
++.meal-welcome-text h2{margin:.4rem 0 .6rem}
++.meal-welcome-text p,.meal-types>div>div>p{font-size:1.125rem;line-height:1.65}
++.meal-feature-list{list-style:none!important;padding:0!important;display:grid;gap:.5rem;margin:.7rem 0}
++.meal-feature-list li{background:#fff6df;border-left:4px solid #ff9800;padding:.5rem .65rem;margin:0}
++.meal-feature-list strong{display:block}
++.meal-types h2{border-bottom:4px solid #ffd54f;padding-bottom:.45rem;scroll-margin-top:1rem}
++.meal-type-group{background:#ffd54f;padding:.6rem .8rem;margin:1.25rem 0 .7rem!important;scroll-margin-top:1rem}
++.meal-type-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin:.85rem 0 1.2rem}
++.meal-type-card{border:1px solid #c8c3ba;border-radius:.6rem;background:#fff;padding:.85rem;display:flex;flex-direction:column;min-width:0}
++.meal-type-card h4{font-size:1.25rem;line-height:1.4;margin:.7rem 0 .4rem}
++.meal-type-card p{font-size:1.125rem;line-height:1.6;margin:.3rem 0 .7rem}
++.meal-type-card .contact-button{margin:auto 0 0;width:100%;font-size:1.05rem}
++.meal-type-photo{display:flex;align-items:center;justify-content:center;min-height:160px;aspect-ratio:1.55;margin:0;background:#fff9e8;border-radius:.4rem;overflow:hidden;padding:.4rem}
++.meal-type-photo img{display:block;width:100%;height:100%;object-fit:contain;aspect-ratio:1.55}
++.meal-type-icon{color:#304758;flex-direction:column;gap:.25rem;text-align:center;font-weight:700}
++.meal-type-icon svg{width:100px;height:67px;max-width:50%}.meal-type-icon small{font-weight:400;font-size:.9rem}
++.meal-type-note{background:#fff6df;border-left:4px solid #ff9800;padding:.65rem .8rem;font-size:1rem!important}
++.meal-types a:focus-visible,.meal-welcome a:focus-visible{outline:3px solid #0044a8;outline-offset:3px}
++@media(max-width:700px){.meal-type-grid{grid-template-columns:1fr}.meal-welcome-grid{gap:.35rem}.meal-type-photo{min-height:0;max-height:230px}.meal-type-card{padding:.75rem}.meal-welcome-photo img{max-height:215px}.meal-feature-list strong{display:inline}.meal-type-card p{font-size:1.125rem}}
++.contact-member-detail{border:2px solid #985200;border-radius:.35rem;margin:.8rem 0;background:#fff}
++.contact-member-detail summary{min-height:56px;padding:.65rem .8rem;background:#fff4df;font-size:1.1rem;color:#212121}
++.contact-member-detail[open]>:not(summary){margin-inline:.8rem}
