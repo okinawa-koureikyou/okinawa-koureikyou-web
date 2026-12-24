@@ -4,7 +4,7 @@ route: /bosyu/haisai-awase
 description: 泡瀬エリア｜沖縄県高齢者協同組合
 heroTitle: 配彩あわせ
 heroSubtitle: ''
-heroImage: images/migrated/d7d33f1cf0ab676c.webp
+heroImage: images/migrated/8c36597f5db2c58c.webp
 source: https://www.okinawa-koureikyou.com/bosyu/haisai-awase
 ---
 

@@ -102,27 +102,3 @@ index b5d1765..9c291f0 100644
 + .explain-principles .principle-art{max-width:230px;margin:0 auto .75rem}
 +}
 +@media(max-width:350px){.support-detail-illustrated{grid-template-columns:minmax(0,1fr) minmax(82px,34%)}.meal-first-flow.explain-flow>li{grid-template-columns:minmax(76px,33%) minmax(0,1fr)}}
-diff --git a/src/content/pages/migrated/bosyu__haisai-awase.md b/src/content/pages/migrated/bosyu__haisai-awase.md
---- a/src/content/pages/migrated/bosyu__haisai-awase.md
-+++ b/src/content/pages/migrated/bosyu__haisai-awase.md
-@@ -4,7 +4,7 @@
- description: 泡瀬エリア｜沖縄県高齢者協同組合
- heroTitle: 配彩あわせ
- heroSubtitle: ''
--heroImage: images/migrated/d7d33f1cf0ab676c.webp
-+heroImage: images/migrated/8c36597f5db2c58c.webp
- source: https://www.okinawa-koureikyou.com/bosyu/haisai-awase
- ---
- 
-diff --git a/src/content/pages/migrated/bosyu__haisai-nago.md b/src/content/pages/migrated/bosyu__haisai-nago.md
---- a/src/content/pages/migrated/bosyu__haisai-nago.md
-+++ b/src/content/pages/migrated/bosyu__haisai-nago.md
-@@ -4,7 +4,7 @@
- description: 名護エリア｜沖縄県高齢者協同組合
- heroTitle: 配彩やんばる
- heroSubtitle: ''
--heroImage: images/migrated/d7d33f1cf0ab676c.webp
-+heroImage: images/migrated/38e2eea4c5ac4ac8.webp
- source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
- ---
- 
