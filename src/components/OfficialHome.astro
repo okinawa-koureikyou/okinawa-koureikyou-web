@@ -7,13 +7,27 @@ import { Content as Greeting, frontmatter as greeting } from '../content/pages/h
 import site from '../data/official-site.json';
 const base = import.meta.env.BASE_URL;
 const official = (path: string) => base + (path==='/Recruit' ? 'bosyu' : path.slice(1)) + '/';
+const landscapes = [
+  { file: 'images/official/home-banner.webp', label: '沖縄の海と島', position: 'center 82%' },
+  { file: 'images/migrated/137c5ca4d8c453f6.webp', label: '万座毛', position: 'center 43%' },
+  { file: 'images/migrated/001958ef8649a27d.webp', label: 'ハイビスカス', position: 'center 76%' },
+  { file: 'images/migrated/60d631772b210858.webp', label: '花の咲く風景', position: 'center 57%' }
+];
 ---
 <OfficialLayout title={home.title} description={home.description} route="/" homePage={true}>
-  <div slot="hero" class="home-motto">
-    <p set:text={home.mottoLabel}></p>
-    <h1 class="home-mottos">
-      {home.mottos.map((m:string) => <span set:text={m}></span>)}
-    </h1>
+  <div slot="hero" class="home-motto" data-landscape-carousel>
+    <div class="landscape-photos" aria-hidden="true">
+      {landscapes.map((photo, index) => <img class:list={["landscape-photo", {"is-current": index === 0}]} src={base+photo.file} alt="" data-landscape-label={photo.label} style={`object-position:${photo.position}`} loading={index === 0 ? "eager" : "lazy"} decoding="async" />)}
+    </div>
+    <div class="motto-layer">
+      <p set:text={home.mottoLabel}></p>
+      <h1 class="home-mottos">
+        {home.mottos.map((m:string) => <span set:text={m}></span>)}
+      </h1>
+      <div class="landscape-controls" aria-label="背景写真の切り替え" hidden>
+        <button type="button" data-landscape-toggle>一時停止</button>
+      </div>
+    </div>
   </div>
   <div class="home-content">
     <div class="home-intro">
@@ -71,3 +85,56 @@ const official = (path: string) => base + (path==='/Recruit' ? 'bosyu' : path.sl
     </div>
   </div>
 </OfficialLayout>
+
+<style>
+  :global(.hero.home-hero:has([data-landscape-carousel])) { position:relative; isolation:isolate; overflow:hidden; align-content:center; }
+  .landscape-photos { position:absolute; inset:0; z-index:-1; overflow:hidden; pointer-events:none; }
+  .landscape-photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity 1.15s ease-in-out; }
+  .landscape-photo.is-current { opacity:1; z-index:1; }
+  .landscape-photos::after { content:""; position:absolute; inset:0; z-index:2; background:linear-gradient(90deg,#152b3db8 0%,#152b3da8 43%,#152b3d26 80%,#152b3d00 100%); }
+  .motto-layer { position:relative; z-index:1; min-width:0; max-width:100%; }
+  .landscape-controls { position:absolute; top:100%; left:0; }
+  .landscape-controls[hidden] { display:none; }
+  .landscape-controls button { font:inherit; font-weight:700; font-size:.9rem; color:#fff; background:#152b3d80; border:1px solid #fff; border-radius:6px; padding:.3rem .65rem; min-height:44px; min-width:48px; cursor:pointer; }
+  /* No visible carousel chrome in the default view. Keyboard/AT users can still pause. */
+  .landscape-controls button:not(:focus-visible) { position:absolute; width:1px; height:1px; min-width:0; min-height:0; padding:0; border:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+  .landscape-controls button:focus-visible { outline:3px solid #F8B500; outline-offset:3px; background:#152b3d; }
+  .motto-layer :global(.home-mottos), .motto-layer p { text-shadow:0 1px 4px #152b3d, 0 2px 8px #152b3d80; }
+  @media (max-width:700px) {
+    :global(.hero.home-hero:has([data-landscape-carousel])) { min-height:324px; align-content:start; }
+    .landscape-photos::after { background:linear-gradient(180deg,#152b3db8 0%,#152b3da8 47%,#152b3d20 77%,#152b3d00 100%); }
+  }
+  @media (prefers-reduced-motion:reduce) { .landscape-photo { transition:none; } }
+</style>
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-landscape-carousel]')) {
+    const slides = Array.from(root.querySelectorAll<HTMLImageElement>('.landscape-photo'));
+    const controls = root.querySelector<HTMLElement>('.landscape-controls')!;
+    const toggle = root.querySelector<HTMLButtonElement>('[data-landscape-toggle]')!;
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let index = 0;
+    let playing = !motion.matches;
+    let timer: number | undefined;
+    function display(next: number) {
+      const target = (next + slides.length) % slides.length;
+      const slide = slides[target];
+      if (!slide.complete || !slide.naturalWidth) {
+        return;
+      }
+      index = target;
+      slides.forEach((photo, i) => photo.classList.toggle('is-current', i === index));
+    }
+    function sync() {
+      if (timer !== undefined) window.clearInterval(timer);
+      timer = undefined;
+      toggle.textContent = playing ? '一時停止' : '再生';
+      toggle.setAttribute('aria-label', playing ? '写真の自動切り替えを一時停止' : '写真の自動切り替えを再生');
+      if (playing && !document.hidden) timer = window.setInterval(() => display(index+1), 6000);
+    }
+    toggle.addEventListener('click', () => {playing=!playing; sync();});
+    motion.addEventListener('change', () => {if(motion.matches) {playing=false; sync();}});
+    document.addEventListener('visibilitychange', sync);
+    controls.hidden = false;
+    sync();
+  }
+</script>
