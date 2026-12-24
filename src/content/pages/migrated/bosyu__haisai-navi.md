@@ -4,7 +4,7 @@ route: /bosyu/haisai-navi
 description: 恩納エリア｜沖縄県高齢者協同組合
 heroTitle: 配彩ナビィー
 heroSubtitle: ''
-heroImage: images/migrated/d7d33f1cf0ab676c.webp
+heroImage: images/migrated/5056a86a6005f706.webp
 source: https://www.okinawa-koureikyou.com/bosyu/haisai-navi
 ---
 
