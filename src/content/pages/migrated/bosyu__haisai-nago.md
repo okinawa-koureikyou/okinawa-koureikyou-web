@@ -4,7 +4,7 @@ route: /bosyu/haisai-nago
 description: 名護エリア｜沖縄県高齢者協同組合
 heroTitle: 配彩やんばる
 heroSubtitle: ''
-heroImage: images/migrated/d7d33f1cf0ab676c.webp
+heroImage: images/migrated/38e2eea4c5ac4ac8.webp
 source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
 ---
 
