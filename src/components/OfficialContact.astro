@@ -19,7 +19,7 @@ import site from '../data/official-site.json';
     <section class="contact-block" aria-labelledby="new-member">
       <h2 id="new-member">① 組合に加入したい方</h2>
       <div class="contact-actions">
-        <a class="contact-button" href={site.apply}><SiteIcon name="document" /><span>加入申込書を作成する（PDF）</span></a>
+        <a class="contact-button application-cta" href={site.apply}><SiteIcon name="document" /><span>加入申込書を作成する（PDF）</span></a>
         <a class="contact-button secondary" href={site.guide}><SiteIcon name="book" /><span>組合加入の流れ</span></a>
       </div>
       <p class="contact-note">申込書はPDFを保存・印刷して、組合の案内に従って提出します。紙の申込書をご希望の方は本部にご相談ください。</p>
@@ -55,3 +55,8 @@ import site from '../data/official-site.json';
   openMemberSection();
   window.addEventListener('hashchange', openMemberSection);
 </script>
+
+<style>
+  .contact-button.application-cta { background:#165a91; color:#fff; border-color:#124a79; }
+  .contact-button.application-cta:hover { background:#124a79; color:#fff; }
+</style>
