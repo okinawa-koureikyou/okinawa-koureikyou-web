@@ -525,3 +525,14 @@ body{background:#fff}
  .mobilemenu>summary{gap:.25rem;min-height:44px;white-space:nowrap;background:var(--coop-accent-main);border-color:var(--coop-accent-border)}
  .mobilemenu nav{max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);overscroll-behavior:contain}
 }
+
+/* Adopt the recruitment illustrations only; preserve all other page scenery. */
+.hero.text-only-hero::after{display:none}
+.hero.text-only-hero{grid-template-columns:1fr;min-height:128px;padding:0;background:var(--coop-accent-pale)}
+.recruit-role-grid .illustration-note{font-size:.85rem!important;line-height:1.35;color:#575048;text-align:center;margin:.35rem 0 0!important;font-weight:400}
+.recruit-role-grid .migrated-photo img{height:auto;aspect-ratio:3/2;object-fit:contain}
+.recruit-role-grid .migrated-photo:has(.illustration-note){background:#fff}
+@media(max-width:700px){
+ .hero.text-only-hero{min-height:108px}
+ .recruit-role-grid .migrated-photo img{height:auto;max-height:250px}
+}
