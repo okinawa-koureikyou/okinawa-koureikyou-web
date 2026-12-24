@@ -508,3 +508,20 @@ body{background:#fff}
  .footer-office-list a{padding:.4rem .45rem}
 }
 @media(max-width:350px){.footer-office-list a>strong{font-size:.9rem}.footer-office-list a>span{font-size:.9rem}.hero:not(.home-hero){grid-template-columns:minmax(0,1fr) minmax(72px,28%)}.standard-hero-text{padding:.8rem}.migrated-content .job-facts dt,.migrated-content .job-facts dd{padding:.5rem}}
+
+/* 2026-12-24: retain site title and navigation while scrolling. */
+@media(min-width:901px){
+ .official-sidebar{display:flex;flex-direction:column;overflow:hidden}
+ .official-sidebar .brand{flex:0 0 auto}
+ .official-sidebar nav{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:3px}
+}
+@media(max-width:900px){
+ html{scroll-padding-top:5.5rem}
+ .mobilebar{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 2px 6px #0002;min-height:64px;padding:.42rem .7rem}
+ .mobile-brand{display:flex;flex-direction:column;align-items:flex-start;gap:.15rem;text-decoration:none;line-height:1.3;color:#212121}
+ .mobile-brand img{width:min(170px,100%);max-height:28px;object-fit:contain;object-position:left}
+ .mobile-brand span{font-size:clamp(.94rem,4vw,1.06rem);font-weight:750;overflow-wrap:anywhere}
+ .mobilemenu{flex:0 0 auto}
+ .mobilemenu>summary{gap:.25rem;min-height:44px;white-space:nowrap;background:var(--coop-accent-main);border-color:var(--coop-accent-border)}
+ .mobilemenu nav{max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);overscroll-behavior:contain}
+}
