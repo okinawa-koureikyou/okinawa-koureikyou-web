@@ -58,8 +58,9 @@ const pageTitle = site.name + " - " + title + (pilot ? "（移行検証版）" :
     </nav>
   </aside>
   <div class="mobilebar">
-    <a href={base}>
-      <img src={logo} alt={site.name} width="680" height="118" />
+    <a href={base} class="mobile-brand">
+      <img src={logo} alt="" width="680" height="118" />
+      <span set:text={site.name}></span>
     </a>
     <details class="mobilemenu">
       <summary><SiteIcon name="menu" /> メニュー</summary>
