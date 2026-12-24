@@ -48,7 +48,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 </article>
 <article class="meal-type-card" id="h.bimsdlkl53hi">
 <div class="meal-type-photo meal-type-icon" role="img" aria-label="食事制限の相談を表すイラスト。病理食の実物写真は未掲載。"><svg viewBox="0 0 96 64" width="120" height="80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="35" cy="31" r="24" fill="#fff"/><circle cx="35" cy="31" r="15"/><path d="M76 9v15m-7-7h14M75 34c-11-9-20 4-12 12l12 10 12-10c8-8-1-21-12-12z" fill="var(--coop-accent-light)"/></svg><span>食事制限の相談</span><small>実物写真は未掲載</small></div>
-<h4>病理食（食事制限のある方）</h4><p>腎食・透析食・糖尿食・その他の制限食などに対応します。アレルギーを含む個別の条件は事前にご相談ください。</p><p>食事の形態も相談できます。</p>
+<h4>病理食（食事制限のある方）</h4><p>腎臓病食・透析食・糖尿病食・その他の制限食などに対応します。アレルギーを含む個別の条件は事前にご相談ください。</p><p>食事の形態も相談できます。</p>
 <a class="contact-button secondary" href="#price-medical">病理食の料金を見る</a>
 </article>
 </div>
@@ -81,7 +81,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 <table class="meal-price-matrix" aria-labelledby="price-ordinary"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>750円</td><td>850円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
 </div>
 <div class="meal-price-card">
-<h3 id="price-medical">病理食</h3>
+<h3 id="price-medical">病理食</h3><p class="meal-price-type-description">腎臓病食・透析食・糖尿病食・その他の制限食</p>
 <table class="meal-price-matrix" aria-labelledby="price-medical"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>850円</td><td>950円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
 </div>
 </div>
