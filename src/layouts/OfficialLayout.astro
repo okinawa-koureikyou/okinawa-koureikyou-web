@@ -65,12 +65,12 @@ const pageTitle = site.name + " - " + title + (pilot ? "（移行検証版）" :
       <summary><SiteIcon name="menu" /> メニュー</summary>
       <nav aria-label="サイトメニュー">
       <a href={base+"search/"}><SiteIcon name="search" /> サイト内検索</a>
-      {site.nav.map(item => item.children ? <details><summary>{item.label}</summary><a href={to(item.url)} aria-current={route===item.url?'page':undefined}>{item.label}トップ</a>{item.children.map(child=><a class="child" href={to(child.url)} aria-current={route===child.url?'page':undefined}>{child.label}</a>)}</details> : <a href={to(item.url)} aria-current={route===item.url?'page':undefined}>{item.label}</a>)}
+      {site.nav.map(item => item.children ? <details open={route===item.url || route?.startsWith(item.url+'/')}><summary>{item.label}</summary><a href={to(item.url)} aria-current={route===item.url?'page':undefined}>{item.label}トップ</a>{item.children.map(child=><a class="child" href={to(child.url)} aria-current={route===child.url?'page':undefined}>{child.label}</a>)}</details> : <a href={to(item.url)} aria-current={route===item.url?'page':undefined}>{item.label}</a>)}
     </nav>
     </details>
   </div>
   <div class="official-page">
-    {pilot && <div class="pilot-note">確認版：変更内容をテストするためのページです。正式なご案内は本番サイトをご覧ください。</div>}
+    {pilot && <div class="pilot-note">確認版：変更内容をテストするためのページです。正式なご案内は <a href={site.home}>本番サイト</a> をご覧ください。</div>}
     <header class:list={["hero",{"home-hero":homePage,"compact-service-hero":route==="/about-us/Office" || route==="/about-us/Service-1"}]} style={`--hero-image:url('${homePage ? base+"images/official/home-banner.webp" : banner}')`}>
       {homePage ? <slot name="hero" /> : <div class="standard-hero-text"><h1 set:text={heroTitle}></h1>{heroSubtitle && <p set:text={heroSubtitle}></p>}</div>}
     </header>
@@ -78,19 +78,27 @@ const pageTitle = site.name + " - " + title + (pilot ? "（移行検証版）" :
       <slot />
     </main>
     <footer class="official-footer">
-      <div class="footer-inner">
-        <p>沖縄県高齢者協同組合は、みなさまの出資金で運営されています。（1口1,000円）</p>
-        <p>出資金は脱退時に返却されます。</p>
-        <p>組合員になって事業・活動に参加したい方、サービスを利用したい方、生活の困りごとはお気軽にご相談ください。</p>
-        <p>組合員数：{site.membership.members.toLocaleString('ja-JP')}名　出資金総額：{site.membership.capital.toLocaleString('ja-JP')}円（{site.membership.asOf}）</p>
+      <div class="footer-inner footer-grid">
+        <section aria-labelledby="footer-office-title">
+          <h2 id="footer-office-title"><SiteIcon name="truck" /> 配食のお問い合わせ</h2>
+          <ul class="footer-office-list">{site.offices.map(o=><li><a href={tel(o.tel)}><span>{o.name}</span><strong>{o.tel}</strong></a></li>)}</ul>
+        </section>
+        <section aria-labelledby="footer-hq-title">
+          <h2 id="footer-hq-title"><SiteIcon name="support" /> 組合本部</h2>
+          <a class="footer-hq-phone" href={tel(site.headOffice.tel)}><SiteIcon name="phone" /><strong>{site.headOffice.tel}</strong></a>
+          <p class="footer-hours">営業時間：{site.headOffice.hours}</p>
+          <p class="footer-address">{site.headOffice.address}<br/>Fax：{site.headOffice.fax}</p>
+          <nav class="footer-links" aria-label="フッターメニュー"><a href={to('/Contact')}>お問い合わせ</a><a href={to('/about-us')}>組合紹介</a><a href={to('/bosyu')}>採用情報</a></nav>
+        </section>
       </div>
-      <div class="footer-banner">
-        <div class="footer-inner footer-grid">
-          <section><h2><SiteIcon name="truck" /> 配食のお問い合わせ（各事業所）</h2><ul>{site.offices.map(o=><li>{o.name}：<a href={tel(o.tel)}>{o.tel}</a></li>)}</ul></section>
-          <section><h2><SiteIcon name="support" /> 組合のお問い合わせ</h2><p><strong>（生協）{site.name}（本部）</strong><br/>{site.headOffice.address}</p><p>電話：<a href={tel(site.headOffice.tel)}>{site.headOffice.tel}</a> / Fax：{site.headOffice.fax}<br/>営業時間：{site.headOffice.hours}</p><p><a href={to('/about-us')}>私たちについて</a>　<a href={to('/bosyu')}>採用情報</a></p></section>
-        </div>
-        <p class="copyright">© 生活協同組合・沖縄県高齢者協同組合. All Rights Reserved.</p>
+      <div class="footer-inner footer-members">
+        <details><summary>組合員数・出資金・組合の運営について</summary>
+          <p>沖縄県高齢者協同組合は、みなさまの出資金で運営されています。（1口1,000円）出資金は脱退時に返却されます。</p>
+          <p>組合員になって事業・活動に参加したい方、サービスを利用したい方、生活の困りごとはお気軽にご相談ください。</p>
+          <p>組合員数：{site.membership.members.toLocaleString('ja-JP')}名　出資金総額：{site.membership.capital.toLocaleString('ja-JP')}円（{site.membership.asOf}）</p>
+        </details>
       </div>
+      <p class="copyright">© 生活協同組合・沖縄県高齢者協同組合. All Rights Reserved.</p>
     </footer>
   </div>
 </body>
