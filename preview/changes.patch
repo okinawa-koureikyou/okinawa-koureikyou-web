@@ -54,7 +54,6 @@ index 39f2997..c4ff691 100644
  
  <section class="migrated-section white support-guide " aria-labelledby="support-first"><div class="migrated-grid cols-1"><div class="migrated-column"><h2 id="support-first">初めて利用する方へ</h2>
 diff --git a/src/styles/official.css b/src/styles/official.css
-index b5d1765..9c291f0 100644
 --- a/src/styles/official.css
 +++ b/src/styles/official.css
 @@ -536,3 +536,31 @@ body{background:#fff}
