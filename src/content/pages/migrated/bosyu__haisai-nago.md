@@ -8,6 +8,8 @@ heroImage: images/migrated/d7d33f1cf0ab676c.webp
 source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
 ---
 
+<section class="migrated-section white job-contact-top"><div class="migrated-grid cols-1"><div class="migrated-column"><h2>応募・お問い合わせ</h2><p>掲載されている勤務条件・募集状況は、配彩やんばるへご確認ください。</p><a class="contact-button job-phone" href="tel:0980-53-5022"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>電話で問い合わせる<span class="phone-number">0980-53-5022</span></span></a><a class="contact-button secondary" href="/bosyu/">他の地域の採用情報を見る</a></div></div></section>
+
 <section class="migrated-section neutral">
 
 <div class="migrated-grid cols-1">
@@ -18,7 +20,7 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
 
 ## 調理スタッフ (名護市)
 
-<ul><li>雇用形態		: パート/フルタイム</li><li>資格			: 未経験者歓迎</li><li>勤務時間		: 6:00～15:30内の5～6hシフト (※6:00出勤は週1程度)</li><li>休日			: 週休2日(日曜+平日1日)</li><li>給与			: 時給1,090円+交通費（調理師手当3,000円あり）</li><li>待遇			: 雇用・労災、駐車場有、交通費支給</li><li>応募方法		: 電話連絡の上、履歴書持参（写真付）</li><li>連絡先		: 0980-53-5022 (担当: 高良)</li></ul>
+<dl class="job-facts"><dt>雇用形態</dt><dd>パート/フルタイム</dd><dt>資格</dt><dd>未経験者歓迎</dd><dt>勤務時間</dt><dd>6:00～15:30内の5～6hシフト (※6:00出勤は週1程度)</dd><dt>休日</dt><dd>週休2日(日曜+平日1日)</dd><dt>給与</dt><dd>時給1,090円+交通費（調理師手当3,000円あり）</dd><dt>待遇</dt><dd>雇用・労災、駐車場有、交通費支給</dd><dt>応募方法</dt><dd>電話連絡の上、履歴書持参（写真付）</dd><dt>連絡先</dt><dd>0980-53-5022 (担当: 高良)</dd></dl>
 
 </div>
 
@@ -36,7 +38,7 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
 
 ## 調理スタッフ (東村)
 
-<ul><li>雇用形態		: パート/フルタイム</li><li>資格			: 未経験者歓迎</li><li>勤務時間		: 6:00～15:30内の5～6hシフト (※6:00出勤は週1程度)</li><li>休日			: 週休2日(日曜+平日1日)</li><li>給与			: 時給1,090円+交通費（調理師手当3,000円あり）</li><li>待遇			: 雇用・労災、駐車場有、交通費支給</li><li>応募方法		: 電話連絡の上、履歴書持参（写真付）</li><li>連絡先		:0980-53-5022 (担当: 高良)</li></ul>
+<dl class="job-facts"><dt>雇用形態</dt><dd>パート/フルタイム</dd><dt>資格</dt><dd>未経験者歓迎</dd><dt>勤務時間</dt><dd>6:00～15:30内の5～6hシフト (※6:00出勤は週1程度)</dd><dt>休日</dt><dd>週休2日(日曜+平日1日)</dd><dt>給与</dt><dd>時給1,090円+交通費（調理師手当3,000円あり）</dd><dt>待遇</dt><dd>雇用・労災、駐車場有、交通費支給</dd><dt>応募方法</dt><dd>電話連絡の上、履歴書持参（写真付）</dd><dt>連絡先</dt><dd>0980-53-5022 (担当: 高良)</dd></dl>
 
 </div>
 
@@ -54,7 +56,7 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
 
 ## 配達スタッフ
 
-<ul><li>雇用形態		: パート</li><li>資格			: 未経験者歓迎</li><li>勤務時間		: 15:15～18:15 (3h)</li><li>休日			: 日曜</li><li>給与			: 時給1,090円+交通費</li><li>待遇			: 雇用・労災、駐車場有、交通費支給</li><li>応募方法		: 電話連絡の上、履歴書持参（写真付）</li><li>連絡先		: 0980-53-5022 (担当: 高良)</li></ul>
+<dl class="job-facts"><dt>雇用形態</dt><dd>パート</dd><dt>資格</dt><dd>未経験者歓迎</dd><dt>勤務時間</dt><dd>15:15～18:15 (3h)</dd><dt>休日</dt><dd>日曜</dd><dt>給与</dt><dd>時給1,090円+交通費</dd><dt>待遇</dt><dd>雇用・労災、駐車場有、交通費支給</dd><dt>応募方法</dt><dd>電話連絡の上、履歴書持参（写真付）</dd><dt>連絡先</dt><dd>0980-53-5022 (担当: 高良)</dd></dl>
 
 </div>
 
@@ -68,7 +70,7 @@ source: https://www.okinawa-koureikyou.com/bosyu/haisai-nago
 
 <div class="migrated-column">
 
-<a class="contact-button" href="tel:0980-53-5022"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>問い合わせる</span></a>
+<a class="contact-button" href="tel:0980-53-5022"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>電話で問い合わせる<span class="phone-number">0980-53-5022</span></span></a>
 
 </div>
 

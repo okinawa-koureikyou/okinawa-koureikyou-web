@@ -8,6 +8,12 @@ heroImage: images/migrated/0a9d69dcf650840c.webp
 source: https://www.okinawa-koureikyou.com/blog
 ---
 
+<section class="migrated-section white overview-nav" aria-labelledby="blog-menu"><div class="migrated-grid cols-1"><div class="migrated-column">
+<h2 id="blog-menu">配彩だよりを読む</h2>
+<p>配食の現場から寄せられた声や取り組みをご紹介します。</p>
+<nav class="quick-grid" aria-label="配彩だよりを読む"><a class="purpose-button" href="#h.64l4l4a4dr5m"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-person"></use></svg><span><strong>ご利用者様の声</strong><small>日々のお食事への感想</small></span></a><a class="purpose-button" href="#h.nhql6ar5g787"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-support"></use></svg><span><strong>安否確認の事例</strong><small>配達時の見守り</small></span></a><a class="purpose-button" href="#h.f99qyu19l2xh"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-calendar"></use></svg><span><strong>その他の取り組み</strong><small>地域活動など</small></span></a></nav>
+</div></div></section>
+
 <section class="migrated-section white">
 
 <div class="migrated-grid cols-1">
@@ -30,7 +36,7 @@ source: https://www.okinawa-koureikyou.com/blog
 
 <span id="h.64l4l4a4dr5m"></span>
 
-### ご利用者様の声
+## ご利用者様の声
 
 </div>
 
@@ -38,7 +44,7 @@ source: https://www.okinawa-koureikyou.com/blog
 
 </section>
 
-<section class="migrated-section neutral">
+<section class="migrated-section white newsletter-card">
 
 <div class="migrated-grid cols-1">
 
@@ -56,7 +62,7 @@ source: https://www.okinawa-koureikyou.com/blog
 
 </section>
 
-<section class="migrated-section neutral">
+<section class="migrated-section white newsletter-card">
 
 <div class="migrated-grid cols-1">
 
@@ -76,7 +82,7 @@ source: https://www.okinawa-koureikyou.com/blog
 
 </section>
 
-<section class="migrated-section neutral">
+<section class="migrated-section white newsletter-card">
 
 <div class="migrated-grid cols-1">
 
@@ -94,7 +100,7 @@ source: https://www.okinawa-koureikyou.com/blog
 
 </section>
 
-<section class="migrated-section neutral">
+<section class="migrated-section white newsletter-card">
 
 <div class="migrated-grid cols-1">
 
@@ -110,7 +116,7 @@ source: https://www.okinawa-koureikyou.com/blog
 
 </section>
 
-<section class="migrated-section neutral">
+<section class="migrated-section white newsletter-card">
 
 <div class="migrated-grid cols-1">
 
@@ -134,7 +140,7 @@ source: https://www.okinawa-koureikyou.com/blog
 
 <span id="h.nhql6ar5g787"></span>
 
-### 安否確認の事例
+## 安否確認の事例
 
 </div>
 
@@ -142,7 +148,7 @@ source: https://www.okinawa-koureikyou.com/blog
 
 </section>
 
-<section class="migrated-section neutral">
+<section class="migrated-section white newsletter-card">
 
 <div class="migrated-grid cols-1">
 
@@ -158,7 +164,7 @@ source: https://www.okinawa-koureikyou.com/blog
 
 </section>
 
-<section class="migrated-section neutral">
+<section class="migrated-section white newsletter-card">
 
 <div class="migrated-grid cols-1">
 
@@ -174,7 +180,7 @@ source: https://www.okinawa-koureikyou.com/blog
 
 </section>
 
-<section class="migrated-section neutral">
+<section class="migrated-section white newsletter-card">
 
 <div class="migrated-grid cols-1">
 
@@ -198,7 +204,7 @@ source: https://www.okinawa-koureikyou.com/blog
 
 <span id="h.f99qyu19l2xh"></span>
 
-### その他
+## その他の取り組み
 
 </div>
 
@@ -206,7 +212,7 @@ source: https://www.okinawa-koureikyou.com/blog
 
 </section>
 
-<section class="migrated-section neutral">
+<section class="migrated-section white newsletter-card">
 
 <div class="migrated-grid cols-1">
 

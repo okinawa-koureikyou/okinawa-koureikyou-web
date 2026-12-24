@@ -70,7 +70,7 @@ const pageTitle = site.name + " - " + title + (pilot ? "（移行検証版）" :
     </details>
   </div>
   <div class="official-page">
-    {pilot && <div class="pilot-note">移行検証版：公式サイトの公開ページを移行しています。本番とは別の確認用です。</div>}
+    {pilot && <div class="pilot-note">確認版：変更内容をテストするためのページです。正式なご案内は本番サイトをご覧ください。</div>}
     <header class:list={["hero",{"home-hero":homePage,"compact-service-hero":route==="/about-us/Office" || route==="/about-us/Service-1"}]} style={`--hero-image:url('${homePage ? base+"images/official/home-banner.webp" : banner}')`}>
       {homePage ? <slot name="hero" /> : <div class="standard-hero-text"><h1 set:text={heroTitle}></h1>{heroSubtitle && <p set:text={heroSubtitle}></p>}</div>}
     </header>

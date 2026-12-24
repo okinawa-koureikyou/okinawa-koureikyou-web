@@ -19,8 +19,12 @@ if (process.env.PUBLIC_OFFICIAL_SITE === 'true' && (process.env.SITE_BASE || '/'
       fs.cpSync(path.join(root,name),path.join(scratch,name),{recursive:true});
     }
     fs.symlinkSync(fs.realpathSync(path.join(root,'node_modules')),path.join(scratch,'node_modules'),'dir');
-    run('git',['apply','--check',path.join(root,'preview','changes.patch')],scratch);
-    run('git',['apply',path.join(root,'preview','changes.patch')],scratch);
+    const previewPatch=path.join(root,'preview','changes.patch');
+    // An empty patch means the approved preview is fully promoted.
+    if (fs.readFileSync(previewPatch,'utf8').trim()) {
+      run('git',['apply','--check',previewPatch],scratch);
+      run('git',['apply',previewPatch],scratch);
+    }
     run(process.execPath,[astro,'build'],scratch,{...process.env,SITE_BASE:'/zzz/',PUBLIC_OFFICIAL_SITE:'false'});
     const target=path.join(root,'dist','zzz');
     if(fs.existsSync(target))throw new Error('Unexpected production /zzz/ route collision');
