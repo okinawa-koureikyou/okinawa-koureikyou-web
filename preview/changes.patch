@@ -1,3 +1,60 @@
+diff --git a/src/components/OfficialContact.astro b/src/components/OfficialContact.astro
+index b276339..f2c44af 100644
+--- a/src/components/OfficialContact.astro
++++ b/src/components/OfficialContact.astro
+@@ -7,26 +7,49 @@ import site from '../data/official-site.json';
+ ---
+ <OfficialLayout title={frontmatter.title} description={frontmatter.description} route={frontmatter.route}>
+   <div class="contact-content">
++    <nav class="contact-purpose" aria-label="お問い合わせの目的別メニュー">
++      <h2>どのようなご用件ですか？</h2>
++      <div class="contact-purpose-grid">
++        <a class="purpose-button" href="#new-member"><SiteIcon name="document" /><span><strong>組合に加入したい</strong><small>入会方法・申込書</small></span></a>
++        <a class="purpose-button" href="#contact-office"><SiteIcon name="phone" /><span><strong>本部に相談したい</strong><small>電話・メール</small></span></a>
++        <a class="purpose-button" href="#existing-member"><SiteIcon name="person" /><span><strong>組合員の手続きをしたい</strong><small>住所変更・出資・脱退</small></span></a>
++        <a class="purpose-button" href="#meal-contact"><SiteIcon name="meal" /><span><strong>配食サービスの相談</strong><small>お近くの事業所</small></span></a>
++      </div>
++    </nav>
+     <section class="contact-block" aria-labelledby="new-member">
+       <h2 id="new-member">① 組合に加入したい方</h2>
+       <div class="contact-actions">
+         <a class="contact-button" href={site.apply}><SiteIcon name="document" /><span>加入申込書を作成する（PDF）</span></a>
+         <a class="contact-button secondary" href={site.guide}><SiteIcon name="book" /><span>組合加入の流れ</span></a>
+       </div>
++      <p class="contact-note">申込書はPDFを保存・印刷して、組合の案内に従って提出します。紙の申込書をご希望の方は本部にご相談ください。</p>
+       <Membership />
+     </section>
+     <section class="contact-block">
+-      <details class="member-details" id="existing-member"><summary>② すでに組合員の方（変更・脱退）</summary><ExistingMembership /></details>
++      <details class="member-details" id="existing-member"><summary>② すでに組合員の方（変更・脱退）</summary><ExistingMembership /><p>手続きについては<a href="#contact-office">組合本部にご相談ください。</a></p></details>
+     </section>
+     <section class="contact-block" aria-labelledby="contact-office">
+       <h2 id="contact-office">③ お問い合わせ・ご相談</h2>
+       <p>ご質問・ご相談は組合本部へお気軽にお問い合わせください。</p><p>受付時間：{site.headOffice.hours}</p>
+-      <div class="contact-actions"><a class="contact-button" href={'tel:'+site.headOffice.tel}><SiteIcon name="phone" /><span>本部に電話：{site.headOffice.tel}</span></a><a class="contact-button secondary" href={'mailto:'+site.headOffice.email}><SiteIcon name="mail" /><span>メールで問い合わせる</span></a></div>
++      <div class="contact-actions"><a class="contact-button" href={'tel:'+site.headOffice.tel}><SiteIcon name="phone" /><span>本部に電話する<span class="contact-phone-number">{site.headOffice.tel}</span></span></a><a class="contact-button secondary" href={'mailto:'+site.headOffice.email}><SiteIcon name="mail" /><span>メールで問い合わせる</span></a></div>
++      <p class="contact-address">{site.headOffice.address}</p>
++      <p class="contact-note">メールでお問い合わせの際は、個人情報の記載にご注意ください。</p>
+     </section>
+     <section class="contact-block" aria-labelledby="meal-contact">
+       <h2 id="meal-contact">④ 配食サービスのお問い合わせ</h2>
+       <p>お近くの事業所にお電話ください。</p>
+-      <ul class="office-links">{site.offices.map(o=><li><a href={'tel:'+o.tel}><span>{o.name}</span><span>{o.tel}</span></a></li>)}</ul>
++      <ul class="office-links">{site.offices.map(o=><li><a href={'tel:'+o.tel}><span><SiteIcon name="phone" />{o.name}</span><span>{o.tel}</span></a></li>)}</ul>
+     </section>
+   </div>
+ </OfficialLayout>
++
++<script>
++  function openMemberSection() {
++    if (location.hash === '#existing-member') {
++      const details = document.querySelector<HTMLDetailsElement>('#existing-member');
++      if (details) details.open = true;
++    }
++  }
++  openMemberSection();
++  window.addEventListener('hashchange', openMemberSection);
++</script>
 diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.astro
 index 56807a0..219fdb0 100644
 --- a/src/components/OfficialHome.astro
@@ -781,10 +838,10 @@ index c580966..4f54008 100644
    const q=new URLSearchParams(location.search).get('q');if(q){input.value=q;search()}
  </script>
 diff --git a/src/styles/official.css b/src/styles/official.css
-index cd55b79..9f8d4a9 100644
+index cd55b79..a836cef 100644
 --- a/src/styles/official.css
 +++ b/src/styles/official.css
-@@ -208,3 +208,110 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
+@@ -208,3 +208,124 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
  @media(max-width:380px){.contact-button>.ud-icon{width:1.15em;height:1.15em}.purpose-button>.ud-icon{width:1.6rem;height:1.6rem;flex-basis:1.6rem}}
  /* Give the existing long PDF button label enough room on small phones. */
  @media(max-width:350px){.contact-content{margin-inline:-.35rem}.contact-content .contact-block{padding-inline:.7rem}.contact-content .contact-actions .contact-button{gap:.25rem;padding-inline:.28rem}}
@@ -895,3 +952,17 @@ index cd55b79..9f8d4a9 100644
 +.support-contact-section{border:2px solid #d7aa6b;background:#fff9e8!important}
 +@media(max-width:680px){.support-choice-grid,.support-detail-grid,.support-flow{grid-template-columns:1fr}.support-choice{padding:.75rem;gap:.65rem}.support-pictogram{width:60px;height:60px;flex-basis:60px}.support-choice h3{font-size:1.15rem}.support-detail-card{padding:.65rem}.support-fee-rows dd{font-size:1.05rem}.support-flow>li{padding:.65rem .65rem .65rem 3rem}}
 +@media(max-width:350px){.support-choice{padding:.6rem;gap:.6rem}.support-pictogram{width:52px;height:52px;flex-basis:52px}.support-choice h3{font-size:1.1rem}.support-choice p{font-size:1rem}.support-fee-rows dt,.support-fee-rows dd{padding:.55rem .4rem}.support-guide h2{font-size:1.2rem}}
++/* Contact: purpose-based shortcuts (preview). */
++.contact-purpose{background:#fff;border:1px solid #d0c9c2;border-radius:.5rem;padding:clamp(.9rem,3vw,1.5rem);margin-bottom:1.2rem}
++.contact-purpose-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
++.contact-purpose .purpose-button{min-height:66px;padding:.65rem;gap:.65rem}
++.contact-purpose .purpose-button strong{font-size:1.125rem}
++.contact-purpose .purpose-button small{font-size:1rem}
++.contact-content [id]{scroll-margin-top:1rem}
++.contact-content .contact-phone-number{display:block;font-variant-numeric:tabular-nums;font-size:1.25rem;white-space:nowrap}
++.contact-content .contact-note{line-height:1.65;background:#fff8df;border-left:4px solid #ff9800;padding:.65rem .8rem;font-size:1rem}
++.contact-content .contact-address{font-size:1.125rem}
++.contact-content .office-links a{min-height:56px;font-size:1.125rem}
++.contact-content .office-links a span:first-child{display:flex;gap:.4rem;align-items:center}
++.contact-content .office-links .ud-icon{width:1.2rem;height:1.2rem;flex:none}
++@media(max-width:650px){.contact-purpose-grid{grid-template-columns:1fr}.contact-content p,.contact-content ul{font-size:1.125rem}.contact-content .contact-note{font-size:1rem}.contact-purpose .purpose-button{min-height:62px}}
