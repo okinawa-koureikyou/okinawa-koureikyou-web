@@ -1,36 +1,3 @@
-diff --git a/src/components/DeliveryAreaMap.astro b/src/components/DeliveryAreaMap.astro
-index c539e2b..9762554 100644
---- a/src/components/DeliveryAreaMap.astro
-+++ b/src/components/DeliveryAreaMap.astro
-@@ -38,7 +38,7 @@ const offices=[
-  .delivery-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start;gap:1.25rem;margin-top:1rem}
-  .area-map{margin:0}
-  .area-map img{display:block;width:100%;max-width:535px;height:auto;margin:auto;border:1px solid #c8dce2;border-radius:14px}
-- .area-enlarge{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:48px;border:2px solid #985200;border-radius:8px;background:#ff9800;color:#212121!important;font-weight:700;text-decoration:none!important;margin:.5rem 0;font-size:1rem}
-+ .area-enlarge{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:48px;border:2px solid var(--coop-accent-border);border-radius:8px;background:var(--coop-accent-main);color:#212121!important;font-weight:700;text-decoration:none!important;margin:.5rem 0;font-size:1rem}
-  .area-map figcaption{font-size:.85rem;line-height:1.55;color:#49545b;margin-top:.65rem;overflow-wrap:anywhere}
-  .area-legend{display:grid;gap:.65rem}
-  .area-card{border:1px solid #d4dce1;border-left:12px solid var(--area-color);border-radius:12px;padding:.65rem .85rem;background:#fff}
-diff --git a/src/components/OfficeOverview.astro b/src/components/OfficeOverview.astro
-index 0d9cb37..280244f 100644
---- a/src/components/OfficeOverview.astro
-+++ b/src/components/OfficeOverview.astro
-@@ -128,12 +128,12 @@ const offices = [
- 
-  .office-map-picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.55rem;margin-bottom:.7rem}
-  .office-map-pick{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:56px;background:#fff;border:2px solid #8a989e;border-radius:9px;padding:.45rem .4rem;text-align:center;font-size:1.02rem;font-weight:700;line-height:1.4;color:#1b2630!important;text-decoration:none!important}
-- .office-map-pick:hover,.office-map-pick[aria-current=true]{border-color:#8b4a00;background:#fff2d6}
-+ .office-map-pick:hover,.office-map-pick[aria-current=true]{border-color:var(--coop-accent-border);background:var(--coop-accent-light)}
-  .office-pick-number{display:inline-flex;align-items:center;justify-content:center;border:1px solid #37474f;width:1.85rem;height:1.85rem;border-radius:50%;flex:none;color:#212121;font-weight:bold}
-  .office-map-tools{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:.45rem;margin-bottom:.65rem}
-  .office-map-tools button{background:white;min-height:48px;border:2px solid #7f9099;border-radius:8px;color:#26343d;font:inherit;font-size:1rem;font-weight:700;padding:.3rem .4rem;cursor:pointer;line-height:1.4}
-- .office-map-tools button[aria-pressed=true]{background:#ff9800;color:#212121;border-color:#985200}
-- .office-map-tools button:hover{background:#fff2d6}
-+ .office-map-tools button[aria-pressed=true]{background:var(--coop-accent-main);color:#212121;border-color:var(--coop-accent-border)}
-+ .office-map-tools button:hover{background:var(--coop-accent-light)}
-  .office-map-selection{border:1px solid #bdcdd3;border-radius:10px;margin-top:.7rem;padding:.8rem 1rem;background:#f6f9fa}
-  .office-map-selection h3{margin:.1rem 0;font-size:1.2rem}
-  .office-map-selection p{margin:.3rem 0 .65rem}
 diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.astro
 index 56807a0..219fdb0 100644
 --- a/src/components/OfficialHome.astro
@@ -115,27 +82,9 @@ index e25664b..2e0600a 100644
  </div>
  
 diff --git a/src/content/pages/migrated/about-us__Service-1.md b/src/content/pages/migrated/about-us__Service-1.md
-index d4dad23..2a95328 100644
+index 23c6143..2a95328 100644
 --- a/src/content/pages/migrated/about-us__Service-1.md
 +++ b/src/content/pages/migrated/about-us__Service-1.md
-@@ -27,7 +27,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
- <nav class="quick-grid" aria-label="配食サービスの目次">
- <a class="purpose-button" href="#meal-prices"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-yen"></use></svg><span><strong>お弁当の料金</strong><small>1食あたりの料金・食事形態</small></span></a>
- <a class="purpose-button" href="/about-us/Office/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>お届け地域・事業所</strong><small>お近くの事業所を探す</small></span></a>
--<a class="purpose-button" href="#h.ab09jqyo5tyu"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-calendar"></use></svg><span><strong>利用方法</strong><small>配達日・受け取り方・注意事項</small></span></a>
-+<a class="purpose-button" href="#h.ab09jqyo5tyu"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-calendar"></use></svg><span><strong>初めて利用する方へ</strong><small>利用手順・よくある質問</small></span></a>
- <a class="purpose-button" href="/Contact/#meal-contact"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span><strong>電話で相談</strong><small>配食事業所の電話番号</small></span></a>
- </nav>
- </div>
-@@ -47,7 +47,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
- <a class="contact-button secondary" href="#price-ordinary">普通食の料金を見る</a>
- </article>
- <article class="meal-type-card" id="h.bimsdlkl53hi">
--<div class="meal-type-photo meal-type-icon" role="img" aria-label="食事制限の相談を表すイラスト。病理食の実物写真は未掲載。"><svg viewBox="0 0 96 64" width="120" height="80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="35" cy="31" r="24" fill="#fff"/><circle cx="35" cy="31" r="15"/><path d="M76 9v15m-7-7h14M75 34c-11-9-20 4-12 12l12 10 12-10c8-8-1-21-12-12z" fill="#fff1d5"/></svg><span>食事制限の相談</span><small>実物写真は未掲載</small></div>
-+<div class="meal-type-photo meal-type-icon" role="img" aria-label="食事制限の相談を表すイラスト。病理食の実物写真は未掲載。"><svg viewBox="0 0 96 64" width="120" height="80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="35" cy="31" r="24" fill="#fff"/><circle cx="35" cy="31" r="15"/><path d="M76 9v15m-7-7h14M75 34c-11-9-20 4-12 12l12 10 12-10c8-8-1-21-12-12z" fill="var(--coop-accent-light)"/></svg><span>食事制限の相談</span><small>実物写真は未掲載</small></div>
- <h4>病理食（食事制限のある方）</h4><p>腎食・透析食・糖尿食・その他の制限食などに対応します。アレルギーを含む個別の条件は事前にご相談ください。</p><p>食事の形態も相談できます。</p>
- <a class="contact-button secondary" href="#price-medical">病理食の料金を見る</a>
- </article>
 @@ -69,70 +69,27 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
  <p class="meal-type-note">食べ物の飲み込みに不安がある方や食事制限のある方は、ご本人の状態に合う食事について事業所・栄養士にご相談ください。</p>
  </div></div></section>
@@ -145,9 +94,37 @@ index d4dad23..2a95328 100644
 +<section class="migrated-section white meal-price-section" aria-labelledby="meal-prices">
  <div class="migrated-grid cols-1">
 -
- <div class="migrated-column">
+-<div class="migrated-column">
 -
 -<p class="text-center">下記は2026年4月からの配食料金です。</p>
+-
+-</div>
+-
+-</div>
+-
+-</section>
+-
+-<section class="migrated-section neutral">
+-
+-<div class="migrated-grid cols-3">
+-
+ <div class="migrated-column">
+-
+-<p class="text-center">① 種類を選ぶ</p>
+-
+-<p class="text-center">普通食 750円</p>
+-
+-<p class="text-center">病理食 +100円</p>
+-
+-</div>
+-
+-<div class="migrated-column">
+-
+-<p class="text-center">② 形態を選ぶ</p>
+-
+-<p class="text-center">通常 +0円</p>
+-
+-<p class="text-center">特殊形態 +150円<br />（きざみ・ミキサー）</p>
 -
 +<h2 id="meal-prices">配彩弁当の料金</h2>
 +<p class="price-date">2026年4月改定・1食あたり</p>
@@ -158,37 +135,6 @@ index d4dad23..2a95328 100644
 +<table class="meal-price-matrix" aria-labelledby="price-ordinary"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>750円</td><td>850円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
  </div>
 -
-+<div class="meal-price-card">
-+<h3 id="price-medical">病理食</h3>
-+<table class="meal-price-matrix" aria-labelledby="price-medical"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>850円</td><td>950円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
- </div>
--
--</section>
--
--<section class="migrated-section neutral">
--
--<div class="migrated-grid cols-3">
--
--<div class="migrated-column">
--
--<p class="text-center">① 種類を選ぶ</p>
--
--<p class="text-center">普通食 750円</p>
--
--<p class="text-center">病理食 +100円</p>
--
- </div>
--
--<div class="migrated-column">
--
--<p class="text-center">② 形態を選ぶ</p>
--
--<p class="text-center">通常 +0円</p>
--
--<p class="text-center">特殊形態 +150円<br />（きざみ・ミキサー）</p>
--
--</div>
--
 -<div class="migrated-column">
 -
 -<p class="text-center">③ 主食を選ぶ</p>
@@ -197,9 +143,12 @@ index d4dad23..2a95328 100644
 -
 -<p class="text-center">玄米 +100円</p>
 -
--</div>
++<div class="meal-price-card">
++<h3 id="price-medical">病理食</h3>
++<table class="meal-price-matrix" aria-labelledby="price-medical"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>850円</td><td>950円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
+ </div>
 -
--</div>
+ </div>
 -
 -</section>
 -
@@ -221,112 +170,6 @@ index d4dad23..2a95328 100644
  </section>
  
  <section class="migrated-section white meal-introduction" aria-labelledby="meal-commitment">
-@@ -162,57 +119,33 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
- 
- </section>
- 
--<section class="migrated-section white">
--
--<div class="migrated-grid cols-1">
--
--<div class="migrated-column">
--
--<span id="h.ab09jqyo5tyu"></span>
--
--## ご利用について
--
--<span id="h.koq5kmobrip6"></span>
--
--<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-calendar"></use></svg><span>配達日</span></h3>
--
--<ul><li><ul><li>月〜土（日曜日はお休み）</li><li>昼食だけ、夕食だけの利用もOK！</li></ul></li></ul>
--
--<span id="h.w4guoolseyol"></span>
--
--<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-truck"></use></svg><span>配達方法</span></h3>
--
--<ul><li><ul><li>原則、手渡しでお届けします。</li><li>お届け時に声かけでお客様の健康や安全も確認しています。</li></ul></li></ul>
--
--<span id="h.ocf21whj13rp"></span>
--
--<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-wind"></use></svg><span>台風時について</span></h3>
--
--<ul><li><ul><li>暴風警報が出ているときは臨時休業します。</li></ul></li></ul>
--
--<span id="h.yqthz4twz072"></span>
--
--<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-alert"></use></svg><span>お弁当を安全に食べるための注意</span></h3>
--
--<ul><li><ul><li>できるだけ早めにお召し上がりください。</li><li>昼食を夕食に持ち越したり、夕食を翌朝に持ち越して、お召し上がらないようにしてください。</li></ul></li></ul>
--
--<span id="h.w4at68w3u1o8"></span>
--
--<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-wash"></use></svg><span>容器について</span></h3>
--
--<ul><li><ul><li>容器は洗って乾かしておいてください。次回配達時に回収します。</li></ul></li></ul>
--
--<span id="h.5nqs68x3rh19"></span>
--
--<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg><span>キャンセルについて</span></h3>
--
--<ul><li><ul><li>キャンセルの連絡は前日の午後７時ごろまでにお願いします。（各事業所で異なります）</li><li>当日キャンセルはお弁当代をお支払いいただきます。<br />※ただし、入院などの緊急時は除きます。</li></ul></li></ul>
--
--</div>
--
--</div>
-+<section class="migrated-section white meal-first" aria-labelledby="meal-first-heading">
-+<div class="migrated-grid cols-1"><div class="migrated-column">
-+<span id="h.ab09jqyo5tyu"></span><span id="ご利用について"></span>
-+<h2 id="meal-first-heading">初めて利用する方へ</h2>
-+<p>まずは、お近くの事業所へ電話でご相談ください。</p>
-+<ol class="support-flow meal-first-flow">
-+<li><span class="support-step-number" aria-hidden="true">1</span><strong>電話で相談する</strong><span>お住まいの地域と、ご希望の昼食・夕食や食事の種類をお伝えください。</span></li>
-+<li><span class="support-step-number" aria-hidden="true">2</span><strong>食事・配達条件を確認する</strong><span>食事の形態、配達できる地域・日時、料金や加入手続きなどを事業所と確認します。</span></li>
-+<li><span class="support-step-number" aria-hidden="true">3</span><strong>利用をはじめる</strong><span>利用開始日を相談します。お弁当は原則手渡しでお届けします。</span></li>
-+</ol>
-+<div class="meal-first-actions"><a class="contact-button" href="/Contact/#meal-contact"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg>事業所に電話で相談する</a><a class="contact-button secondary" href="#meal-faq">よくある質問を見る</a></div>
-+</div></div></section>
- 
--</section>
-+<section class="migrated-section white meal-faq" aria-labelledby="meal-faq">
-+<div class="migrated-grid cols-1"><div class="migrated-column">
-+<h2 id="meal-faq">よくある質問</h2>
-+<p>知りたい項目を押すと、詳しい内容が開きます。</p>
-+<div class="support-faq-list meal-faq-list">
-+<details><summary id="h.koq5kmobrip6"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-calendar"></use></svg>配達日はいつですか？</summary><p>月曜日〜土曜日に配達します。日曜日はお休みです。昼食だけ、夕食だけの利用も可能です。</p></details>
-+<details><summary id="h.w4guoolseyol"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-truck"></use></svg>お弁当はどう受け取りますか？</summary><p>原則、手渡しでお届けします。お届け時に声かけでお客様の健康や安全も確認しています。</p></details>
-+<details><summary id="h.ocf21whj13rp"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-wind"></use></svg>台風の日も配達されますか？</summary><p>暴風警報が出ているときは臨時休業します。</p></details>
-+<details><summary id="h.yqthz4twz072"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-alert"></use></svg>いつまでに食べますか？</summary><p>できるだけ早めにお召し上がりください。昼食を夕食に持ち越したり、夕食を翌朝に持ち越したりしないようにしてください。</p></details>
-+<details><summary id="h.w4at68w3u1o8"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-wash"></use></svg>容器はどうすればいいですか？</summary><p>容器は洗って乾かしておいてください。次回配達時に回収します。</p></details>
-+<details><summary id="h.5nqs68x3rh19"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg>キャンセルはいつまでですか？</summary><p>キャンセルの連絡は前日の午後7時ごろまでにお願いします（各事業所で異なります）。当日キャンセルはお弁当代をお支払いいただきます。ただし、入院などの緊急時は除きます。</p></details>
-+</div>
-+<p class="meal-type-note"><svg class="ud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-alert"></use></svg> お弁当は早めにお召し上がりください。次の食事や翌朝への持ち越しはしないでください。</p>
-+</div></div></section>
- 
- <section class="migrated-section white">
- 
-@@ -220,7 +153,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
- 
- <div class="migrated-column">
- 
--<a class="contact-button" href="/Contact/#meal-contact">お近くの事業所へ電話で相談する</a>
-+<a class="contact-button" href="/Contact/#meal-contact">事業所に電話で相談する</a>
- <a class="contact-button secondary" href="#meal-quick-title">ページの目次に戻る</a>
- 
- </div>
-diff --git a/src/content/pages/migrated/about-us__Service-2.md b/src/content/pages/migrated/about-us__Service-2.md
-index 4c56bcb..39f2997 100644
---- a/src/content/pages/migrated/about-us__Service-2.md
-+++ b/src/content/pages/migrated/about-us__Service-2.md
-@@ -9,7 +9,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-2
- ---
- 
- <section class="migrated-section white support-guide " aria-labelledby="support-menu"><div class="migrated-grid cols-1"><div class="migrated-column"><h2 id="support-menu">暮らしのお困りごと</h2>
--<span id="h.pb880hrtup2z"></span><p>お手伝いが必要な内容をお選びください。料金や利用方法をご案内します。</p><div class="support-choice-grid"><a class="support-choice" href="#h.5g0ldmrt9tix"><svg class="support-pictogram" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="9" width="25" height="38" rx="3" fill="#fff7e2"/><path d="M42 16v12m-6-6h12M37 35h10m-5 12v8"/><circle cx="16" cy="17" r="6" fill="#ffd54f"/><path d="M7 52V34a9 9 0 0 1 18 0v18M16 32v20M25 35h8M10 52v7m12-7v7"/></svg><div><h3>通院などの付き添い</h3><p>外出先での付き添いをお手伝いします。</p><p class="support-example">例：病院への付き添い</p><span class="support-choice-link">料金・詳細を見る</span></div></a><a class="support-choice" href="#h.x46wjna1zboc"><svg class="support-pictogram" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 35l7-14a4 4 0 0 1 4-3h30a4 4 0 0 1 4 3l7 14v13H6z" fill="#fff7e2"/><path d="M12 32h40M20 18l-5 14m29-14 5 14M32 19v12M6 39h12m28 0h12"/><circle cx="17" cy="48" r="6" fill="#ffd54f"/><circle cx="47" cy="48" r="6" fill="#ffd54f"/></svg><div><h3>外出のお手伝い</h3><p>目的地までの移動を支援します。</p><p class="support-example">例：病院や好きな場所への移動</p><span class="support-choice-link">料金・詳細を見る</span></div></a><a class="support-choice" href="#h.3peadptiw4w7"><svg class="support-pictogram" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 24h40l5 32H7z" fill="#fff7e2"/><path d="M22 24v-8a10 10 0 0 1 20 0v8M24 39h16M32 31v16"/></svg><div><h3>買い物代行</h3><p>代わりに買い物をして、ご自宅へ届けます。</p><p class="support-example">例：お米・飲料水・日用品</p><span class="support-choice-link">料金・詳細を見る</span></div></a><a class="support-choice" href="#support-housework"><svg class="support-pictogram" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 43h31l-4 14H14z" fill="#ffd54f"/><path d="M24 43L40 7l5 2-12 34M16 49h19M49 31v21M49 39c-12 0-12-12-10-14 8 1 10 8 10 14zm0 5c11 0 13-9 12-12-8 1-12 7-12 12z"/></svg><div><h3>掃除・片付けなど</h3><p>日常生活の作業についてご相談ください。</p><p class="support-example">例：部屋の掃除、庭・お墓の草刈り</p><span class="support-choice-link">料金・詳細を見る</span></div></a></div><a class="contact-button support-call" href="#support-contact"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg>電話で相談する</a>
-+<span id="h.pb880hrtup2z"></span><p>お手伝いが必要な内容をお選びください。料金や利用方法をご案内します。</p><div class="support-choice-grid"><a class="support-choice" href="#h.5g0ldmrt9tix"><svg class="support-pictogram" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="9" width="25" height="38" rx="3" fill="var(--coop-accent-pale)"/><path d="M42 16v12m-6-6h12M37 35h10m-5 12v8"/><circle cx="16" cy="17" r="6" fill="var(--coop-accent-heading)"/><path d="M7 52V34a9 9 0 0 1 18 0v18M16 32v20M25 35h8M10 52v7m12-7v7"/></svg><div><h3>通院などの付き添い</h3><p>外出先での付き添いをお手伝いします。</p><p class="support-example">例：病院への付き添い</p><span class="support-choice-link">料金・詳細を見る</span></div></a><a class="support-choice" href="#h.x46wjna1zboc"><svg class="support-pictogram" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 35l7-14a4 4 0 0 1 4-3h30a4 4 0 0 1 4 3l7 14v13H6z" fill="var(--coop-accent-pale)"/><path d="M12 32h40M20 18l-5 14m29-14 5 14M32 19v12M6 39h12m28 0h12"/><circle cx="17" cy="48" r="6" fill="var(--coop-accent-heading)"/><circle cx="47" cy="48" r="6" fill="var(--coop-accent-heading)"/></svg><div><h3>外出のお手伝い</h3><p>目的地までの移動を支援します。</p><p class="support-example">例：病院や好きな場所への移動</p><span class="support-choice-link">料金・詳細を見る</span></div></a><a class="support-choice" href="#h.3peadptiw4w7"><svg class="support-pictogram" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 24h40l5 32H7z" fill="var(--coop-accent-pale)"/><path d="M22 24v-8a10 10 0 0 1 20 0v8M24 39h16M32 31v16"/></svg><div><h3>買い物代行</h3><p>代わりに買い物をして、ご自宅へ届けます。</p><p class="support-example">例：お米・飲料水・日用品</p><span class="support-choice-link">料金・詳細を見る</span></div></a><a class="support-choice" href="#support-housework"><svg class="support-pictogram" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 43h31l-4 14H14z" fill="var(--coop-accent-heading)"/><path d="M24 43L40 7l5 2-12 34M16 49h19M49 31v21M49 39c-12 0-12-12-10-14 8 1 10 8 10 14zm0 5c11 0 13-9 12-12-8 1-12 7-12 12z"/></svg><div><h3>掃除・片付けなど</h3><p>日常生活の作業についてご相談ください。</p><p class="support-example">例：部屋の掃除、庭・お墓の草刈り</p><span class="support-choice-link">料金・詳細を見る</span></div></a></div><a class="contact-button support-call" href="#support-contact"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg>電話で相談する</a>
- </div></div></section>
- 
- <section class="migrated-section white support-guide " aria-labelledby="support-prices"><div class="migrated-grid cols-1"><div class="migrated-column"><h2 id="support-prices">サービスの料金</h2>
 diff --git a/src/content/pages/migrated/blog.md b/src/content/pages/migrated/blog.md
 index 5754c0d..5f8627f 100644
 --- a/src/content/pages/migrated/blog.md
@@ -736,112 +579,10 @@ index c580966..4f54008 100644
    const q=new URLSearchParams(location.search).get('q');if(q){input.value=q;search()}
  </script>
 diff --git a/src/styles/official.css b/src/styles/official.css
-index da95992..460ccb1 100644
+index 2f14898..460ccb1 100644
 --- a/src/styles/official.css
 +++ b/src/styles/official.css
-@@ -1,28 +1,30 @@
-+/* Common warm-color palette: primary actions / headings / supplemental backgrounds. */
-+:root{--coop-accent-main:#f8b500;--coop-accent-hover:#ffcb42;--coop-accent-heading:#ffdc96;--coop-accent-line:#fbc861;--coop-accent-light:#fff3db;--coop-accent-pale:#fffaf0;--coop-accent-border:#a66e00;--coop-accent-edge:#e6c48a;}
- :root{color-scheme:light;font-family:"BIZ UDGothic","Hiragino Sans","Yu Gothic",Meiryo,system-ui,sans-serif;color:#212121;background:#f4f1ee;font-size:100%;line-height:1.65}
- *{box-sizing:border-box}body{margin:0}a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid #0044a8;outline-offset:3px}img{max-width:100%;height:auto}
- .skip{position:absolute;top:0;left:0;background:#fff;padding:.8rem;transform:translateY(-150%);z-index:20}.skip:focus{transform:none}
- .official-sidebar{position:fixed;inset:0 auto 0 0;width:250px;overflow-y:auto;background:#fff;padding:48px 24px;z-index:2}
- .brand{display:flex;flex-direction:column;gap:30px;text-decoration:none;margin:0 23px 42px;font-size:1.2rem}.brand img{width:170px}
- .official-sidebar nav,.mobilemenu nav{font-weight:700;display:flex;flex-direction:column;gap:3px}.official-sidebar nav a,.mobilemenu nav a,.official-sidebar nav summary,.mobilemenu nav summary{display:block;text-decoration:none;padding:.65rem .7rem;min-height:44px;cursor:pointer}.official-sidebar nav summary,.mobilemenu nav summary{display:list-item;list-style-position:inside}
--nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px solid #ffd54f;background:#fff5d7}
--.official-page{margin-left:250px;min-width:0}.hero{min-height:300px;display:grid;place-items:center;text-align:center;background:#17658f var(--hero-image) center center/cover no-repeat;border-bottom:10px solid #ffd54f;padding:1rem}
-+nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px solid var(--coop-accent-line);background:var(--coop-accent-light)}
-+.official-page{margin-left:250px;min-width:0}.hero{min-height:300px;display:grid;place-items:center;text-align:center;background:#17658f var(--hero-image) center center/cover no-repeat;border-bottom:10px solid var(--coop-accent-line);padding:1rem}
- .hero h1{color:#fff;font-size:clamp(1.5rem,3vw,2rem);line-height:1.4;font-weight:500;background:#123b5b99;border-radius:.25rem;padding:.2rem .65rem;text-shadow:0 1px 4px #16364f}
--.pilot-note{background:#fff8da;text-align:center;padding:.5rem;font-size:.9rem}
-+.pilot-note{background:var(--coop-accent-light);text-align:center;padding:.5rem;font-size:.9rem}
- .mobilebar{display:none}
- #main{max-width:1050px;margin:auto;padding:clamp(1rem,4vw,2.25rem)}
- .contact-content h2{font-size:clamp(1.25rem,4vw,1.5rem);margin:0 0 .7rem;line-height:1.45}
- .contact-content p{font-size:1.125rem;margin:.45rem 0 .8rem}.contact-content ul{font-size:1.125rem;margin:.5rem 0 0;padding-left:1.3rem}.contact-content li{margin:.4rem 0}
- .contact-block{border:1px solid #d0c9c2;border-radius:.5rem;background:#fff;padding:clamp(.85rem,3vw,1.5rem);margin:0 0 1.1rem}
- .contact-actions{display:grid;gap:.65rem;margin:1rem 0;max-width:660px}
--.contact-button{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;border:2px solid #985200;border-radius:.35rem;text-align:center;color:#212121;font-size:clamp(1rem,4.6vw,1.25rem);font-weight:700;line-height:1.4;padding:.7rem;text-decoration:none;background:#ff9800}
--.contact-button.secondary{background:#fff}.contact-button .icon{flex:none;width:1.3em;height:1.3em}.contact-button:hover{background:#ffb340}.contact-button.secondary:hover{background:#fff4df}.contact-button:focus-visible{outline-offset:3px}
--.contact-content .section-heading{padding:.6rem .8rem;background:#ffd54f;margin:.9rem 0;font-size:1.2rem}
-+.contact-button{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;border:2px solid var(--coop-accent-border);border-radius:.35rem;text-align:center;color:#212121;font-size:clamp(1rem,4.6vw,1.25rem);font-weight:700;line-height:1.4;padding:.7rem;text-decoration:none;background:var(--coop-accent-main)}
-+.contact-button.secondary{background:#fff}.contact-button .icon{flex:none;width:1.3em;height:1.3em}.contact-button:hover{background:var(--coop-accent-hover)}.contact-button.secondary:hover{background:var(--coop-accent-light)}.contact-button:focus-visible{outline-offset:3px}
-+.contact-content .section-heading{padding:.6rem .8rem;background:var(--coop-accent-heading);margin:.9rem 0;font-size:1.2rem}
- .member-details summary{display:list-item;min-height:50px;cursor:pointer;font-weight:700;font-size:1.25rem;padding:.4rem .2rem;list-style-position:inside}
- .member-details h3{margin:1rem 0 .3rem;font-size:1.1rem}
- .office-links{list-style:none!important;padding:0!important;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
--.office-links li{margin:0}.office-links a{min-height:52px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem;padding:.65rem .8rem;border:1px solid #8a6b45;border-radius:5px;background:#fff9e9;font-weight:650;text-decoration:none}
-+.office-links li{margin:0}.office-links a{min-height:52px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem;padding:.65rem .8rem;border:1px solid var(--coop-accent-border);border-radius:5px;background:var(--coop-accent-pale);font-weight:650;text-decoration:none}
- .office-links a span:last-child{text-decoration:underline;white-space:nowrap}
--.official-footer{background:#fff}.footer-inner{max-width:1080px;margin:auto;padding:clamp(1rem,4vw,2.5rem)}.footer-inner p{margin:0 0 .9rem}.footer-banner{background:#ffd54f}.footer-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:1.2rem}.footer-grid h2{font-size:1.125rem}.footer-grid ul{padding-left:1.1rem}.copyright{text-align:center;margin:0;padding:1rem;font-size:.9rem}
-+.official-footer{background:#fff}.footer-inner{max-width:1080px;margin:auto;padding:clamp(1rem,4vw,2.5rem)}.footer-inner p{margin:0 0 .9rem}.footer-banner{background:var(--coop-accent-heading)}.footer-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:1.2rem}.footer-grid h2{font-size:1.125rem}.footer-grid ul{padding-left:1.1rem}.copyright{text-align:center;margin:0;padding:1rem;font-size:.9rem}
- @media(max-width:900px){.official-sidebar{display:none}.official-page{margin:0}.mobilebar{position:relative;display:flex;align-items:center;justify-content:space-between;padding:.5rem .7rem;gap:.5rem;background:#fff}.mobilebar>a{flex:1;min-width:0}.mobilebar img{width:min(220px,100%);display:block}.mobilemenu>summary{min-height:44px;display:flex;align-items:center;padding:.35rem .5rem;border:1px solid #555;border-radius:5px;cursor:pointer;font-weight:700}.mobilemenu nav{position:absolute;top:100%;left:0;right:0;z-index:3;background:#fff;padding:.7rem;box-shadow:0 4px 12px #0003;max-height:70vh;overflow:auto}.hero{min-height:clamp(155px,44vw,250px)}.footer-grid{grid-template-columns:1fr}}
- @media(max-width:520px){.office-links{grid-template-columns:1fr}.contact-button{gap:.35rem;padding:.6rem .4rem}.contact-content p,.contact-content ul{font-size:1rem;line-height:1.7}.contact-block{padding:1rem}.contact-content h2{font-size:1.25rem}.contact-button .icon{width:1em;height:1em}}
- 
-@@ -35,7 +37,7 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
- #main.home-main{max-width:none;padding:0}
- .home-content{font-size:1.0625rem;line-height:1.75}
- .home-content p{margin:.7rem 0}
--.home-intro,.home-closing{background:#ffd54f;padding:clamp(1.25rem,4vw,2.75rem) clamp(1rem,5vw,4rem);font-weight:650;text-align:center}
-+.home-intro,.home-closing{background:var(--coop-accent-heading);padding:clamp(1.25rem,4vw,2.75rem) clamp(1rem,5vw,4rem);font-weight:650;text-align:center}
- .home-intro p,.home-closing p{margin:0}
- .home-fees,.home-greeting{margin:1.5rem clamp(1rem,5vw,4rem);background:#fff;padding:clamp(1rem,2.5vw,2rem)}
- .home-fees h2{margin:0 0 1rem;color:#367127;text-align:center;font-size:clamp(1.35rem,3.2vw,2rem);line-height:1.4}
-@@ -62,7 +64,7 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
- #main.wide-main{max-width:none;padding:0}
- .migrated-content{font-size:1.0625rem;line-height:1.75;overflow-wrap:anywhere}
- .migrated-section{padding:1.15rem clamp(1rem,4vw,3rem)}
--.migrated-section.yellow{background:#ffd54f}
-+.migrated-section.yellow{background:var(--coop-accent-heading)}
- .migrated-section.white{background:#fff}
- .migrated-section.neutral{background:#f4f1ee}
- .migrated-grid{display:grid;gap:1.25rem;max-width:1100px;margin:0 auto;align-items:start}
-@@ -102,13 +104,13 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
- .home-quick{padding:1.15rem clamp(1rem,5vw,4rem);background:#fff}
- .home-quick h2,.meal-quick h2,.office-overview h2{font-size:clamp(1.35rem,3vw,1.75rem);margin:0 0 1rem;line-height:1.4}
- .quick-grid,.office-quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
--.purpose-button{min-height:76px;display:flex;gap:.7rem;align-items:center;border:2px solid #985200;background:#ff9800;color:#212121;text-decoration:none!important;border-radius:.5rem;padding:.75rem .85rem;font-size:1.15rem;line-height:1.45;text-align:left}
--.purpose-button:hover{background:#ffb340}.purpose-button:focus-visible{outline-offset:3px}
-+.purpose-button{min-height:76px;display:flex;gap:.7rem;align-items:center;border:2px solid var(--coop-accent-border);background:var(--coop-accent-main);color:#212121;text-decoration:none!important;border-radius:.5rem;padding:.75rem .85rem;font-size:1.15rem;line-height:1.45;text-align:left}
-+.purpose-button:hover{background:var(--coop-accent-hover)}.purpose-button:focus-visible{outline-offset:3px}
- .purpose-button>span:first-child{font-size:1.5rem;flex:none;line-height:1.1}
- .purpose-button strong,.purpose-button small{display:block}.purpose-button small{font-size:1rem;font-weight:500}
- .migrated-content a.purpose-button{color:#212121}
--.meal-page .meal-quick{border-bottom:5px solid #ffd54f}.meal-page .meal-introduction{background:#fff}
--.meal-page .meal-introduction h2{border-left:7px solid #ffd54f;padding-left:.65rem}
-+.meal-page .meal-quick{border-bottom:5px solid var(--coop-accent-line)}.meal-page .meal-introduction{background:#fff}
-+.meal-page .meal-introduction h2{border-left:7px solid var(--coop-accent-line);padding-left:.65rem}
- .meal-page p,.office-page p{margin:.65rem 0 1rem}
- .meal-page .meal-table-note{font-size:1rem}
- .meal-prices-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:1rem;line-height:1.55}
-@@ -122,14 +124,14 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
- .office-map .leaflet-control-zoom a{width:40px;height:40px;line-height:40px;font-size:1.6rem;color:#212121}
- .office-map .leaflet-control-attribution{font-size:.8rem}
- .office-map .leaflet-popup-content{font-size:1rem;line-height:1.65}
--.office-leaflet-pin{display:flex;align-items:center;justify-content:center;border-radius:50%;background:#ff9800;border:2px solid #212121;color:#212121;font-weight:800;font-size:1.25rem;box-shadow:0 2px 7px #0005}
--.office-map-num{display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;border:2px solid #212121;background:#ff9800;font-size:1.2rem!important}
-+.office-leaflet-pin{display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--coop-accent-main);border:2px solid #212121;color:#212121;font-weight:800;font-size:1.25rem;box-shadow:0 2px 7px #0005}
-+.office-map-num{display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;border:2px solid #212121;background:var(--coop-accent-main);font-size:1.2rem!important}
- .office-map-wrap .map-credit,.office-map-wrap .map-note,.office-map-wrap .map-status{font-size:1rem;margin:.5rem 0;line-height:1.6}
- .office-map-wrap [hidden]{display:none!important}
- .office-map-wrap .contact-button{max-width:100%;width:100%;font-size:1rem}
- .office-quick-grid{margin-top:1rem}
- .office-quick-grid .purpose-button{background:#fff;color:#212121}
--.office-quick-grid .purpose-button:hover{background:#fff5d7}
-+.office-quick-grid .purpose-button:hover{background:var(--coop-accent-light)}
- .office-page .office-phone{font-size:1.15rem}
- .office-page .office-job{max-width:100%;font-size:1.05rem}
- .office-page .migrated-photo img{width:100%;max-height:300px;object-fit:contain}
-@@ -192,7 +194,7 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
- .office-map{height:clamp(420px,42vw,560px)}
- .office-map .leaflet-control-zoom a{width:44px;height:44px;line-height:44px}
- .office-map .leaflet-tooltip.office-marker-label{font-size:1.05rem;padding:.25rem .45rem;border:2px solid #26343d;background:#fff;color:#152630}
--.office-leaflet-pin.office-pin-selected{outline:3px solid #8b4a00;outline-offset:3px;box-shadow:0 3px 12px #0007}
-+.office-leaflet-pin.office-pin-selected{outline:3px solid var(--coop-accent-border);outline-offset:3px;box-shadow:0 3px 12px #0007}
- @media(max-width:600px){.office-map{height:420px}.office-map .leaflet-tooltip.office-marker-label{font-size:.9rem;padding:.2rem .3rem;border-width:1.5px}}
- 
- /* Shared universal-design line icons: legible, device-independent, paired with text. */
-@@ -209,15 +211,83 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
+@@ -211,9 +211,77 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
  /* Give the existing long PDF button label enough room on small phones. */
  @media(max-width:350px){.contact-content{margin-inline:-.35rem}.contact-content .contact-block{padding-inline:.7rem}.contact-content .contact-actions .contact-button{gap:.25rem;padding-inline:.28rem}}
  
@@ -919,46 +660,10 @@ index da95992..460ccb1 100644
 +
 +/* Life support: service cards, rates and steps */
  .support-guide{margin:.8rem 0;border-radius:.35rem}
--.support-guide h2{border-bottom:4px solid #ffd54f;padding-bottom:.45rem;margin:0 0 .7rem;scroll-margin-top:1rem}
-+.support-guide h2{border-bottom:4px solid var(--coop-accent-line);padding-bottom:.45rem;margin:0 0 .7rem;scroll-margin-top:1rem}
+ .support-guide h2{border-bottom:4px solid var(--coop-accent-line);padding-bottom:.45rem;margin:0 0 .7rem;scroll-margin-top:1rem}
  .support-guide h3{scroll-margin-top:1rem}
- .support-choice-grid,.support-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin:1rem 0}
--.support-choice{display:flex;gap:.8rem;align-items:center;text-decoration:none!important;border:2px solid #d5b77c;border-radius:.55rem;background:#fff;color:#212121!important;padding:1rem;min-width:0}
--.support-choice:hover{background:#fff6df;border-color:#975000}
-+.support-choice{display:flex;gap:.8rem;align-items:center;text-decoration:none!important;border:2px solid var(--coop-accent-edge);border-radius:.55rem;background:#fff;color:#212121!important;padding:1rem;min-width:0}
-+.support-choice:hover{background:var(--coop-accent-light);border-color:var(--coop-accent-border)}
- .support-choice:focus-visible{outline:3px solid #0044a8;outline-offset:3px}
- .support-pictogram{width:76px;height:76px;flex:0 0 76px;color:#304758}
- .support-choice>div{min-width:0}
-@@ -225,30 +295,29 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
- .support-choice p{font-size:1rem;line-height:1.55;margin:.3rem 0}
- .support-choice-link{display:inline-block;margin-top:.45rem;text-decoration:underline;color:#124d93;font-weight:700;font-size:1rem}
- .support-detail-card{padding:1rem;border:1px solid #bbb;background:#fff;border-radius:.5rem;min-width:0}
--.support-detail-card h3{background:#ffd54f;padding:.6rem .7rem}
-+.support-detail-card h3{background:var(--coop-accent-heading);padding:.6rem .7rem}
- .support-fee-rows{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid #bbb;border-left:1px solid #bbb;line-height:1.5;margin:.7rem 0}
- .support-fee-rows dt,.support-fee-rows dd{margin:0;padding:.65rem .55rem;border-right:1px solid #bbb;border-bottom:1px solid #bbb;overflow-wrap:anywhere}
- .support-fee-rows dt{font-size:1rem;background:#f4f4f4}
--.support-fee-rows dd{font-weight:750;background:#fff6df;font-size:1.13rem}
-+.support-fee-rows dd{font-weight:750;background:var(--coop-accent-light);font-size:1.13rem}
- .support-cost-example,.support-footnote{font-size:1rem;line-height:1.65}
- .support-cost-example{background:#f5f5f5;border-radius:.35rem;padding:.65rem .8rem}
- .support-flow{list-style:none!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;padding:0!important;counter-reset:supportstep}
- .support-flow>li{position:relative;counter-increment:supportstep;background:white;border:1px solid #bbb;border-radius:.4rem;padding:.85rem .75rem .85rem 3rem;min-width:0}
--.support-flow>li>.support-step-number{position:absolute;left:.7rem;top:.75rem;border-radius:50%;background:#ff9800;color:#212121;width:1.8rem;height:1.8rem;display:grid;place-items:center;font-weight:750;margin:0}
-+.support-flow>li>.support-step-number{position:absolute;left:.7rem;top:.75rem;border-radius:50%;background:var(--coop-accent-main);color:#212121;width:1.8rem;height:1.8rem;display:grid;place-items:center;font-weight:750;margin:0}
- .support-flow strong,.support-flow span{display:block}
- .support-flow strong{font-size:1.1rem;line-height:1.45}
- .support-flow span{font-size:1rem;line-height:1.6;margin-top:.4rem}
--.support-process-note,.support-membership{margin:1rem 0;padding:.9rem;border:1px solid #ccc;border-radius:.45rem;background:#fffdf8}
-+.support-process-note,.support-membership{margin:1rem 0;padding:.9rem;border:1px solid #ccc;border-radius:.45rem;background:var(--coop-accent-pale)}
- .support-process-note h3,.support-membership h3{margin:0 0 .5rem;font-size:1.15rem}
- .support-faq-list{display:grid;gap:.6rem}
- .support-faq-list details{border:1px solid #bfbfbf;border-radius:.4rem;padding:.5rem .7rem;background:#fff}
- .support-faq-list summary{cursor:pointer;padding:.55rem .15rem;font-weight:700;line-height:1.55;min-height:48px}
- .support-faq-list details p{padding:.2rem .35rem .6rem;margin:.35rem 0;font-size:1.05rem;line-height:1.65}
--.support-contact-section{border:2px solid #d7aa6b;background:#fff9e8!important}
-+.support-contact-section{border:2px solid var(--coop-accent-edge);background:var(--coop-accent-pale)!important}
+@@ -249,8 +317,7 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
+ .support-contact-section{border:2px solid var(--coop-accent-edge);background:var(--coop-accent-pale)!important}
  @media(max-width:680px){.support-choice-grid,.support-detail-grid,.support-flow{grid-template-columns:1fr}.support-choice{padding:.75rem;gap:.65rem}.support-pictogram{width:60px;height:60px;flex-basis:60px}.support-choice h3{font-size:1.15rem}.support-detail-card{padding:.65rem}.support-fee-rows dd{font-size:1.05rem}.support-flow>li{padding:.65rem .65rem .65rem 3rem}}
  @media(max-width:350px){.support-choice{padding:.6rem;gap:.6rem}.support-pictogram{width:52px;height:52px;flex-basis:52px}.support-choice h3{font-size:1.1rem}.support-choice p{font-size:1rem}.support-fee-rows dt,.support-fee-rows dd{padding:.55rem .4rem}.support-guide h2{font-size:1.2rem}}
 -
@@ -967,14 +672,7 @@ index da95992..460ccb1 100644
  .contact-purpose{background:#fff;border:1px solid #d0c9c2;border-radius:.5rem;padding:clamp(.9rem,3vw,1.5rem);margin-bottom:1.2rem}
  .contact-purpose-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
  .contact-purpose .purpose-button{min-height:66px;padding:.65rem;gap:.65rem}
-@@ -256,36 +325,46 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
- .contact-purpose .purpose-button small{font-size:1rem}
- .contact-content [id]{scroll-margin-top:1rem}
- .contact-content .contact-phone-number{display:block;font-variant-numeric:tabular-nums;font-size:1.25rem;white-space:nowrap}
--.contact-content .contact-note{line-height:1.65;background:#fff8df;border-left:4px solid #ff9800;padding:.65rem .8rem;font-size:1rem}
-+.contact-content .contact-note{line-height:1.65;background:var(--coop-accent-light);border-left:4px solid var(--coop-accent-main);padding:.65rem .8rem;font-size:1rem}
- .contact-content .contact-address{font-size:1.125rem}
- .contact-content .office-links a{min-height:56px;font-size:1.125rem}
+@@ -264,7 +331,7 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
  .contact-content .office-links a span:first-child{display:flex;gap:.4rem;align-items:center}
  .contact-content .office-links .ud-icon{width:1.2rem;height:1.2rem;flex:none}
  @media(max-width:650px){.contact-purpose-grid{grid-template-columns:1fr}.contact-content p,.contact-content ul{font-size:1.125rem}.contact-content .contact-note{font-size:1rem}.contact-purpose .purpose-button{min-height:62px}}
@@ -982,46 +680,15 @@ index da95992..460ccb1 100644
 +/* Meal service: introductory photograph and the two choices (preview only). */
  .meal-welcome-grid{align-items:center;gap:clamp(1rem,3vw,2rem)}
  .meal-welcome-photo .migrated-photo{margin:.2rem 0 .7rem}
--.meal-welcome-photo img{background:#fff9e8;border-radius:.65rem;padding:.45rem;max-height:320px;width:100%}
-+.meal-welcome-photo img{background:var(--coop-accent-pale);border-radius:.65rem;padding:.45rem;max-height:320px;width:100%}
- .meal-welcome-text h2{margin:.4rem 0 .6rem}
- .meal-welcome-text p,.meal-types>div>div>p{font-size:1.125rem;line-height:1.65}
- .meal-feature-list{list-style:none!important;padding:0!important;display:grid;gap:.5rem;margin:.7rem 0}
--.meal-feature-list li{background:#fff6df;border-left:4px solid #ff9800;padding:.5rem .65rem;margin:0}
-+.meal-feature-list li{background:var(--coop-accent-light);border-left:4px solid var(--coop-accent-main);padding:.5rem .65rem;margin:0}
- .meal-feature-list strong{display:block}
--.meal-types h2{border-bottom:4px solid #ffd54f;padding-bottom:.45rem;scroll-margin-top:1rem}
--.meal-type-group{background:#ffd54f;padding:.6rem .8rem;margin:1.25rem 0 .7rem!important;scroll-margin-top:1rem}
-+.meal-types h2{border-bottom:4px solid var(--coop-accent-line);padding-bottom:.45rem;scroll-margin-top:1rem}
-+.meal-type-group{background:var(--coop-accent-heading);padding:.6rem .8rem;margin:1.25rem 0 .7rem!important;scroll-margin-top:1rem}
- .meal-type-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin:.85rem 0 1.2rem}
- .meal-type-card{border:1px solid #c8c3ba;border-radius:.6rem;background:#fff;padding:.85rem;display:flex;flex-direction:column;min-width:0}
- .meal-type-card h4{font-size:1.25rem;line-height:1.4;margin:.7rem 0 .4rem}
- .meal-type-card p{font-size:1.125rem;line-height:1.6;margin:.3rem 0 .7rem}
- .meal-type-card .contact-button{margin:auto 0 0;width:100%;font-size:1.05rem}
--.meal-type-photo{display:flex;align-items:center;justify-content:center;min-height:160px;aspect-ratio:1.55;margin:0;background:#fff9e8;border-radius:.4rem;overflow:hidden;padding:.4rem}
-+.meal-type-photo{display:flex;align-items:center;justify-content:center;min-height:160px;aspect-ratio:1.55;margin:0;background:var(--coop-accent-pale);border-radius:.4rem;overflow:hidden;padding:.4rem}
- .meal-type-photo img{display:block;width:100%;height:100%;object-fit:contain;aspect-ratio:1.55}
- .meal-type-icon{color:#304758;flex-direction:column;gap:.25rem;text-align:center;font-weight:700}
- .meal-type-icon svg{width:100px;height:67px;max-width:50%}.meal-type-icon small{font-weight:400;font-size:.9rem}
--.meal-type-note{background:#fff6df;border-left:4px solid #ff9800;padding:.65rem .8rem;font-size:1rem!important}
-+.meal-type-note{background:var(--coop-accent-light);border-left:4px solid var(--coop-accent-main);padding:.65rem .8rem;font-size:1rem!important}
- .meal-types a:focus-visible,.meal-welcome a:focus-visible{outline:3px solid #0044a8;outline-offset:3px}
- @media(max-width:700px){.meal-type-grid{grid-template-columns:1fr}.meal-welcome-grid{gap:.35rem}.meal-type-photo{min-height:0;max-height:230px}.meal-type-card{padding:.75rem}.meal-welcome-photo img{max-height:215px}.meal-feature-list strong{display:inline}.meal-type-card p{font-size:1.125rem}}
--.contact-member-detail{border:2px solid #985200;border-radius:.35rem;margin:.8rem 0;background:#fff}
--.contact-member-detail summary{min-height:56px;padding:.65rem .8rem;background:#fff4df;font-size:1.1rem;color:#212121}
-+.contact-member-detail{border:2px solid var(--coop-accent-border);border-radius:.35rem;margin:.8rem 0;background:#fff}
-+.contact-member-detail summary{min-height:56px;padding:.65rem .8rem;background:var(--coop-accent-light);font-size:1.1rem;color:#212121}
+ .meal-welcome-photo img{background:var(--coop-accent-pale);border-radius:.65rem;padding:.45rem;max-height:320px;width:100%}
+@@ -290,9 +357,7 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px
+ .contact-member-detail{border:2px solid var(--coop-accent-border);border-radius:.35rem;margin:.8rem 0;background:#fff}
+ .contact-member-detail summary{min-height:56px;padding:.65rem .8rem;background:var(--coop-accent-light);font-size:1.1rem;color:#212121}
  .contact-member-detail[open]>:not(summary){margin-inline:.8rem}
 -.meal-prices-table tr[id]{scroll-margin-top:1rem}
+-
+-/* Meal service: how to start and FAQ. Reuse the life-support step pattern. */
 +/* Meal service: how to start and FAQ (preview). Reuse the life-support step pattern. */
-+.meal-first h2,.meal-faq h2{border-bottom:4px solid var(--coop-accent-line);padding-bottom:.45rem;scroll-margin-top:1rem;margin:0 0 .7rem}
-+.meal-first p,.meal-faq p{font-size:1.125rem;line-height:1.65}
-+.meal-first-flow>li{background:var(--coop-accent-pale);border-color:var(--coop-accent-edge)}
-+.meal-first-actions{display:grid;gap:.6rem;max-width:42rem;margin:1rem auto}
-+.meal-first-actions .contact-button{width:100%;margin:0;max-width:none}
-+.meal-faq-list details{border:1px solid var(--coop-accent-edge);padding:.2rem .5rem}
-+.meal-faq-list summary{min-height:56px;padding:.8rem .3rem;scroll-margin-top:1rem;font-size:1.125rem;color:#212121}
-+.meal-faq-list summary .ud-icon{margin-right:.35rem;vertical-align:-.23em}
-+.meal-faq-list details[open]{background:var(--coop-accent-pale);border-color:var(--coop-accent-border)}
-+.meal-faq-list details p{font-size:1.125rem;margin:.1rem .45rem .65rem;line-height:1.7}
+ .meal-first h2,.meal-faq h2{border-bottom:4px solid var(--coop-accent-line);padding-bottom:.45rem;scroll-margin-top:1rem;margin:0 0 .7rem}
+ .meal-first p,.meal-faq p{font-size:1.125rem;line-height:1.65}
+ .meal-first-flow>li{background:var(--coop-accent-pale);border-color:var(--coop-accent-edge)}
