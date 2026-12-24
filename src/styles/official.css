@@ -208,3 +208,42 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px 
 @media(max-width:380px){.contact-button>.ud-icon{width:1.15em;height:1.15em}.purpose-button>.ud-icon{width:1.6rem;height:1.6rem;flex-basis:1.6rem}}
 /* Give the existing long PDF button label enough room on small phones. */
 @media(max-width:350px){.contact-content{margin-inline:-.35rem}.contact-content .contact-block{padding-inline:.7rem}.contact-content .contact-actions .contact-button{gap:.25rem;padding-inline:.28rem}}
+
+/* Life support: service cards, rates and steps */
+.support-section{margin-bottom:.75rem}
+.support-call .phone-number{display:block;white-space:nowrap;font-weight:750;font-variant-numeric:tabular-nums}
+.support-guide{margin:.8rem 0;border-radius:.35rem}
+.support-guide h2{border-bottom:4px solid #ffd54f;padding-bottom:.45rem;margin:0 0 .7rem;scroll-margin-top:1rem}
+.support-guide h3{scroll-margin-top:1rem}
+.support-choice-grid,.support-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin:1rem 0}
+.support-choice{display:flex;gap:.8rem;align-items:center;text-decoration:none!important;border:2px solid #d5b77c;border-radius:.55rem;background:#fff;color:#212121!important;padding:1rem;min-width:0}
+.support-choice:hover{background:#fff6df;border-color:#975000}
+.support-choice:focus-visible{outline:3px solid #0044a8;outline-offset:3px}
+.support-pictogram{width:76px;height:76px;flex:0 0 76px;color:#304758}
+.support-choice>div{min-width:0}
+.support-choice h3,.support-detail-card h3{font-size:1.2rem;line-height:1.45;margin:.2rem 0 .4rem}
+.support-choice p{font-size:1rem;line-height:1.55;margin:.3rem 0}
+.support-choice-link{display:inline-block;margin-top:.45rem;text-decoration:underline;color:#124d93;font-weight:700;font-size:1rem}
+.support-detail-card{padding:1rem;border:1px solid #bbb;background:#fff;border-radius:.5rem;min-width:0}
+.support-detail-card h3{background:#ffd54f;padding:.6rem .7rem}
+.support-fee-rows{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid #bbb;border-left:1px solid #bbb;line-height:1.5;margin:.7rem 0}
+.support-fee-rows dt,.support-fee-rows dd{margin:0;padding:.65rem .55rem;border-right:1px solid #bbb;border-bottom:1px solid #bbb;overflow-wrap:anywhere}
+.support-fee-rows dt{font-size:1rem;background:#f4f4f4}
+.support-fee-rows dd{font-weight:750;background:#fff6df;font-size:1.13rem}
+.support-cost-example,.support-footnote{font-size:1rem;line-height:1.65}
+.support-cost-example{background:#f5f5f5;border-radius:.35rem;padding:.65rem .8rem}
+.support-flow{list-style:none!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;padding:0!important;counter-reset:supportstep}
+.support-flow>li{position:relative;counter-increment:supportstep;background:white;border:1px solid #bbb;border-radius:.4rem;padding:.85rem .75rem .85rem 3rem;min-width:0}
+.support-flow>li>.support-step-number{position:absolute;left:.7rem;top:.75rem;border-radius:50%;background:#ff9800;color:#212121;width:1.8rem;height:1.8rem;display:grid;place-items:center;font-weight:750;margin:0}
+.support-flow strong,.support-flow span{display:block}
+.support-flow strong{font-size:1.1rem;line-height:1.45}
+.support-flow span{font-size:1rem;line-height:1.6;margin-top:.4rem}
+.support-process-note,.support-membership{margin:1rem 0;padding:.9rem;border:1px solid #ccc;border-radius:.45rem;background:#fffdf8}
+.support-process-note h3,.support-membership h3{margin:0 0 .5rem;font-size:1.15rem}
+.support-faq-list{display:grid;gap:.6rem}
+.support-faq-list details{border:1px solid #bfbfbf;border-radius:.4rem;padding:.5rem .7rem;background:#fff}
+.support-faq-list summary{cursor:pointer;padding:.55rem .15rem;font-weight:700;line-height:1.55;min-height:48px}
+.support-faq-list details p{padding:.2rem .35rem .6rem;margin:.35rem 0;font-size:1.05rem;line-height:1.65}
+.support-contact-section{border:2px solid #d7aa6b;background:#fff9e8!important}
+@media(max-width:680px){.support-choice-grid,.support-detail-grid,.support-flow{grid-template-columns:1fr}.support-choice{padding:.75rem;gap:.65rem}.support-pictogram{width:60px;height:60px;flex-basis:60px}.support-choice h3{font-size:1.15rem}.support-detail-card{padding:.65rem}.support-fee-rows dd{font-size:1.05rem}.support-flow>li{padding:.65rem .65rem .65rem 3rem}}
+@media(max-width:350px){.support-choice{padding:.6rem;gap:.6rem}.support-pictogram{width:52px;height:52px;flex-basis:52px}.support-choice h3{font-size:1.1rem}.support-choice p{font-size:1rem}.support-fee-rows dt,.support-fee-rows dd{padding:.55rem .4rem}.support-guide h2{font-size:1.2rem}}
