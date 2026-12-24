@@ -1,0 +1,105 @@
+diff --git a/src/content/pages/migrated/about-us.md b/src/content/pages/migrated/about-us.md
+index 905b6f4..f375edf 100644
+--- a/src/content/pages/migrated/about-us.md
++++ b/src/content/pages/migrated/about-us.md
+@@ -46,7 +46,8 @@ source: https://www.okinawa-koureikyou.com/about-us
+ 
+ ## 沖縄県高齢者協同組合が目指すもの
+ 
+-<ol class="about-principles"><li><h3>自らの手で豊かな高齢期を応援します</h3><p>高齢者が元気に生活するための最大の福祉は「就労」であり、地域の主体者であることと考えます。</p></li><li><h3>支えられる存在から、支える存在へ</h3><p>配食サービス「配彩」や生活支援事業を通じ、健康的で自立した生活をサポートします。</p></li><li><h3>協同の力で持続可能な地域づくりに挑戦します</h3><p>地域のニーズに応える多様な事業を展開し、安心して暮らせる地域づくりに挑戦します。</p></li></ol>
++<p class="explain-note">組合の活動や理念を表すイメージイラスト（AI制作）。</p>
++<ol class="about-principles explain-principles"><li><img class="principle-art" src="/images/official/illustrations/principle-work.webp" alt="地域で野菜を仕分ける高齢者のイラスト" width="900" height="600" loading="lazy" /><h3>自らの手で豊かな高齢期を応援します</h3><p>高齢者が元気に生活するための最大の福祉は「就労」であり、地域の主体者であることと考えます。</p></li><li><img class="principle-art" src="/images/official/illustrations/principle-support.webp" alt="本を一緒に運び支え合う二人のイラスト" width="900" height="600" loading="lazy" /><h3>支えられる存在から、支える存在へ</h3><p>配食サービス「配彩」や生活支援事業を通じ、健康的で自立した生活をサポートします。</p></li><li><img class="principle-art" src="/images/official/illustrations/home.webp" alt="地域の人たちが野菜を分かち合い談笑するイラスト" width="900" height="600" loading="lazy" /><h3>協同の力で持続可能な地域づくりに挑戦します</h3><p>地域のニーズに応える多様な事業を展開し、安心して暮らせる地域づくりに挑戦します。</p></li></ol>
+ 
+ </div>
+ 
+diff --git a/src/content/pages/migrated/about-us__Service-1.md b/src/content/pages/migrated/about-us__Service-1.md
+index c029973..e794b3a 100644
+--- a/src/content/pages/migrated/about-us__Service-1.md
++++ b/src/content/pages/migrated/about-us__Service-1.md
+@@ -4,7 +4,7 @@ route: /about-us/Service-1
+ description: 配食サービス事業｜沖縄県高齢者協同組合
+ heroTitle: 配食サービス事業
+ heroSubtitle: 私たちは地域の暮らしを支える多様なサービスを提供しています
+-heroImage: images/migrated/137c5ca4d8c453f6.webp
++heroImage: images/migrated/5056a86a6005f706.webp
+ source: https://www.okinawa-koureikyou.com/about-us/Service-1
+ ---
+ 
+@@ -143,10 +143,11 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
+ <span id="h.ab09jqyo5tyu"></span><span id="ご利用について"></span>
+ <h2 id="meal-first-heading">初めて利用する方へ</h2>
+ <p>まずは、お近くの事業所へ電話でご相談ください。</p>
+-<ol class="support-flow meal-first-flow">
+-<li><span class="support-step-number" aria-hidden="true">1</span><strong>電話で相談する</strong><span>お住まいの地域と、ご希望の昼食・夕食や食事の種類をお伝えください。</span></li>
+-<li><span class="support-step-number" aria-hidden="true">2</span><strong>食事・配達条件を確認する</strong><span>食事の形態、配達できる地域・日時、料金や加入手続きなどを事業所と確認します。</span></li>
+-<li><span class="support-step-number" aria-hidden="true">3</span><strong>利用をはじめる</strong><span>利用開始日を相談します。お弁当は原則手渡しでお届けします。</span></li>
++<p class="explain-note">イラストはサービスのイメージです（AI制作）。</p>
++<ol class="support-flow meal-first-flow explain-flow">
++<li><span class="support-step-number" aria-hidden="true">1</span><strong>電話で相談する</strong><img class="step-art" src="/images/official/illustrations/meal-phone.webp" alt="電話で配食について相談する女性のイラスト" width="900" height="600" loading="lazy" /><span>お住まいの地域と、ご希望の昼食・夕食や食事の種類をお伝えください。</span></li>
++<li><span class="support-step-number" aria-hidden="true">2</span><strong>食事・配達条件を確認する</strong><img class="step-art" src="/images/official/illustrations/meal-confirm.webp" alt="メニューとカレンダーを見ながら配食条件を確認するイラスト" width="900" height="600" loading="lazy" /><span>食事の形態、配達できる地域・日時、料金や加入手続きなどを事業所と確認します。</span></li>
++<li><span class="support-step-number" aria-hidden="true">3</span><strong>利用をはじめる</strong><img class="step-art" src="/images/official/illustrations/meal.webp" alt="スタッフがご自宅に弁当を手渡すイラスト" width="900" height="600" loading="lazy" /><span>利用開始日を相談します。お弁当は原則手渡しでお届けします。</span></li>
+ </ol>
+ <div class="meal-first-actions"><a class="contact-button" href="/Contact/#meal-contact"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg>事業所に電話で相談する</a><a class="contact-button secondary" href="#meal-faq">よくある質問を見る</a></div>
+ </div></div></section>
+diff --git a/src/content/pages/migrated/about-us__Service-2.md b/src/content/pages/migrated/about-us__Service-2.md
+index 39f2997..c4ff691 100644
+--- a/src/content/pages/migrated/about-us__Service-2.md
++++ b/src/content/pages/migrated/about-us__Service-2.md
+@@ -13,7 +13,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-2
+ </div></div></section>
+ 
+ <section class="migrated-section white support-guide " aria-labelledby="support-prices"><div class="migrated-grid cols-1"><div class="migrated-column"><h2 id="support-prices">サービスの料金</h2>
+-<span id="h.6se474gqs3jo"></span><span id="h.aqu1yknyday4"></span><p>手数料のほか、ガソリン代や商品代金が必要な場合があります。</p><div class="support-detail-grid"><article class="support-detail-card"><h3 id="h.5g0ldmrt9tix">通院などの付き添い</h3><p>付き添いサポート</p><dl class="support-fee-rows"><dt>最初の1時間</dt><dd>1,500円</dd><dt>30分延長ごと</dt><dd>500円追加</dd><dt>ガソリン代</dt><dd>1kmあたり23円</dd></dl><p class="support-cost-example">例：1時間の付き添い手数料は1,500円。ガソリン代は別です。</p></article><article class="support-detail-card"><h3 id="h.x46wjna1zboc">外出のお手伝い</h3><p>目的地までの移動</p><dl class="support-fee-rows"><dt>30km以内</dt><dd>1回 1,500円</dd><dt>30kmを超えるごと</dt><dd>500円追加</dd><dt>ガソリン代</dt><dd>1kmあたり23円</dd></dl><p class="support-cost-example">例：30km以内の移動手数料は1,500円。ガソリン代は別です。</p></article><article class="support-detail-card"><h3 id="h.3peadptiw4w7">買い物代行</h3><p><span id="h.zekfvyob0tmd"></span>お米や飲料水、トイレットペーパー、ティッシュなど。<span id="h.kao9st7ncdx7"></span></p><dl class="support-fee-rows"><dt>商品代金</dt><dd>実際の商品代金</dd><dt>手数料</dt><dd>500円〜</dd><dt>配食を利用していない方の手数料</dt><dd>1,000円〜</dd></dl><p id="h.dg2tuikeiuut"><strong>利用時間：</strong>8:30〜18:00（予約制）<br /><strong>お休み：</strong>日曜日</p></article><article class="support-detail-card"><h3 id="support-housework">掃除・片付けなど</h3><p>部屋の掃除や片付け、お庭・お墓の草取りや草刈りなど。</p><p class="support-cost-example">費用・対応できる作業は、事前にお問い合わせください。</p><a class="contact-button secondary" href="#support-contact">相談先を確認する</a></article></div><p class="support-footnote">※ ガソリン代は変更されることがあります。距離・時間の数え方や、移動と付き添いを併用する場合の料金は事前にご確認ください。</p>
++<span id="h.6se474gqs3jo"></span><span id="h.aqu1yknyday4"></span><p>手数料のほか、ガソリン代や商品代金が必要な場合があります。</p><p class="explain-note">イラストはサービスのイメージです（AI制作）。</p><div class="support-detail-grid"><article class="support-detail-card support-detail-illustrated"><h3 id="h.5g0ldmrt9tix">通院などの付き添い</h3><img class="support-detail-art" src="/images/official/illustrations/support-clinic.webp" alt="病院へ一緒に向かうスタッフと男性のイラスト" width="900" height="600" loading="lazy" /><p>付き添いサポート</p><dl class="support-fee-rows"><dt>最初の1時間</dt><dd>1,500円</dd><dt>30分延長ごと</dt><dd>500円追加</dd><dt>ガソリン代</dt><dd>1kmあたり23円</dd></dl><p class="support-cost-example">例：1時間の付き添い手数料は1,500円。ガソリン代は別です。</p></article><article class="support-detail-card support-detail-illustrated"><h3 id="h.x46wjna1zboc">外出のお手伝い</h3><img class="support-detail-art" src="/images/official/illustrations/support-transport.webp" alt="車での移動を手伝うスタッフのイラスト" width="900" height="600" loading="lazy" /><p>目的地までの移動</p><dl class="support-fee-rows"><dt>30km以内</dt><dd>1回 1,500円</dd><dt>30kmを超えるごと</dt><dd>500円追加</dd><dt>ガソリン代</dt><dd>1kmあたり23円</dd></dl><p class="support-cost-example">例：30km以内の移動手数料は1,500円。ガソリン代は別です。</p></article><article class="support-detail-card support-detail-illustrated"><h3 id="h.3peadptiw4w7">買い物代行</h3><img class="support-detail-art" src="/images/official/illustrations/support-shopping.webp" alt="代わりに購入した日用品をお届けするイラスト" width="900" height="600" loading="lazy" /><p><span id="h.zekfvyob0tmd"></span>お米や飲料水、トイレットペーパー、ティッシュなど。<span id="h.kao9st7ncdx7"></span></p><dl class="support-fee-rows"><dt>商品代金</dt><dd>実際の商品代金</dd><dt>手数料</dt><dd>500円〜</dd><dt>配食を利用していない方の手数料</dt><dd>1,000円〜</dd></dl><p id="h.dg2tuikeiuut"><strong>利用時間：</strong>8:30〜18:00（予約制）<br /><strong>お休み：</strong>日曜日</p></article><article class="support-detail-card support-detail-illustrated"><h3 id="support-housework">掃除・片付けなど</h3><img class="support-detail-art" src="/images/official/illustrations/support-housework.webp" alt="部屋を掃除し、片付けを手伝うイラスト" width="900" height="600" loading="lazy" /><p>部屋の掃除や片付け、お庭・お墓の草取りや草刈りなど。</p><p class="support-cost-example">費用・対応できる作業は、事前にお問い合わせください。</p><a class="contact-button secondary" href="#support-contact">相談先を確認する</a></article></div><p class="support-footnote">※ ガソリン代は変更されることがあります。距離・時間の数え方や、移動と付き添いを併用する場合の料金は事前にご確認ください。</p>
+ </div></div></section>
+ 
+ <section class="migrated-section white support-guide " aria-labelledby="support-first"><div class="migrated-grid cols-1"><div class="migrated-column"><h2 id="support-first">初めて利用する方へ</h2>
+diff --git a/src/content/pages/migrated/bosyu__haisai-navi.md b/src/content/pages/migrated/bosyu__haisai-navi.md
+index c2fc11c..a3f2cd0 100644
+--- a/src/content/pages/migrated/bosyu__haisai-navi.md
++++ b/src/content/pages/migrated/bosyu__haisai-navi.md
+@@ -4,7 +4,7 @@ route: /bosyu/haisai-navi
+ description: 恩納エリア｜沖縄県高齢者協同組合
+ heroTitle: 配彩ナビィー
+ heroSubtitle: ''
+-heroImage: images/migrated/d7d33f1cf0ab676c.webp
++heroImage: images/migrated/137c5ca4d8c453f6.webp
+ source: https://www.okinawa-koureikyou.com/bosyu/haisai-navi
+ ---
+ 
+diff --git a/src/styles/official.css b/src/styles/official.css
+index b5d1765..9c291f0 100644
+--- a/src/styles/official.css
++++ b/src/styles/official.css
+@@ -536,3 +536,31 @@ body{background:#fff}
+  .hero.text-only-hero{min-height:108px}
+  .recruit-role-grid .migrated-photo img{height:auto;max-height:250px}
+ }
++
++/* Illustration-led explanations, not decorative hero replacements */
++.explain-note{font-size:.88rem!important;color:#575048;line-height:1.5;margin:.35rem 0 .8rem!important;text-align:left}
++.meal-first-flow.explain-flow>li{padding:.85rem;display:flex;flex-direction:column;gap:.5rem}
++.meal-first-flow.explain-flow>li>strong{min-height:1.8rem;padding-left:2.2rem;display:flex;align-items:center;line-height:1.4}
++.meal-first-flow.explain-flow>li>.support-step-number{top:.85rem;left:.85rem;margin:0}
++.step-art{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#fff;border-radius:.4rem;display:block}
++.meal-first-flow.explain-flow>li>span:not(.support-step-number){margin:0;font-size:1.05rem;line-height:1.65}
++.support-detail-illustrated{display:grid;grid-template-columns:minmax(0,1fr) minmax(96px,37%);gap:.4rem .7rem;align-items:start}
++.support-detail-illustrated>h3{grid-column:1/-1;margin:.2rem 0}
++.support-detail-art{grid-column:2;grid-row:2;width:100%;max-width:190px;justify-self:end;aspect-ratio:3/2;height:auto;object-fit:contain;background:#fff;border-radius:.35rem;display:block}
++.support-detail-illustrated>p:first-of-type{grid-column:1;grid-row:2;align-self:center;margin:0}
++.support-detail-illustrated>dl,.support-detail-illustrated>p:not(:first-of-type),.support-detail-illustrated>a{grid-column:1/-1}
++.support-detail-illustrated>dl{margin:.3rem 0}
++.support-detail-illustrated>p:not(:first-of-type){margin:.2rem 0}
++.explain-principles .principle-art{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#fff;border-radius:.35rem;margin:0 0 .7rem;display:block}
++@media(max-width:680px){
++ .meal-first-flow.explain-flow>li{padding:.75rem;display:grid;grid-template-columns:minmax(84px,36%) minmax(0,1fr);gap:.5rem .7rem;align-items:center}
++ .meal-first-flow.explain-flow>li>.support-step-number{top:.75rem;left:.75rem}
++ .meal-first-flow.explain-flow>li>strong{grid-column:1/-1}
++ .meal-first-flow.explain-flow .step-art{grid-column:1;grid-row:2}
++ .meal-first-flow.explain-flow>li>span:not(.support-step-number){grid-column:2;grid-row:2;font-size:1rem}
++ .support-detail-illustrated{grid-template-columns:minmax(0,1fr) minmax(90px,36%);gap:.35rem .5rem}
++ .support-detail-art{max-width:138px}
++ .explain-principles>li{padding:.9rem}
++ .explain-principles .principle-art{max-width:230px;margin:0 auto .75rem}
++}
++@media(max-width:350px){.support-detail-illustrated{grid-template-columns:minmax(0,1fr) minmax(82px,34%)}.meal-first-flow.explain-flow>li{grid-template-columns:minmax(76px,33%) minmax(0,1fr)}}
