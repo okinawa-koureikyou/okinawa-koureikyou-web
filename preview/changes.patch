@@ -1,7 +1,7 @@
 diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.astro
 --- a/src/components/OfficialHome.astro
 +++ b/src/components/OfficialHome.astro
-@@ -1,73 +1,144 @@
+@@ -1,73 +1,140 @@
 ----
 -import SiteIcon from './SiteIcon.astro';
 -import OfficialLayout from '../layouts/OfficialLayout.astro';
@@ -103,7 +103,6 @@ diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.ast
 +      </h1>
 +      <div class="landscape-controls" aria-label="背景写真の切り替え" hidden>
 +        <button type="button" data-landscape-toggle>一時停止</button>
-+        <span class="landscape-caption" data-landscape-caption aria-live="off">1 / 4　沖縄の海と島</span>
 +      </div>
 +    </div>
 +  </div>
@@ -171,17 +170,16 @@ diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.ast
 +  .landscape-photo.is-current { opacity:1; z-index:1; }
 +  .landscape-photos::after { content:""; position:absolute; inset:0; z-index:2; background:linear-gradient(90deg,#152b3db8 0%,#152b3da8 43%,#152b3d26 80%,#152b3d00 100%); }
 +  .motto-layer { position:relative; z-index:1; min-width:0; max-width:100%; }
-+  .landscape-controls { display:flex; align-items:center; gap:.4rem; flex-wrap:wrap; margin-top:.7rem; }
++  .landscape-controls { position:absolute; top:100%; left:0; }
 +  .landscape-controls[hidden] { display:none; }
 +  .landscape-controls button { font:inherit; font-weight:700; font-size:.9rem; color:#fff; background:#152b3d80; border:1px solid #fff; border-radius:6px; padding:.3rem .65rem; min-height:44px; min-width:48px; cursor:pointer; }
-+  .landscape-controls button:focus-visible { outline:3px solid #F8B500; outline-offset:3px; }
++  /* No visible carousel chrome in the default view. Keyboard/AT users can still pause. */
++  .landscape-controls button:not(:focus-visible) { position:absolute; width:1px; height:1px; min-width:0; min-height:0; padding:0; border:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
++  .landscape-controls button:focus-visible { outline:3px solid #F8B500; outline-offset:3px; background:#152b3d; }
 +  .motto-layer :global(.home-mottos), .motto-layer p { text-shadow:0 1px 4px #152b3d, 0 2px 8px #152b3d80; }
-+  .landscape-caption { font-size:.9rem; font-weight:700; color:#fff; text-shadow:0 1px 4px #152b3d; }
 +  @media (max-width:700px) {
 +    :global(.hero.home-hero:has([data-landscape-carousel])) { min-height:324px; align-content:start; }
 +    .landscape-photos::after { background:linear-gradient(180deg,#152b3db8 0%,#152b3da8 47%,#152b3d20 77%,#152b3d00 100%); }
-+    .landscape-controls { margin-top:.7rem; }
-+    .landscape-caption { flex-basis:100%; }
 +  }
 +  @media (prefers-reduced-motion:reduce) { .landscape-photo { transition:none; } }
 +</style>
@@ -189,7 +187,6 @@ diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.ast
 +  for (const root of document.querySelectorAll<HTMLElement>('[data-landscape-carousel]')) {
 +    const slides = Array.from(root.querySelectorAll<HTMLImageElement>('.landscape-photo'));
 +    const controls = root.querySelector<HTMLElement>('.landscape-controls')!;
-+    const caption = root.querySelector<HTMLElement>('[data-landscape-caption]')!;
 +    const toggle = root.querySelector<HTMLButtonElement>('[data-landscape-toggle]')!;
 +    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
 +    let index = 0;
@@ -203,7 +200,6 @@ diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.ast
 +      }
 +      index = target;
 +      slides.forEach((photo, i) => photo.classList.toggle('is-current', i === index));
-+      caption.textContent = `${index+1} / ${slides.length}　${slide.dataset.landscapeLabel}`;
 +    }
 +    function sync() {
 +      if (timer !== undefined) window.clearInterval(timer);
