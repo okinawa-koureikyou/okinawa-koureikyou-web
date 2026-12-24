@@ -53,19 +53,6 @@ index 39f2997..c4ff691 100644
  </div></div></section>
  
  <section class="migrated-section white support-guide " aria-labelledby="support-first"><div class="migrated-grid cols-1"><div class="migrated-column"><h2 id="support-first">初めて利用する方へ</h2>
-diff --git a/src/content/pages/migrated/bosyu__haisai-navi.md b/src/content/pages/migrated/bosyu__haisai-navi.md
-index c2fc11c..a3f2cd0 100644
---- a/src/content/pages/migrated/bosyu__haisai-navi.md
-+++ b/src/content/pages/migrated/bosyu__haisai-navi.md
-@@ -4,7 +4,7 @@ route: /bosyu/haisai-navi
- description: 恩納エリア｜沖縄県高齢者協同組合
- heroTitle: 配彩ナビィー
- heroSubtitle: ''
--heroImage: images/migrated/d7d33f1cf0ab676c.webp
-+heroImage: images/migrated/137c5ca4d8c453f6.webp
- source: https://www.okinawa-koureikyou.com/bosyu/haisai-navi
- ---
- 
 diff --git a/src/styles/official.css b/src/styles/official.css
 index b5d1765..9c291f0 100644
 --- a/src/styles/official.css
