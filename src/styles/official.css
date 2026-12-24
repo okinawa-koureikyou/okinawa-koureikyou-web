@@ -247,3 +247,45 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px 
 .support-contact-section{border:2px solid #d7aa6b;background:#fff9e8!important}
 @media(max-width:680px){.support-choice-grid,.support-detail-grid,.support-flow{grid-template-columns:1fr}.support-choice{padding:.75rem;gap:.65rem}.support-pictogram{width:60px;height:60px;flex-basis:60px}.support-choice h3{font-size:1.15rem}.support-detail-card{padding:.65rem}.support-fee-rows dd{font-size:1.05rem}.support-flow>li{padding:.65rem .65rem .65rem 3rem}}
 @media(max-width:350px){.support-choice{padding:.6rem;gap:.6rem}.support-pictogram{width:52px;height:52px;flex-basis:52px}.support-choice h3{font-size:1.1rem}.support-choice p{font-size:1rem}.support-fee-rows dt,.support-fee-rows dd{padding:.55rem .4rem}.support-guide h2{font-size:1.2rem}}
+
+/* Contact: purpose-based shortcuts. */
+.contact-purpose{background:#fff;border:1px solid #d0c9c2;border-radius:.5rem;padding:clamp(.9rem,3vw,1.5rem);margin-bottom:1.2rem}
+.contact-purpose-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
+.contact-purpose .purpose-button{min-height:66px;padding:.65rem;gap:.65rem}
+.contact-purpose .purpose-button strong{font-size:1.125rem}
+.contact-purpose .purpose-button small{font-size:1rem}
+.contact-content [id]{scroll-margin-top:1rem}
+.contact-content .contact-phone-number{display:block;font-variant-numeric:tabular-nums;font-size:1.25rem;white-space:nowrap}
+.contact-content .contact-note{line-height:1.65;background:#fff8df;border-left:4px solid #ff9800;padding:.65rem .8rem;font-size:1rem}
+.contact-content .contact-address{font-size:1.125rem}
+.contact-content .office-links a{min-height:56px;font-size:1.125rem}
+.contact-content .office-links a span:first-child{display:flex;gap:.4rem;align-items:center}
+.contact-content .office-links .ud-icon{width:1.2rem;height:1.2rem;flex:none}
+@media(max-width:650px){.contact-purpose-grid{grid-template-columns:1fr}.contact-content p,.contact-content ul{font-size:1.125rem}.contact-content .contact-note{font-size:1rem}.contact-purpose .purpose-button{min-height:62px}}
+/* Meal service: introductory photograph and the two choices. */
+.meal-welcome-grid{align-items:center;gap:clamp(1rem,3vw,2rem)}
+.meal-welcome-photo .migrated-photo{margin:.2rem 0 .7rem}
+.meal-welcome-photo img{background:#fff9e8;border-radius:.65rem;padding:.45rem;max-height:320px;width:100%}
+.meal-welcome-text h2{margin:.4rem 0 .6rem}
+.meal-welcome-text p,.meal-types>div>div>p{font-size:1.125rem;line-height:1.65}
+.meal-feature-list{list-style:none!important;padding:0!important;display:grid;gap:.5rem;margin:.7rem 0}
+.meal-feature-list li{background:#fff6df;border-left:4px solid #ff9800;padding:.5rem .65rem;margin:0}
+.meal-feature-list strong{display:block}
+.meal-types h2{border-bottom:4px solid #ffd54f;padding-bottom:.45rem;scroll-margin-top:1rem}
+.meal-type-group{background:#ffd54f;padding:.6rem .8rem;margin:1.25rem 0 .7rem!important;scroll-margin-top:1rem}
+.meal-type-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin:.85rem 0 1.2rem}
+.meal-type-card{border:1px solid #c8c3ba;border-radius:.6rem;background:#fff;padding:.85rem;display:flex;flex-direction:column;min-width:0}
+.meal-type-card h4{font-size:1.25rem;line-height:1.4;margin:.7rem 0 .4rem}
+.meal-type-card p{font-size:1.125rem;line-height:1.6;margin:.3rem 0 .7rem}
+.meal-type-card .contact-button{margin:auto 0 0;width:100%;font-size:1.05rem}
+.meal-type-photo{display:flex;align-items:center;justify-content:center;min-height:160px;aspect-ratio:1.55;margin:0;background:#fff9e8;border-radius:.4rem;overflow:hidden;padding:.4rem}
+.meal-type-photo img{display:block;width:100%;height:100%;object-fit:contain;aspect-ratio:1.55}
+.meal-type-icon{color:#304758;flex-direction:column;gap:.25rem;text-align:center;font-weight:700}
+.meal-type-icon svg{width:100px;height:67px;max-width:50%}.meal-type-icon small{font-weight:400;font-size:.9rem}
+.meal-type-note{background:#fff6df;border-left:4px solid #ff9800;padding:.65rem .8rem;font-size:1rem!important}
+.meal-types a:focus-visible,.meal-welcome a:focus-visible{outline:3px solid #0044a8;outline-offset:3px}
+@media(max-width:700px){.meal-type-grid{grid-template-columns:1fr}.meal-welcome-grid{gap:.35rem}.meal-type-photo{min-height:0;max-height:230px}.meal-type-card{padding:.75rem}.meal-welcome-photo img{max-height:215px}.meal-feature-list strong{display:inline}.meal-type-card p{font-size:1.125rem}}
+.contact-member-detail{border:2px solid #985200;border-radius:.35rem;margin:.8rem 0;background:#fff}
+.contact-member-detail summary{min-height:56px;padding:.65rem .8rem;background:#fff4df;font-size:1.1rem;color:#212121}
+.contact-member-detail[open]>:not(summary){margin-inline:.8rem}
+.meal-prices-table tr[id]{scroll-margin-top:1rem}
