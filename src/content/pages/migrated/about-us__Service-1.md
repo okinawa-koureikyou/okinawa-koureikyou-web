@@ -81,11 +81,11 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 <table class="meal-price-matrix" aria-labelledby="price-ordinary"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>750円</td><td>850円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
 </div>
 <div class="meal-price-card">
-<h3 id="price-medical">病理食</h3><p class="meal-price-type-description">腎臓病食・透析食・糖尿病食・その他の制限食</p>
+<h3 id="price-medical">病理食</h3>
 <table class="meal-price-matrix" aria-labelledby="price-medical"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>850円</td><td>950円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
 </div>
 </div>
-<ul class="meal-price-legend"><li>白米など：白米・おかゆ・アチビー。</li><li>きざみ・ミキサーなど：きざみ食、超きざみ食、ミキサー食、ソフト食。</li><li>ソフト食は配彩なは・配彩あわせのみ対応しています。</li></ul>
+<ul class="meal-price-legend"><li><strong>病理食</strong>（腎臓病食・透析食・糖尿病食・その他の制限食）</li><li>白米など：白米・おかゆ・アチビー。</li><li>きざみ・ミキサーなど：きざみ食、超きざみ食、ミキサー食、ソフト食。</li><li>ソフト食は配彩なは・配彩あわせのみ対応しています。</li></ul>
 <div class="meal-price-caution"><strong>病理食の料金について</strong><p>きざみ食・ミキサー食などの食事形態を選ぶ場合は、ご利用前に事業所へ料金をご確認ください。</p></div>
 <a class="contact-button meal-price-contact" href="/Contact/#meal-contact"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg>料金・ご利用の相談</a>
 </div>
