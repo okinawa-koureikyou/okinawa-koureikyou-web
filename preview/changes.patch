@@ -1,3 +1,126 @@
+diff --git a/src/components/OfficialContact.astro b/src/components/OfficialContact.astro
+--- a/src/components/OfficialContact.astro
++++ b/src/components/OfficialContact.astro
+@@ -1,57 +1,62 @@
+----
+-import SiteIcon from './SiteIcon.astro';
+-import OfficialLayout from '../layouts/OfficialLayout.astro';
+-import { Content as Membership, frontmatter } from '../content/pages/contact.md';
+-import { Content as ExistingMembership } from '../content/pages/contact-member.md';
+-import site from '../data/official-site.json';
+----
+-<OfficialLayout title={frontmatter.title} description={frontmatter.description} route={frontmatter.route}>
+-  <div class="contact-content">
+-    <nav class="contact-purpose" aria-label="お問い合わせの目的別メニュー">
+-      <h2>どのようなご用件ですか？</h2>
+-      <div class="contact-purpose-grid">
+-        <a class="purpose-button" href="#new-member"><SiteIcon name="document" /><span><strong>組合に加入したい</strong><small>入会方法・申込書</small></span></a>
+-        <a class="purpose-button" href="#contact-office"><SiteIcon name="phone" /><span><strong>本部に相談したい</strong><small>電話・メール</small></span></a>
+-        <a class="purpose-button" href="#existing-member"><SiteIcon name="person" /><span><strong>組合員の手続きをしたい</strong><small>住所変更・出資・脱退</small></span></a>
+-        <a class="purpose-button" href="#meal-contact"><SiteIcon name="meal" /><span><strong>配食サービスの相談</strong><small>お近くの事業所</small></span></a>
+-      </div>
+-    </nav>
+-    <section class="contact-block" aria-labelledby="new-member">
+-      <h2 id="new-member">① 組合に加入したい方</h2>
+-      <div class="contact-actions">
+-        <a class="contact-button" href={site.apply}><SiteIcon name="document" /><span>加入申込書を作成する（PDF）</span></a>
+-        <a class="contact-button secondary" href={site.guide}><SiteIcon name="book" /><span>組合加入の流れ</span></a>
+-      </div>
+-      <p class="contact-note">申込書はPDFを保存・印刷して、組合の案内に従って提出します。紙の申込書をご希望の方は本部にご相談ください。</p>
+-      <Membership />
+-    </section>
+-    <section class="contact-block" aria-labelledby="existing-member">
+-      <h2 id="existing-member">② すでに組合員の方</h2>
+-      <p>氏名・住所の変更、出資口数の変更、脱退の手続きについてご案内します。</p>
+-      <details class="member-details contact-member-detail" id="existing-member-details"><summary>手続きの詳しい内容を見る</summary><ExistingMembership /><p>手続きについては<a href="#contact-office">組合本部にご相談ください。</a></p></details>
+-    </section>
+-    <section class="contact-block" aria-labelledby="contact-office">
+-      <h2 id="contact-office">③ お問い合わせ・ご相談</h2>
+-      <p>ご質問・ご相談は組合本部へお気軽にお問い合わせください。</p><p>受付時間：{site.headOffice.hours}</p>
+-      <div class="contact-actions"><a class="contact-button" href={'tel:'+site.headOffice.tel}><SiteIcon name="phone" /><span>本部に電話する<span class="contact-phone-number">{site.headOffice.tel}</span></span></a><a class="contact-button secondary" href={'mailto:'+site.headOffice.email}><SiteIcon name="mail" /><span>メールで問い合わせる</span></a></div>
+-      <p class="contact-address">{site.headOffice.address}</p>
+-      <p class="contact-note">メールでお問い合わせの際は、個人情報の記載にご注意ください。</p>
+-    </section>
+-    <section class="contact-block" aria-labelledby="meal-contact">
+-      <h2 id="meal-contact">④ 配食サービスのお問い合わせ</h2>
+-      <p>お近くの事業所にお電話ください。</p>
+-      <ul class="office-links">{site.offices.map(o=><li><a href={'tel:'+o.tel}><span><SiteIcon name="phone" />{o.name}</span><span>{o.tel}</span></a></li>)}</ul>
+-    </section>
+-  </div>
+-</OfficialLayout>
+-
+-<script>
+-  function openMemberSection() {
+-    if (location.hash === '#existing-member') {
+-      const details = document.querySelector<HTMLDetailsElement>('#existing-member-details');
+-      if (details) details.open = true;
+-    }
+-  }
+-  openMemberSection();
+-  window.addEventListener('hashchange', openMemberSection);
+-</script>
++---
++import SiteIcon from './SiteIcon.astro';
++import OfficialLayout from '../layouts/OfficialLayout.astro';
++import { Content as Membership, frontmatter } from '../content/pages/contact.md';
++import { Content as ExistingMembership } from '../content/pages/contact-member.md';
++import site from '../data/official-site.json';
++---
++<OfficialLayout title={frontmatter.title} description={frontmatter.description} route={frontmatter.route}>
++  <div class="contact-content">
++    <nav class="contact-purpose" aria-label="お問い合わせの目的別メニュー">
++      <h2>どのようなご用件ですか？</h2>
++      <div class="contact-purpose-grid">
++        <a class="purpose-button" href="#new-member"><SiteIcon name="document" /><span><strong>組合に加入したい</strong><small>入会方法・申込書</small></span></a>
++        <a class="purpose-button" href="#contact-office"><SiteIcon name="phone" /><span><strong>本部に相談したい</strong><small>電話・メール</small></span></a>
++        <a class="purpose-button" href="#existing-member"><SiteIcon name="person" /><span><strong>組合員の手続きをしたい</strong><small>住所変更・出資・脱退</small></span></a>
++        <a class="purpose-button" href="#meal-contact"><SiteIcon name="meal" /><span><strong>配食サービスの相談</strong><small>お近くの事業所</small></span></a>
++      </div>
++    </nav>
++    <section class="contact-block" aria-labelledby="new-member">
++      <h2 id="new-member">① 組合に加入したい方</h2>
++      <div class="contact-actions">
++        <a class="contact-button application-cta" href={site.apply}><SiteIcon name="document" /><span>加入申込書を作成する（PDF）</span></a>
++        <a class="contact-button secondary" href={site.guide}><SiteIcon name="book" /><span>組合加入の流れ</span></a>
++      </div>
++      <p class="contact-note">申込書はPDFを保存・印刷して、組合の案内に従って提出します。紙の申込書をご希望の方は本部にご相談ください。</p>
++      <Membership />
++    </section>
++    <section class="contact-block" aria-labelledby="existing-member">
++      <h2 id="existing-member">② すでに組合員の方</h2>
++      <p>氏名・住所の変更、出資口数の変更、脱退の手続きについてご案内します。</p>
++      <details class="member-details contact-member-detail" id="existing-member-details"><summary>手続きの詳しい内容を見る</summary><ExistingMembership /><p>手続きについては<a href="#contact-office">組合本部にご相談ください。</a></p></details>
++    </section>
++    <section class="contact-block" aria-labelledby="contact-office">
++      <h2 id="contact-office">③ お問い合わせ・ご相談</h2>
++      <p>ご質問・ご相談は組合本部へお気軽にお問い合わせください。</p><p>受付時間：{site.headOffice.hours}</p>
++      <div class="contact-actions"><a class="contact-button" href={'tel:'+site.headOffice.tel}><SiteIcon name="phone" /><span>本部に電話する<span class="contact-phone-number">{site.headOffice.tel}</span></span></a><a class="contact-button secondary" href={'mailto:'+site.headOffice.email}><SiteIcon name="mail" /><span>メールで問い合わせる</span></a></div>
++      <p class="contact-address">{site.headOffice.address}</p>
++      <p class="contact-note">メールでお問い合わせの際は、個人情報の記載にご注意ください。</p>
++    </section>
++    <section class="contact-block" aria-labelledby="meal-contact">
++      <h2 id="meal-contact">④ 配食サービスのお問い合わせ</h2>
++      <p>お近くの事業所にお電話ください。</p>
++      <ul class="office-links">{site.offices.map(o=><li><a href={'tel:'+o.tel}><span><SiteIcon name="phone" />{o.name}</span><span>{o.tel}</span></a></li>)}</ul>
++    </section>
++  </div>
++</OfficialLayout>
++
++<script>
++  function openMemberSection() {
++    if (location.hash === '#existing-member') {
++      const details = document.querySelector<HTMLDetailsElement>('#existing-member-details');
++      if (details) details.open = true;
++    }
++  }
++  openMemberSection();
++  window.addEventListener('hashchange', openMemberSection);
++</script>
++
++<style>
++  .contact-button.application-cta { background:#165a91; color:#fff; border-color:#124a79; }
++  .contact-button.application-cta:hover { background:#124a79; color:#fff; }
++</style>
 diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.astro
 --- a/src/components/OfficialHome.astro
 +++ b/src/components/OfficialHome.astro
