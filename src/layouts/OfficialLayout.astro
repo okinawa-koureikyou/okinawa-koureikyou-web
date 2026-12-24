@@ -8,6 +8,7 @@ const { title, description, route, homePage=false, heroTitle=title, heroSubtitle
 const base = import.meta.env.BASE_URL;
 const logo = base + 'images/official/logo.png';
 const banner = base + heroImage;
+const textOnlyHero = route==="/bosyu";
 const to = (p: string) => p === '/' ? base : p.startsWith('https://') ? p : base + (p === '/Recruit' ? 'bosyu' : p.slice(1)) + '/';
 const tel = (number: string) => 'tel:' + number;
 const pilot = import.meta.env.PUBLIC_OFFICIAL_SITE !== "true";
@@ -72,7 +73,7 @@ const pageTitle = site.name + " - " + title + (pilot ? "（移行検証版）" :
   </div>
   <div class="official-page">
     {pilot && <div class="pilot-note">確認版：変更内容をテストするためのページです。正式なご案内は <a href={site.home}>本番サイト</a> をご覧ください。</div>}
-    <header class:list={["hero",{"home-hero":homePage,"compact-service-hero":route==="/about-us/Office" || route==="/about-us/Service-1"}]} style={`--hero-image:url('${homePage ? base+"images/official/home-banner.webp" : banner}')`}>
+    <header class:list={["hero",{"home-hero":homePage,"compact-service-hero":route==="/about-us/Office" || route==="/about-us/Service-1","text-only-hero":textOnlyHero}]} style={`--hero-image:url('${homePage ? base+"images/official/home-banner.webp" : banner}')`}>
       {homePage ? <slot name="hero" /> : <div class="standard-hero-text"><h1 set:text={heroTitle}></h1>{heroSubtitle && <p set:text={heroSubtitle}></p>}</div>}
     </header>
     <main id="main" class:list={[{"home-main":homePage,"wide-main":heroSubtitle || route?.startsWith("/bosyu") || route?.startsWith("/about-us") || route==="/blog"}]} tabindex="-1">

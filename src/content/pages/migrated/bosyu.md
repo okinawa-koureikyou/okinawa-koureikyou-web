@@ -20,7 +20,7 @@ source: https://www.okinawa-koureikyou.com/bosyu
 
 <div class="migrated-column">
 
-<figure class="migrated-photo"><img src="/images/migrated/2b9c202b24d784af.webp" alt="ご飯をつくることが好きな方" loading="lazy" /></figure>
+<figure class="migrated-photo"><img src="/images/official/illustrations/recruit-cooking.webp" alt="厨房で弁当の盛り付けをする調理スタッフのイラスト" width="1080" height="720" loading="lazy" /><figcaption class="illustration-note">イメージイラスト（AI制作）</figcaption></figure>
 
 <span id="h.4kqx5jqy9v4y"></span>
 
@@ -32,7 +32,7 @@ source: https://www.okinawa-koureikyou.com/bosyu
 
 <div class="migrated-column">
 
-<figure class="migrated-photo"><img src="/images/migrated/984580ec60563522.webp" alt="安心を届けることが好きな方" loading="lazy" /></figure>
+<figure class="migrated-photo"><img src="/images/official/illustrations/recruit-delivery.webp" alt="配達車の近くで弁当の保温バッグを持つ配達スタッフのイラスト" width="1080" height="720" loading="lazy" /><figcaption class="illustration-note">イメージイラスト（AI制作）</figcaption></figure>
 
 <span id="h.heou12dj31ty"></span>
 
@@ -44,7 +44,7 @@ source: https://www.okinawa-koureikyou.com/bosyu
 
 <div class="migrated-column">
 
-<figure class="migrated-photo"><img src="/images/migrated/9b378f120472917a.webp" alt="食器をケアできる丁寧な方" loading="lazy" /></figure>
+<figure class="migrated-photo"><img src="/images/official/illustrations/recruit-washing.webp" alt="厨房で弁当容器を洗うスタッフのイラスト" width="1080" height="720" loading="lazy" /><figcaption class="illustration-note">イメージイラスト（AI制作）</figcaption></figure>
 
 <span id="h.67u3zd18fnv8"></span>
 
