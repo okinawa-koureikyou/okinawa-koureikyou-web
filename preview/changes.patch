@@ -1,130 +1,7 @@
-diff --git a/src/components/OfficialContact.astro b/src/components/OfficialContact.astro
---- a/src/components/OfficialContact.astro
-+++ b/src/components/OfficialContact.astro
-@@ -1,57 +1,62 @@
-----
--import SiteIcon from './SiteIcon.astro';
--import OfficialLayout from '../layouts/OfficialLayout.astro';
--import { Content as Membership, frontmatter } from '../content/pages/contact.md';
--import { Content as ExistingMembership } from '../content/pages/contact-member.md';
--import site from '../data/official-site.json';
-----
--<OfficialLayout title={frontmatter.title} description={frontmatter.description} route={frontmatter.route}>
--  <div class="contact-content">
--    <nav class="contact-purpose" aria-label="お問い合わせの目的別メニュー">
--      <h2>どのようなご用件ですか？</h2>
--      <div class="contact-purpose-grid">
--        <a class="purpose-button" href="#new-member"><SiteIcon name="document" /><span><strong>組合に加入したい</strong><small>入会方法・申込書</small></span></a>
--        <a class="purpose-button" href="#contact-office"><SiteIcon name="phone" /><span><strong>本部に相談したい</strong><small>電話・メール</small></span></a>
--        <a class="purpose-button" href="#existing-member"><SiteIcon name="person" /><span><strong>組合員の手続きをしたい</strong><small>住所変更・出資・脱退</small></span></a>
--        <a class="purpose-button" href="#meal-contact"><SiteIcon name="meal" /><span><strong>配食サービスの相談</strong><small>お近くの事業所</small></span></a>
--      </div>
--    </nav>
--    <section class="contact-block" aria-labelledby="new-member">
--      <h2 id="new-member">① 組合に加入したい方</h2>
--      <div class="contact-actions">
--        <a class="contact-button" href={site.apply}><SiteIcon name="document" /><span>加入申込書を作成する（PDF）</span></a>
--        <a class="contact-button secondary" href={site.guide}><SiteIcon name="book" /><span>組合加入の流れ</span></a>
--      </div>
--      <p class="contact-note">申込書はPDFを保存・印刷して、組合の案内に従って提出します。紙の申込書をご希望の方は本部にご相談ください。</p>
--      <Membership />
--    </section>
--    <section class="contact-block" aria-labelledby="existing-member">
--      <h2 id="existing-member">② すでに組合員の方</h2>
--      <p>氏名・住所の変更、出資口数の変更、脱退の手続きについてご案内します。</p>
--      <details class="member-details contact-member-detail" id="existing-member-details"><summary>手続きの詳しい内容を見る</summary><ExistingMembership /><p>手続きについては<a href="#contact-office">組合本部にご相談ください。</a></p></details>
--    </section>
--    <section class="contact-block" aria-labelledby="contact-office">
--      <h2 id="contact-office">③ お問い合わせ・ご相談</h2>
--      <p>ご質問・ご相談は組合本部へお気軽にお問い合わせください。</p><p>受付時間：{site.headOffice.hours}</p>
--      <div class="contact-actions"><a class="contact-button" href={'tel:'+site.headOffice.tel}><SiteIcon name="phone" /><span>本部に電話する<span class="contact-phone-number">{site.headOffice.tel}</span></span></a><a class="contact-button secondary" href={'mailto:'+site.headOffice.email}><SiteIcon name="mail" /><span>メールで問い合わせる</span></a></div>
--      <p class="contact-address">{site.headOffice.address}</p>
--      <p class="contact-note">メールでお問い合わせの際は、個人情報の記載にご注意ください。</p>
--    </section>
--    <section class="contact-block" aria-labelledby="meal-contact">
--      <h2 id="meal-contact">④ 配食サービスのお問い合わせ</h2>
--      <p>お近くの事業所にお電話ください。</p>
--      <ul class="office-links">{site.offices.map(o=><li><a href={'tel:'+o.tel}><span><SiteIcon name="phone" />{o.name}</span><span>{o.tel}</span></a></li>)}</ul>
--    </section>
--  </div>
--</OfficialLayout>
--
--<script>
--  function openMemberSection() {
--    if (location.hash === '#existing-member') {
--      const details = document.querySelector<HTMLDetailsElement>('#existing-member-details');
--      if (details) details.open = true;
--    }
--  }
--  openMemberSection();
--  window.addEventListener('hashchange', openMemberSection);
--</script>
-+---
-+import SiteIcon from './SiteIcon.astro';
-+import OfficialLayout from '../layouts/OfficialLayout.astro';
-+import { Content as Membership, frontmatter } from '../content/pages/contact.md';
-+import { Content as ExistingMembership } from '../content/pages/contact-member.md';
-+import site from '../data/official-site.json';
-+---
-+<OfficialLayout title={frontmatter.title} description={frontmatter.description} route={frontmatter.route}>
-+  <div class="contact-content">
-+    <nav class="contact-purpose" aria-label="お問い合わせの目的別メニュー">
-+      <h2>どのようなご用件ですか？</h2>
-+      <div class="contact-purpose-grid">
-+        <a class="purpose-button" href="#new-member"><SiteIcon name="document" /><span><strong>組合に加入したい</strong><small>入会方法・申込書</small></span></a>
-+        <a class="purpose-button" href="#contact-office"><SiteIcon name="phone" /><span><strong>本部に相談したい</strong><small>電話・メール</small></span></a>
-+        <a class="purpose-button" href="#existing-member"><SiteIcon name="person" /><span><strong>組合員の手続きをしたい</strong><small>住所変更・出資・脱退</small></span></a>
-+        <a class="purpose-button" href="#meal-contact"><SiteIcon name="meal" /><span><strong>配食サービスの相談</strong><small>お近くの事業所</small></span></a>
-+      </div>
-+    </nav>
-+    <section class="contact-block" aria-labelledby="new-member">
-+      <h2 id="new-member">① 組合に加入したい方</h2>
-+      <div class="contact-actions">
-+        <a class="contact-button application-cta" href={site.apply}><SiteIcon name="document" /><span>加入申込書を作成する（PDF）</span></a>
-+        <a class="contact-button secondary" href={site.guide}><SiteIcon name="book" /><span>組合加入の流れ</span></a>
-+      </div>
-+      <p class="contact-note">申込書はPDFを保存・印刷して、組合の案内に従って提出します。紙の申込書をご希望の方は本部にご相談ください。</p>
-+      <Membership />
-+    </section>
-+    <section class="contact-block" aria-labelledby="existing-member">
-+      <h2 id="existing-member">② すでに組合員の方</h2>
-+      <p>氏名・住所の変更、出資口数の変更、脱退の手続きについてご案内します。</p>
-+      <details class="member-details contact-member-detail" id="existing-member-details"><summary>手続きの詳しい内容を見る</summary><ExistingMembership /><p>手続きについては<a href="#contact-office">組合本部にご相談ください。</a></p></details>
-+    </section>
-+    <section class="contact-block" aria-labelledby="contact-office">
-+      <h2 id="contact-office">③ お問い合わせ・ご相談</h2>
-+      <p>ご質問・ご相談は組合本部へお気軽にお問い合わせください。</p><p>受付時間：{site.headOffice.hours}</p>
-+      <div class="contact-actions"><a class="contact-button" href={'tel:'+site.headOffice.tel}><SiteIcon name="phone" /><span>本部に電話する<span class="contact-phone-number">{site.headOffice.tel}</span></span></a><a class="contact-button secondary" href={'mailto:'+site.headOffice.email}><SiteIcon name="mail" /><span>メールで問い合わせる</span></a></div>
-+      <p class="contact-address">{site.headOffice.address}</p>
-+      <p class="contact-note">メールでお問い合わせの際は、個人情報の記載にご注意ください。</p>
-+    </section>
-+    <section class="contact-block" aria-labelledby="meal-contact">
-+      <h2 id="meal-contact">④ 配食サービスのお問い合わせ</h2>
-+      <p>お近くの事業所にお電話ください。</p>
-+      <ul class="office-links">{site.offices.map(o=><li><a href={'tel:'+o.tel}><span><SiteIcon name="phone" />{o.name}</span><span>{o.tel}</span></a></li>)}</ul>
-+    </section>
-+  </div>
-+</OfficialLayout>
-+
-+<script>
-+  function openMemberSection() {
-+    if (location.hash === '#existing-member') {
-+      const details = document.querySelector<HTMLDetailsElement>('#existing-member-details');
-+      if (details) details.open = true;
-+    }
-+  }
-+  openMemberSection();
-+  window.addEventListener('hashchange', openMemberSection);
-+</script>
-+
-+<style>
-+  .contact-button.application-cta { background:#165a91; color:#fff; border-color:#124a79; }
-+  .contact-button.application-cta:hover { background:#124a79; color:#fff; }
-+</style>
 diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.astro
 --- a/src/components/OfficialHome.astro
 +++ b/src/components/OfficialHome.astro
-@@ -1,73 +1,149 @@
+@@ -1,73 +1,144 @@
 ----
 -import SiteIcon from './SiteIcon.astro';
 -import OfficialLayout from '../layouts/OfficialLayout.astro';
@@ -225,9 +102,7 @@ diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.ast
 +        {home.mottos.map((m:string) => <span set:text={m}></span>)}
 +      </h1>
 +      <div class="landscape-controls" aria-label="背景写真の切り替え" hidden>
-+        <button type="button" data-landscape-prev aria-label="前の写真">‹ 前</button>
 +        <button type="button" data-landscape-toggle>一時停止</button>
-+        <button type="button" data-landscape-next aria-label="次の写真">次 ›</button>
 +        <span class="landscape-caption" data-landscape-caption aria-live="off">1 / 4　沖縄の海と島</span>
 +      </div>
 +    </div>
@@ -294,16 +169,17 @@ diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.ast
 +  .landscape-photos { position:absolute; inset:0; z-index:-1; overflow:hidden; pointer-events:none; }
 +  .landscape-photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity 1.15s ease-in-out; }
 +  .landscape-photo.is-current { opacity:1; z-index:1; }
-+  .landscape-photos::after { content:""; position:absolute; inset:0; z-index:2; background:linear-gradient(90deg,#152b3de8 0%,#152b3dc4 49%,#152b3d30 85%,#152b3d05 100%); }
++  .landscape-photos::after { content:""; position:absolute; inset:0; z-index:2; background:linear-gradient(90deg,#152b3db8 0%,#152b3da8 43%,#152b3d26 80%,#152b3d00 100%); }
 +  .motto-layer { position:relative; z-index:1; min-width:0; max-width:100%; }
-+  .landscape-controls { display:flex; align-items:center; gap:.4rem; flex-wrap:wrap; margin-top:.85rem; }
++  .landscape-controls { display:flex; align-items:center; gap:.4rem; flex-wrap:wrap; margin-top:.7rem; }
 +  .landscape-controls[hidden] { display:none; }
-+  .landscape-controls button { font:inherit; font-weight:700; font-size:.95rem; color:#25231f; background:#fff; border:2px solid #fff; border-radius:6px; padding:.35rem .65rem; min-height:44px; min-width:48px; cursor:pointer; }
++  .landscape-controls button { font:inherit; font-weight:700; font-size:.9rem; color:#fff; background:#152b3d80; border:1px solid #fff; border-radius:6px; padding:.3rem .65rem; min-height:44px; min-width:48px; cursor:pointer; }
 +  .landscape-controls button:focus-visible { outline:3px solid #F8B500; outline-offset:3px; }
++  .motto-layer :global(.home-mottos), .motto-layer p { text-shadow:0 1px 4px #152b3d, 0 2px 8px #152b3d80; }
 +  .landscape-caption { font-size:.9rem; font-weight:700; color:#fff; text-shadow:0 1px 4px #152b3d; }
 +  @media (max-width:700px) {
 +    :global(.hero.home-hero:has([data-landscape-carousel])) { min-height:324px; align-content:start; }
-+    .landscape-photos::after { background:linear-gradient(180deg,#152b3de8 0%,#152b3dc4 52%,#152b3d20 84%,#152b3d08 100%); }
++    .landscape-photos::after { background:linear-gradient(180deg,#152b3db8 0%,#152b3da8 47%,#152b3d20 77%,#152b3d00 100%); }
 +    .landscape-controls { margin-top:.7rem; }
 +    .landscape-caption { flex-basis:100%; }
 +  }
@@ -319,16 +195,14 @@ diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.ast
 +    let index = 0;
 +    let playing = !motion.matches;
 +    let timer: number | undefined;
-+    function display(next: number, manual = false) {
++    function display(next: number) {
 +      const target = (next + slides.length) % slides.length;
 +      const slide = slides[target];
 +      if (!slide.complete || !slide.naturalWidth) {
-+        if (manual) { slide.loading = 'eager'; slide.addEventListener('load', () => display(target, true), {once:true}); }
 +        return;
 +      }
 +      index = target;
 +      slides.forEach((photo, i) => photo.classList.toggle('is-current', i === index));
-+      caption.setAttribute('aria-live', manual ? 'polite' : 'off');
 +      caption.textContent = `${index+1} / ${slides.length}　${slide.dataset.landscapeLabel}`;
 +    }
 +    function sync() {
@@ -336,10 +210,8 @@ diff --git a/src/components/OfficialHome.astro b/src/components/OfficialHome.ast
 +      timer = undefined;
 +      toggle.textContent = playing ? '一時停止' : '再生';
 +      toggle.setAttribute('aria-label', playing ? '写真の自動切り替えを一時停止' : '写真の自動切り替えを再生');
-+      if (playing && !document.hidden) timer = window.setInterval(() => display(index+1), 8000);
++      if (playing && !document.hidden) timer = window.setInterval(() => display(index+1), 6000);
 +    }
-+    root.querySelector('[data-landscape-prev]')!.addEventListener('click', () => {playing=false; sync(); display(index-1,true);});
-+    root.querySelector('[data-landscape-next]')!.addEventListener('click', () => {playing=false; sync(); display(index+1,true);});
 +    toggle.addEventListener('click', () => {playing=!playing; sync();});
 +    motion.addEventListener('change', () => {if(motion.matches) {playing=false; sync();}});
 +    document.addEventListener('visibilitychange', sync);
