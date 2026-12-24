@@ -8,6 +8,12 @@ heroImage: images/migrated/60d631772b210858.webp
 source: https://www.okinawa-koureikyou.com/bosyu
 ---
 
+<section class="migrated-section white overview-nav" aria-labelledby="recruit-area"><div class="migrated-grid cols-1"><div class="migrated-column">
+<h2 id="recruit-area">働きたい地域をお選びください</h2>
+<p>各事業所の掲載中の勤務条件・応募方法をご確認ください。募集状況は各事業所にお問い合わせください。</p>
+<nav class="quick-grid" aria-label="働きたい地域をお選びください"><a class="purpose-button" href="/bosyu/haisai-naha/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>那覇エリア</strong><small><span class="recruit-office-name">配彩なは</span>　調理・配達</small></span></a><a class="purpose-button" href="/bosyu/haisai-awase/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>沖縄市・泡瀬エリア</strong><small><span class="recruit-office-name">配彩あわせ</span>　調理・配達</small></span></a><a class="purpose-button" href="/bosyu/haisai-navi/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>恩納村エリア</strong><small><span class="recruit-office-name">配彩ナビィー</span>　調理</small></span></a><a class="purpose-button" href="/bosyu/haisai-nago/"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg><span><strong>名護・北部エリア</strong><small><span class="recruit-office-name">配彩やんばる</span>　調理・配達</small></span></a></nav>
+</div></div></section>
+
 <section class="migrated-section neutral">
 
 <div class="migrated-grid cols-1">
@@ -61,46 +67,6 @@ source: https://www.okinawa-koureikyou.com/bosyu
 ### 食器をケアできる丁寧な方
 
 <p class="text-center"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-dish"></use></svg> 洗い物スタッフ</p>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="migrated-section neutral">
-
-<div class="migrated-grid cols-2">
-
-<div class="migrated-column">
-
-<a class="contact-button" href="/bosyu/haisai-naha/">那覇エリアを支える</a>
-
-</div>
-
-<div class="migrated-column">
-
-<a class="contact-button" href="/bosyu/haisai-awase/">沖縄市エリアを支える</a>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="migrated-section neutral">
-
-<div class="migrated-grid cols-2">
-
-<div class="migrated-column">
-
-<a class="contact-button" href="/bosyu/haisai-navi/">恩納村エリアを支える</a>
-
-</div>
-
-<div class="migrated-column">
-
-<a class="contact-button" href="/bosyu/haisai-nago/">北部エリアを支える</a>
 
 </div>
 

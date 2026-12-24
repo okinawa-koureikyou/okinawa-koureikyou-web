@@ -211,9 +211,77 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px 
 /* Give the existing long PDF button label enough room on small phones. */
 @media(max-width:350px){.contact-content{margin-inline:-.35rem}.contact-content .contact-block{padding-inline:.7rem}.contact-content .contact-actions .contact-button{gap:.25rem;padding-inline:.28rem}}
 
-/* Life support: service cards, rates and steps */
+
+/* Compact, readable meal price tables (preview) */
+.price-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.home-fees .home-price-context{text-align:center;font-size:1.05rem;font-weight:600}
+.home-fees .home-price-table{max-width:44rem;margin:1rem auto;border:1px solid #b9b9b9;table-layout:fixed}
+.home-fees .home-price-table th,.home-fees .home-price-table td{padding:.8rem .65rem;border-bottom:1px solid #ccc;text-align:left}
+.home-fees .home-price-table th{width:66%;font-size:1.1rem;background:#fff;font-weight:650}
+.home-fees .home-price-table td{color:#212121;text-align:right;font-size:1.45rem;font-variant-numeric:tabular-nums;background:var(--coop-accent-light)}
+.home-fees .home-price-note{max-width:44rem;margin:.8rem auto;font-size:1rem}
+.home-fees .home-price-detail{max-width:32rem;margin:1rem auto}
+.home-fees .home-price-notice{max-width:44rem;margin:1rem auto;border:1px solid #ccc;border-radius:.4rem;padding:.6rem .8rem}
+.home-price-notice summary{font-weight:650;cursor:pointer;min-height:44px;padding:.6rem 0}
+.meal-price-section .price-date{font-size:1rem;font-weight:650;color:#333;margin:.3rem 0}
+.meal-price-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0}
+.meal-price-card{background:white;border:1px solid #aaa;border-radius:.45rem;min-width:0;overflow:hidden}
+.meal-price-card h3{font-size:1.25rem;margin:0;padding:.7rem 1rem;background:var(--coop-accent-heading);color:#212121;border:0;text-align:left}
+.meal-price-matrix{border-collapse:collapse;table-layout:fixed;width:100%;font-size:1rem;line-height:1.45}
+.meal-price-matrix th,.meal-price-matrix td{border:1px solid #bbb;padding:.7rem .35rem;text-align:center;vertical-align:middle}
+.meal-price-matrix thead th{background:#f3f3f3;font-weight:700}
+.meal-price-matrix thead th:first-child{width:46%}
+.meal-price-matrix tbody th{text-align:left;font-weight:650;background:#fff}
+.meal-price-matrix td{font-weight:750;font-size:1.2rem;white-space:nowrap;color:#212121;font-variant-numeric:tabular-nums;background:var(--coop-accent-light)}
+.meal-price-legend{font-size:1rem;line-height:1.65;padding-left:1.25rem}
+.meal-price-caution{border:1px solid var(--coop-accent-border);border-left:5px solid var(--coop-accent-main);background:var(--coop-accent-pale);padding:.8rem 1rem;margin:1rem 0;font-size:1rem}
+.meal-price-caution p{margin:.4rem 0 0}
+@media(max-width:980px){.meal-price-grid{grid-template-columns:1fr}}
+@media(max-width:400px){.home-fees{margin-inline:.8rem;padding-inline:.6rem}.home-fees .home-price-table th{font-size:1rem}.home-fees .home-price-table td{font-size:1.25rem}.meal-price-matrix th,.meal-price-matrix td{padding:.65rem .22rem}.meal-price-matrix td{font-size:1.1rem}.meal-price-matrix thead th{font-size:.97rem}}
+@media(max-width:350px){.meal-price-section{padding-inline:.2rem!important}.meal-price-matrix td{font-size:1.03rem}.meal-price-matrix th{font-size:1rem}}
+
+.price-name-part{display:inline-block;white-space:nowrap}
+
+/* Remaining page readability improvements, preview only */
+.overview-nav{border-bottom:5px solid var(--coop-accent-line)}
+.overview-nav h2{margin:0 0 .4rem}
+.overview-nav p{margin:.5rem 0 1rem;line-height:1.65}
+.overview-nav .purpose-button{min-height:76px}
 .support-section{margin-bottom:.75rem}
-.support-call .phone-number{display:block;white-space:nowrap;font-weight:750;font-variant-numeric:tabular-nums}
+.support-services{gap:1rem;align-items:start}
+.support-service-card{border:1px solid #c8c8c8;background:white;border-radius:.5rem;padding:clamp(.75rem,2vw,1.25rem);min-width:0}
+.support-service-card h2{border-bottom:4px solid var(--coop-accent-line);padding-bottom:.45rem}
+.support-rate-label{font-size:1.1rem;background:var(--coop-accent-light);padding:.55rem .65rem;margin:1rem 0 .4rem}
+.support-price-list{padding-left:1.15rem;line-height:1.7}
+.job-contact-top{border-bottom:5px solid var(--coop-accent-line)}
+.job-phone .phone-number,.phone-number{display:block;white-space:nowrap;font-weight:750;font-variant-numeric:tabular-nums}
+.job-facts,.history-facts{display:grid;grid-template-columns:minmax(6.4rem,27%) minmax(0,1fr);border-top:1px solid #ccc;border-left:1px solid #ccc;margin:1rem 0;font-size:1rem;line-height:1.65}
+.job-facts dt,.history-facts dt{font-weight:700;background:var(--coop-accent-light);padding:.6rem .5rem;border-bottom:1px solid #ccc;border-right:1px solid #ccc}
+.job-facts dd,.history-facts dd{margin:0;padding:.6rem .65rem;border-bottom:1px solid #ccc;border-right:1px solid #ccc;background:#fff;overflow-wrap:anywhere}
+.about-activities li{padding:.5rem 0}
+.about-activities a{font-weight:700}
+.newsletter-card{border:1px solid #d7d7d7;border-radius:.4rem;margin:.6rem 0;background:#fff}
+.search-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;margin:1rem 0 1.5rem}
+.search-shortcuts .purpose-button{min-height:60px}
+.search-actions{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:.6rem 0}
+.search-actions button{font-family:inherit;cursor:pointer}
+.search-result-list{list-style:none!important;padding:0!important;display:grid;gap:.55rem}
+.search-result-list a{display:block;min-height:48px;padding:.8rem;border:1px solid #b4b4b4;border-left:5px solid var(--coop-accent-main);border-radius:.35rem;font-weight:700;text-decoration:underline;color:#124d93;background:white}
+@media(max-width:600px){
+ .search-shortcuts,.search-actions{grid-template-columns:1fr}
+ .job-facts,.history-facts{grid-template-columns:minmax(5.6rem,35%) minmax(0,1fr)}
+ .job-facts dd,.history-facts dd{padding:.5rem}
+ .support-services{grid-template-columns:1fr!important}
+ .support-service-card{padding:.85rem}
+}
+@media(max-width:350px){
+ .job-facts,.history-facts{grid-template-columns:1fr;border-right:1px solid #ccc}
+ .job-facts dt,.history-facts dt,.job-facts dd,.history-facts dd{border-right:0}
+ .home-motto .home-mottos{font-size:clamp(.98rem,5vw,1.2rem);line-height:1.9}
+ .home-mottos span{white-space:nowrap}
+}
+
+/* Life support: service cards, rates and steps */
 .support-guide{margin:.8rem 0;border-radius:.35rem}
 .support-guide h2{border-bottom:4px solid var(--coop-accent-line);padding-bottom:.45rem;margin:0 0 .7rem;scroll-margin-top:1rem}
 .support-guide h3{scroll-margin-top:1rem}
@@ -249,8 +317,7 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px 
 .support-contact-section{border:2px solid var(--coop-accent-edge);background:var(--coop-accent-pale)!important}
 @media(max-width:680px){.support-choice-grid,.support-detail-grid,.support-flow{grid-template-columns:1fr}.support-choice{padding:.75rem;gap:.65rem}.support-pictogram{width:60px;height:60px;flex-basis:60px}.support-choice h3{font-size:1.15rem}.support-detail-card{padding:.65rem}.support-fee-rows dd{font-size:1.05rem}.support-flow>li{padding:.65rem .65rem .65rem 3rem}}
 @media(max-width:350px){.support-choice{padding:.6rem;gap:.6rem}.support-pictogram{width:52px;height:52px;flex-basis:52px}.support-choice h3{font-size:1.1rem}.support-choice p{font-size:1rem}.support-fee-rows dt,.support-fee-rows dd{padding:.55rem .4rem}.support-guide h2{font-size:1.2rem}}
-
-/* Contact: purpose-based shortcuts. */
+/* Contact: purpose-based shortcuts (preview). */
 .contact-purpose{background:#fff;border:1px solid #d0c9c2;border-radius:.5rem;padding:clamp(.9rem,3vw,1.5rem);margin-bottom:1.2rem}
 .contact-purpose-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
 .contact-purpose .purpose-button{min-height:66px;padding:.65rem;gap:.65rem}
@@ -264,7 +331,7 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px 
 .contact-content .office-links a span:first-child{display:flex;gap:.4rem;align-items:center}
 .contact-content .office-links .ud-icon{width:1.2rem;height:1.2rem;flex:none}
 @media(max-width:650px){.contact-purpose-grid{grid-template-columns:1fr}.contact-content p,.contact-content ul{font-size:1.125rem}.contact-content .contact-note{font-size:1rem}.contact-purpose .purpose-button{min-height:62px}}
-/* Meal service: introductory photograph and the two choices. */
+/* Meal service: introductory photograph and the two choices (preview only). */
 .meal-welcome-grid{align-items:center;gap:clamp(1rem,3vw,2rem)}
 .meal-welcome-photo .migrated-photo{margin:.2rem 0 .7rem}
 .meal-welcome-photo img{background:var(--coop-accent-pale);border-radius:.65rem;padding:.45rem;max-height:320px;width:100%}
@@ -290,9 +357,7 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px 
 .contact-member-detail{border:2px solid var(--coop-accent-border);border-radius:.35rem;margin:.8rem 0;background:#fff}
 .contact-member-detail summary{min-height:56px;padding:.65rem .8rem;background:var(--coop-accent-light);font-size:1.1rem;color:#212121}
 .contact-member-detail[open]>:not(summary){margin-inline:.8rem}
-.meal-prices-table tr[id]{scroll-margin-top:1rem}
-
-/* Meal service: how to start and FAQ. Reuse the life-support step pattern. */
+/* Meal service: how to start and FAQ (preview). Reuse the life-support step pattern. */
 .meal-first h2,.meal-faq h2{border-bottom:4px solid var(--coop-accent-line);padding-bottom:.45rem;scroll-margin-top:1rem;margin:0 0 .7rem}
 .meal-first p,.meal-faq p{font-size:1.125rem;line-height:1.65}
 .meal-first-flow>li{background:var(--coop-accent-pale);border-color:var(--coop-accent-edge)}
@@ -303,3 +368,28 @@ nav details .child{padding-left:1.6rem}nav a[aria-current=page]{border-left:5px 
 .meal-faq-list summary .ud-icon{margin-right:.35rem;vertical-align:-.23em}
 .meal-faq-list details[open]{background:var(--coop-accent-pale);border-color:var(--coop-accent-border)}
 .meal-faq-list details p{font-size:1.125rem;margin:.1rem .45rem .65rem;line-height:1.7}
+
+/* 配彩の配食・地域への取り組み */
+.meal-commitment-intro{align-items:center}
+.meal-commitment-section .meal-kitchen-photo{margin:.25rem 0 .8rem}
+.meal-commitment-section .meal-kitchen-photo img{width:100%;max-width:480px;max-height:none;border-radius:.55rem}
+.meal-calorie{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem 1rem;background:var(--coop-accent-light);border-left:5px solid var(--coop-accent-main);border-radius:.35rem;padding:.7rem .9rem;margin:.8rem 0;line-height:1.45}
+.meal-calorie span{font-weight:650}
+.meal-calorie strong{font-size:clamp(1.55rem,4vw,2rem);color:#212121;white-space:nowrap}
+.meal-calorie small{font-size:.65em}
+.meal-promise-grid{list-style:none!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem;margin:.6rem 0 0;padding:0!important}
+.meal-promise-grid>li{background:#fff;border:1px solid var(--coop-accent-edge);border-radius:.55rem;padding:1rem;min-width:0;margin:0;text-align:left}
+.meal-promise-icon{width:3rem;height:3rem;background:var(--coop-accent-light);border-radius:50%;display:grid;place-items:center;margin-bottom:.65rem;color:#212121}
+.meal-promise-icon>.ud-icon{width:1.8rem;height:1.8rem}
+.meal-promise-grid h4{font-size:1.17rem;line-height:1.4;margin:.25rem 0 .45rem}
+.meal-promise-grid p{margin:0;line-height:1.65}
+.meal-community h2{border-left:7px solid var(--coop-accent-line);padding-left:.65rem}
+.meal-community-card{background:#fff;border:1px solid var(--coop-accent-edge);border-radius:.55rem;padding:1rem;min-width:0}
+.meal-community-card h3{margin:.1rem 0 .6rem;font-size:1.2rem;line-height:1.4}
+.meal-community-card p{margin:.5rem 0 1rem;line-height:1.65}
+.meal-municipality-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.45rem;list-style:none!important;padding:0!important;margin:.7rem 0 1rem}
+.meal-municipality-list li{margin:0;background:var(--coop-accent-pale);border:1px solid var(--coop-accent-edge);border-radius:.3rem;padding:.35rem .4rem;text-align:center;font-size:1rem;overflow-wrap:anywhere}
+.meal-community-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin-top:.85rem}
+.meal-community-card .contact-button{max-width:100%;white-space:normal;min-height:56px}
+.meal-guideline{margin:1rem 0 0;font-size:1rem;line-height:1.6}
+@media(max-width:700px){.meal-promise-grid,.meal-community-grid{grid-template-columns:1fr}.meal-promise-grid>li{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:.3rem .75rem;align-items:start;padding:.85rem}.meal-promise-icon{grid-row:1/3;margin:0}.meal-promise-grid h4,.meal-promise-grid p{grid-column:2;margin:0}.meal-municipality-list{grid-template-columns:repeat(2,minmax(0,1fr))}.meal-community-card .contact-button{width:100%}}

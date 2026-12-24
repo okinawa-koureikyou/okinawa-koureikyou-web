@@ -69,97 +69,73 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 <p class="meal-type-note">食べ物の飲み込みに不安がある方や食事制限のある方は、ご本人の状態に合う食事について事業所・栄養士にご相談ください。</p>
 </div></div></section>
 
-<section class="migrated-section yellow">
-
+<section class="migrated-section white meal-price-section" aria-labelledby="meal-prices">
 <div class="migrated-grid cols-1">
-
 <div class="migrated-column">
-
-<p class="text-center">下記は2026年4月からの配食料金です。</p>
-
+<h2 id="meal-prices">配彩弁当の料金</h2>
+<p class="price-date">2026年4月改定・1食あたり</p>
+<p>食事の種類と主食に合わせて、料金をお確かめください。</p>
+<div class="meal-price-grid">
+<div class="meal-price-card">
+<h3 id="price-ordinary">普通食</h3>
+<table class="meal-price-matrix" aria-labelledby="price-ordinary"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>750円</td><td>850円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
 </div>
-
+<div class="meal-price-card">
+<h3 id="price-medical">病理食</h3>
+<table class="meal-price-matrix" aria-labelledby="price-medical"><thead><tr><th scope="col">食事形態</th><th scope="col">白米など</th><th scope="col">玄米</th></tr></thead><tbody><tr><th scope="row">通常</th><td>850円</td><td>950円</td></tr><tr><th scope="row">きざみ・<br />ミキサーなど</th><td>900円</td><td>1,000円</td></tr></tbody></table>
 </div>
-
+</div>
+<ul class="meal-price-legend"><li>白米など：白米・おかゆ・アチビー。</li><li>きざみ・ミキサーなど：きざみ食、超きざみ食、ミキサー食、ソフト食。</li><li>ソフト食は配彩なは・配彩あわせのみ対応しています。</li></ul>
+<div class="meal-price-caution"><strong>病理食の料金について</strong><p>きざみ食・ミキサー食などの食事形態を選ぶ場合は、ご利用前に事業所へ料金をご確認ください。</p></div>
+<a class="contact-button meal-price-contact" href="/Contact/#meal-contact"><svg class="ud-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg>料金・ご利用の相談</a>
+</div>
+</div>
 </section>
 
-<section class="migrated-section neutral">
-
-<div class="migrated-grid cols-3">
-
+<section class="migrated-section white meal-introduction meal-commitment-section" aria-labelledby="meal-commitment">
+<div class="migrated-grid cols-2 meal-commitment-intro">
 <div class="migrated-column">
-
-<p class="text-center">① 種類を選ぶ</p>
-
-<p class="text-center">普通食 750円</p>
-
-<p class="text-center">病理食 +100円</p>
-
-</div>
-
-<div class="migrated-column">
-
-<p class="text-center">② 形態を選ぶ</p>
-
-<p class="text-center">通常 +0円</p>
-
-<p class="text-center">特殊形態 +150円<br />（きざみ・ミキサー）</p>
-
-</div>
-
-<div class="migrated-column">
-
-<p class="text-center">③ 主食を選ぶ</p>
-
-<p class="text-center">白米 +0円</p>
-
-<p class="text-center">玄米 +100円</p>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="migrated-section neutral">
-
-<div class="migrated-grid cols-1">
-
-<div class="migrated-column">
-
-<h3 id="meal-prices">配彩弁当 料金詳細（1食あたり）</h3><p class="meal-table-note">食事の種類・形態・主食の組み合わせで料金が変わります。ご利用前に事業所へお問い合わせください。</p><table class="meal-prices-table" role="table" aria-labelledby="meal-prices"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">分類</th><th scope="col" role="columnheader">食事形態</th><th scope="col" role="columnheader">主食の種類</th><th scope="col" role="columnheader">改定後料金</th></tr></thead><tbody role="rowgroup"><tr role="row" id="price-ordinary"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>普通食（基本750円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>普通食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>白米・おかゆ・アチビー（追加料金なし）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>750円</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>普通食（基本750円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>普通食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>玄米</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>850円(+100円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>普通食（基本750円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>きざみ・超きざみ・ミキサー・ソフト食（+150円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>白米・おかゆ・アチビー</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>900円(+150円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>普通食（基本750円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>きざみ・超きざみ・ミキサー・ソフト食（+150円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>玄米</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>1,000円(+250円)</span></td></tr><tr role="row" id="price-medical"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>病理食（基本850円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>普通食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>白米・おかゆ・アチビー（追加料金なし）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>850円(基本+100円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>病理食（基本850円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>普通食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>玄米</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>950円(+100円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>病理食（基本850円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>きざみ・超きざみ・ミキサー・ソフト食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>白米・おかゆ・アチビー</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>900円(+50円)</span></td></tr><tr role="row"><td role="cell"><span class="meal-table-label" aria-hidden="true">分類</span><span>病理食（基本850円）</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">食事形態</span><span>きざみ・超きざみ・ミキサー・ソフト食</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">主食の種類</span><span>玄米</span></td><td role="cell"><span class="meal-table-label" aria-hidden="true">改定後料金</span><span>1,000円(+150円)</span></td></tr></tbody></table>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="migrated-section white meal-introduction" aria-labelledby="meal-commitment">
-<div class="migrated-grid cols-2"><div class="migrated-column">
 <h2 id="meal-commitment">配彩の配食について</h2>
-<p>日替わりの昼食・夕食をお届けします。配彩の健康応援弁当は1食あたり500〜600kcal。減塩・低脂肪や食材そのものの味を活かした手づくりの食事を提供しています。食事制限については栄養士にご相談いただけます。</p>
-<span id="h.qij5gvhbq4p6"></span><h3 id="配食三原則">配食三原則</h3>
-<ol><li>配達時にご利用者の安否確認を必ず行います。</li><li>健康を考えたカロリーで、制限食にも対応します。</li><li>安心安全な食材を使用します。</li></ol>
-</div><div class="migrated-column"><figure class="migrated-photo"><img src="/images/migrated/b3c032d4c145126b.webp" alt="厨房でお弁当を準備する様子" width="347" height="196" loading="lazy" /><figcaption>お弁当の準備風景</figcaption></figure></div></div>
-<div class="migrated-grid cols-1"><div class="migrated-column"><span id="h.mcq0098gvynr"></span><span id="様々な利用者様に合わせたお食事を提供しております"></span>
-<h3>市町村の受託事業・各種施設への配食</h3>
-<p>那覇市、浦添市、宜野湾市、沖縄市、うるま市、名護市、南風原町、西原町、本部町、中城村、読谷村、恩納村、宜野座村、今帰仁村、東村、豊見城市、大宜味村からの「高齢者等『食』の自立支援事業」の受託事業所として配食サービスを行っています。デイサービスなどの介護・福祉施設、保育園などの子育て施設等への配食にも対応しています。</p>
-<p><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000158814.html">地域高齢者等の健康支援を推進する配食事業の栄養管理に関するガイドライン：厚生労働省</a></p>
-</div></div></section>
-
-<section class="migrated-section neutral">
-
-<div class="migrated-grid cols-1">
-
-<div class="migrated-column">
-
-※その他、旧盆、正月 (旧正月)などのオードブルや、 各種行事用お弁当などにも対応致します(要予約) お気軽にご相談ください。
-
+<p>日替わりの昼食・夕食をお届けします。減塩・低脂肪に配慮し、食材そのものの味を活かした手づくりのお弁当です。</p>
+<div class="meal-calorie"><span>健康応援弁当 1食あたり</span><strong>500〜600<small> kcal</small></strong></div>
+<p>食事制限については、栄養士にご相談いただけます。</p>
 </div>
-
+<div class="migrated-column"><figure class="migrated-photo meal-kitchen-photo"><img src="/images/migrated/b3c032d4c145126b.webp" alt="厨房でお弁当を準備する様子" width="347" height="196" loading="lazy" /><figcaption>お弁当の準備風景</figcaption></figure></div>
 </div>
+<div class="migrated-grid cols-1"><div class="migrated-column">
+<span id="h.qij5gvhbq4p6"></span><h3 id="配食三原則">配食の3つのお約束</h3>
+<ol class="meal-promise-grid">
+<li><span class="meal-promise-icon"><svg class="ud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-support"></use></svg></span><h4>1. 毎日の見守り</h4><p>配達時にご利用者の安否確認を必ず行います。</p></li>
+<li><span class="meal-promise-icon"><svg class="ud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-meal"></use></svg></span><h4>2. 健康に配慮した食事</h4><p>健康を考えたカロリーで、制限食にも対応します。</p></li>
+<li><span class="meal-promise-icon"><svg class="ud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3.5 6v6c0 4.2 3.6 7.5 8.5 9 4.9-1.5 8.5-4.8 8.5-9V6zM8 12l3 3 5-6"/></svg></span><h4>3. 安心・安全な食材</h4><p>安心安全な食材を使用します。</p></li>
+</ol>
+</div></div>
+</section>
 
+<section class="migrated-section white meal-community" aria-labelledby="meal-community-heading">
+<div class="migrated-grid cols-1"><div class="migrated-column">
+<span id="h.mcq0098gvynr"></span><span id="様々な利用者様に合わせたお食事を提供しております"></span>
+<h2 id="meal-community-heading">地域・施設への配食</h2>
+<div class="meal-community-card">
+<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-map"></use></svg> 市町村の受託事業</h3>
+<p>次の17市町村から「高齢者等『食』の自立支援事業」を受託しています。</p>
+<ul class="meal-municipality-list"><li>那覇市</li><li>浦添市</li><li>宜野湾市</li><li>沖縄市</li><li>うるま市</li><li>名護市</li><li>豊見城市</li><li>南風原町</li><li>西原町</li><li>本部町</li><li>中城村</li><li>読谷村</li><li>恩納村</li><li>宜野座村</li><li>今帰仁村</li><li>東村</li><li>大宜味村</li></ul>
+<p>お住まいの地域への配達については、事業所へご確認ください。</p>
+<a class="contact-button secondary" href="/about-us/Office/"><svg class="ud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-pin"></use></svg> 事業所・お届け地域を見る</a>
+</div>
+<div class="meal-community-grid">
+<section class="meal-community-card">
+<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-building"></use></svg> 各種施設への配食</h3>
+<p>デイサービスなどの介護・福祉施設、保育園などの子育て施設への配食にも対応しています。</p>
+</section>
+<section class="meal-community-card">
+<h3 class="ud-icon-heading"><svg class="ud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-calendar"></use></svg> 行事用のお弁当・オードブル</h3>
+<p>旧盆・正月（旧正月）などのオードブルや各種行事用のお弁当にも対応します（要予約）。お気軽にご相談ください。</p>
+<a class="contact-button secondary" href="/Contact/#meal-contact"><svg class="ud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-phone"></use></svg> 事業所に相談する</a>
+</section>
+</div>
+<p class="meal-guideline"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000158814.html"><svg class="ud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ud-book"></use></svg> 配食事業の栄養管理に関するガイドライン（厚生労働省）</a></p>
+</div></div>
 </section>
 
 <section class="migrated-section white meal-first" aria-labelledby="meal-first-heading">

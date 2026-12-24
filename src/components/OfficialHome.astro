@@ -30,18 +30,21 @@ const official = (path: string) => base + (path==='/Recruit' ? 'bosyu' : path.sl
     </section>
     <section class="home-fees" aria-labelledby="fees-heading">
       <h2 id="fees-heading" set:text={fees.title}></h2>
-      <Fees />
+      <p class="home-price-context">1食あたりの主な料金（白米など）</p>
       <table class="home-price-table">
-        <caption>お食事の種類　改定後料金（1食あたり）</caption>
+        <caption class="price-sr-only">お食事の種類と改定後料金（1食あたり）</caption>
         <tbody>
         {fees.prices.map((p:{name:string;amount:number}) =>
           <tr>
-            <th scope="row" set:text={p.name}></th>
+            <th scope="row">{p.name === "きざみ食・ミキサー食" ? <><span class="price-name-part">きざみ食・</span><span class="price-name-part">ミキサー食</span></> : p.name}</th>
             <td set:text={p.amount.toLocaleString('ja-JP')+'円'}></td>
           </tr>
         )}
         </tbody>
       </table>
+      <p class="home-price-note">玄米など、主食や食事形態によって料金が変わります。</p>
+      <a class="contact-button home-price-detail" href={official('/about-us/Service-1')+'#meal-prices'}><SiteIcon name="yen" />詳しい配食料金を見る</a>
+      <details class="home-price-notice"><summary>料金改定のご案内</summary><Fees /></details>
       <p class="home-signature" set:text={site.name}></p>
     </section>
     <section class="home-services" aria-label="事業・サービス">
