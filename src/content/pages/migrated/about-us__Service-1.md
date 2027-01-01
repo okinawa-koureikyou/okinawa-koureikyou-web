@@ -16,7 +16,7 @@ source: https://www.okinawa-koureikyou.com/about-us/Service-1
 <h2 id="meal-welcome-heading">毎日の食事を、ご自宅へ</h2>
 <p>管理栄養士が考えたメニューを日替わりでお届けします。高齢の方や食事に配慮が必要な方の暮らしを支えます。</p>
 <ul class="meal-feature-list"><li><strong>栄養バランスに配慮</strong>　手づくりを基本としたお弁当</li><li><strong>昼食・夕食</strong>　どちらかだけの利用も可能</li><li><strong>安否確認</strong>　お届け時にお声がけ</li></ul>
-<a class="contact-button" href="#meal-types">お弁当の種類を見る</a>
+<a class="contact-button secondary" href="#meal-types">お弁当の種類を見る</a>
 </div></div>
 </section>
 
